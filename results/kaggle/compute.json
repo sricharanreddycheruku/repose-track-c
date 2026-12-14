@@ -1,0 +1,12 @@
+{
+ "gpu": "Tesla T4\nTesla T4",
+ "body": "mhmr",
+ "stage1_s": 596.2,
+ "body_refine_s": 225.24314093589783,
+ "econ_reconstruction_s": 150.76,
+ "econ_avatarizer_s": 121.74,
+ "peak_torch_gib": 11.337890625,
+ "peak_gpu_gib": 10.6572265625,
+ "animation_30_frames_s": 1141.4,
+ "notebook_gpu_hours": 1.381
+}
