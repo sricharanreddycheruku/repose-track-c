@@ -1,0 +1,2 @@
+{"preset": "ours_s3", "gpu": "RTX 4060 Ti", "note": "one frame, cloth stage on the GPU, torch.cuda.max_memory_allocated; scripts/vram_probe not shipped, measured with eval_wild inputs",
+ "subjects": {"02986d0998ce01aa0aa67a99fbd1e09a": {"seconds": 16.5, "peak_gib": 0.041}, "0a64d9c7ac4a86aa0c29195bc6f55246": {"seconds": 20.4, "peak_gib": 0.040}, "105545f93dcaecd13f2e3f01db92331c": {"seconds": 18.7, "peak_gib": 0.040}}}

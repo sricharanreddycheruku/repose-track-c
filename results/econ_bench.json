@@ -1,0 +1,10 @@
+{
+  "benchmark": "ECON official CAPE benchmark (apps.benchmark, ECON_EX)",
+  "test_set": "ICON CAPE test split: 100 scans x 3 views (0, 120, 240 deg) = 300 images",
+  "setting": "configs/econ_paper.yaml: released checkpoints, SMPL-X prior, no Sapiens normals",
+  "units": "Chamfer and P2S in cm, NC = normal consistency error (lower is better)",
+  "ours": {"chamfer": 0.9428, "p2s": 0.9422, "nc": 0.0373},
+  "paper": {"chamfer": 0.926, "p2s": 0.917, "nc": 0.0367},
+  "runtime_min": 36.75,
+  "gpu": "RTX 4060 Ti 16 GB"
+}

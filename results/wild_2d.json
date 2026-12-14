@@ -1,0 +1,342 @@
+[
+ {
+  "name": "02986d0998ce01aa0aa67a99fbd1e09a",
+  "iou_cloth": 0.9481058435270636,
+  "iou_cloth_fit": 0.9446918115927561,
+  "iou_body": 0.8285153747597693,
+  "joint_px": 10.629859842249713,
+  "joints_used": 12,
+  "joint_px_fit": 9.006847885560363,
+  "height_px": 466.0
+ },
+ {
+  "name": "0a64d9c7ac4a86aa0c29195bc6f55246",
+  "iou_cloth": 0.9481427530954115,
+  "iou_cloth_fit": 0.9368738449567162,
+  "iou_body": 0.820826838862911,
+  "joint_px": 9.841463379731563,
+  "joints_used": 12,
+  "joint_px_fit": 10.28705052012941,
+  "height_px": 463.0
+ },
+ {
+  "name": "105545f93dcaecd13f2e3f01db92331c",
+  "iou_cloth": 0.9551601178274276,
+  "iou_cloth_fit": 0.9495678980273982,
+  "iou_body": 0.866477322533705,
+  "joint_px": 15.761715575728777,
+  "joints_used": 11,
+  "joint_px_fit": 16.14420669577965,
+  "height_px": 467.0
+ },
+ {
+  "name": "1af2662b5026ef82ed0e8b08b6698017",
+  "iou_cloth": 0.9516038677935553,
+  "iou_cloth_fit": 0.9421446875616006,
+  "iou_body": 0.8186626275668563,
+  "joint_px": 10.83681133667342,
+  "joints_used": 12,
+  "joint_px_fit": 9.627564571127488,
+  "height_px": 452.0
+ },
+ {
+  "name": "1f7c9214b80a02071edfadd5be908d8e",
+  "iou_cloth": 0.9181713407606608,
+  "iou_cloth_fit": 0.9165288694588534,
+  "iou_body": 0.6502457423705567,
+  "joint_px": 7.4407477708898115,
+  "joints_used": 12,
+  "joint_px_fit": 6.461242914290309,
+  "height_px": 463.0
+ },
+ {
+  "name": "2095f20b1390e14d9312913c61c4b621",
+  "iou_cloth": 0.9705491713345268,
+  "iou_cloth_fit": 0.9718320713638904,
+  "iou_body": 0.826287157567515,
+  "joint_px": 9.255501234444584,
+  "joints_used": 12,
+  "joint_px_fit": 10.046144956089433,
+  "height_px": 462.0
+ },
+ {
+  "name": "267cffcff3809e0df9eff44c443f07b0",
+  "iou_cloth": 0.9615533230293664,
+  "iou_cloth_fit": 0.9595822595958226,
+  "iou_body": 0.7480511752454626,
+  "joint_px": 12.677478733646288,
+  "joints_used": 12,
+  "joint_px_fit": 7.806121023337016,
+  "height_px": 441.0
+ },
+ {
+  "name": "26d2e846349647ff04c536816e0e8ca1",
+  "iou_cloth": 0.929773515514071,
+  "iou_cloth_fit": 0.9635140007210672,
+  "iou_body": 0.7921743038962883,
+  "joint_px": 10.103571893540007,
+  "joints_used": 12,
+  "joint_px_fit": 6.836672289105104,
+  "height_px": 456.0
+ },
+ {
+  "name": "304e9c4798a8c3967de7c74c24ef2e38",
+  "iou_cloth": 0.9217530934164542,
+  "iou_cloth_fit": 0.9239916196372284,
+  "iou_body": 0.7520515826494725,
+  "joint_px": 11.01317827035156,
+  "joints_used": 12,
+  "joint_px_fit": 8.417040138943433,
+  "height_px": 479.0
+ },
+ {
+  "name": "351f52b9d1ddebb70241a092af34c2f3",
+  "iou_cloth": 0.9202537172798934,
+  "iou_cloth_fit": 0.9543079410455281,
+  "iou_body": 0.8049709072624093,
+  "joint_px": 9.190774860486027,
+  "joints_used": 12,
+  "joint_px_fit": 8.4405073707056,
+  "height_px": 458.0
+ },
+ {
+  "name": "3745ee0a7f31fafc3dfd3d8bf246f3b8",
+  "iou_cloth": 0.926981716221742,
+  "iou_cloth_fit": 0.916627427898764,
+  "iou_body": 0.808128348577687,
+  "joint_px": 11.083804408374759,
+  "joints_used": 11,
+  "joint_px_fit": 6.633708802679806,
+  "height_px": 475.0
+ },
+ {
+  "name": "4ac9ca7a3e34a365c073317f98525add",
+  "iou_cloth": 0.9591889117043121,
+  "iou_cloth_fit": 0.9554721905072582,
+  "iou_body": 0.8632786255878683,
+  "joint_px": 7.863293543061768,
+  "joints_used": 12,
+  "joint_px_fit": 7.046611812592572,
+  "height_px": 449.0
+ },
+ {
+  "name": "4d1ed606c3c0a346c8a75507fc81abff",
+  "iou_cloth": 0.9557674727831796,
+  "iou_cloth_fit": 0.9448160184505714,
+  "iou_body": 0.8415399902746358,
+  "joint_px": 7.907948513377282,
+  "joints_used": 12,
+  "joint_px_fit": 6.887025781154936,
+  "height_px": 462.0
+ },
+ {
+  "name": "55cc162cc4fcda1df2236847a52db93a",
+  "iou_cloth": 0.8893320551884694,
+  "iou_cloth_fit": 0.8890166161563382,
+  "iou_body": 0.6975731066351547,
+  "joint_px": 12.283152377488852,
+  "joints_used": 12,
+  "joint_px_fit": 9.996422031528345,
+  "height_px": 488.0
+ },
+ {
+  "name": "5617dc56d25918217b81f27c98011ea5",
+  "iou_cloth": 0.9562937866965093,
+  "iou_cloth_fit": 0.9654139979936723,
+  "iou_body": 0.8654299589325588,
+  "joint_px": 10.607704091473405,
+  "joints_used": 12,
+  "joint_px_fit": 10.238478958660393,
+  "height_px": 469.0
+ },
+ {
+  "name": "5ef3bc939cf82dbd0c541eba41b517c2",
+  "iou_cloth": 0.9420038684719536,
+  "iou_cloth_fit": 0.9308765127114669,
+  "iou_body": 0.8268701329347912,
+  "joint_px": 11.996285920029557,
+  "joints_used": 12,
+  "joint_px_fit": 10.488250054606985,
+  "height_px": 448.0
+ },
+ {
+  "name": "6465c18fc13b862341c33922c79ab490",
+  "iou_cloth": 0.9225507183596853,
+  "iou_cloth_fit": 0.9216869646922771,
+  "iou_body": 0.7311250093625946,
+  "joint_px": 9.756612959962602,
+  "joints_used": 12,
+  "joint_px_fit": 9.287781215493185,
+  "height_px": 484.0
+ },
+ {
+  "name": "663dcd6db19490de0b790da430bd5681",
+  "iou_cloth": 0.9379414855913768,
+  "iou_cloth_fit": 0.9214415923535498,
+  "iou_body": 0.7801110245911934,
+  "joint_px": 9.799153314261124,
+  "joints_used": 12,
+  "joint_px_fit": 8.526640555534396,
+  "height_px": 433.0
+ },
+ {
+  "name": "68757076df6c98e9d6ba6ed00870daef",
+  "iou_cloth": 0.9471044991735078,
+  "iou_cloth_fit": 0.942669146447995,
+  "iou_body": 0.8472515113173064,
+  "joint_px": 14.096239364898851,
+  "joints_used": 11,
+  "joint_px_fit": 14.001174658833799,
+  "height_px": 446.0
+ },
+ {
+  "name": "6c0a5def2287d9bfa4a42ee0ce9cb7f9",
+  "iou_cloth": 0.8988736440261557,
+  "iou_cloth_fit": 0.9002511797838332,
+  "iou_body": 0.5765265039181413,
+  "joint_px": 28.129154726937696,
+  "joints_used": 12,
+  "joint_px_fit": 8.245042656191309,
+  "height_px": 472.0
+ },
+ {
+  "name": "6f0029a9592a11530267b3a51413ae74",
+  "iou_cloth": 0.9216830085639817,
+  "iou_cloth_fit": 0.9114915933981181,
+  "iou_body": 0.8336067725423284,
+  "joint_px": 11.447160405994165,
+  "joints_used": 11,
+  "joint_px_fit": 7.065358845427278,
+  "height_px": 449.0
+ },
+ {
+  "name": "7530ae51e811b1878fae23ea243a3a30",
+  "iou_cloth": 0.9566691613336795,
+  "iou_cloth_fit": 0.951206334995292,
+  "iou_body": 0.8646093967194884,
+  "joint_px": 12.181769086228497,
+  "joints_used": 12,
+  "joint_px_fit": 8.721097118011647,
+  "height_px": 469.0
+ },
+ {
+  "name": "780047b55ee80b0dc2468ad16cab2278",
+  "iou_cloth": 0.9214005096623487,
+  "iou_cloth_fit": 0.9164103249966564,
+  "iou_body": 0.7997743471201739,
+  "joint_px": 6.002232265414885,
+  "joints_used": 12,
+  "joint_px_fit": 4.23981814116786,
+  "height_px": 457.0
+ },
+ {
+  "name": "7c6bb9410ea8debe3aca92e299fe2333",
+  "iou_cloth": 0.9252351179530289,
+  "iou_cloth_fit": 0.9200345758286732,
+  "iou_body": 0.7090756841505131,
+  "joint_px": 12.848647752959245,
+  "joints_used": 12,
+  "joint_px_fit": 14.026529990354913,
+  "height_px": 454.0
+ },
+ {
+  "name": "930c782d63e180208e0a55754d607f34",
+  "iou_cloth": 0.9531178880291307,
+  "iou_cloth_fit": 0.9475733756400087,
+  "iou_body": 0.7455424301462428,
+  "joint_px": 21.07906440937224,
+  "joints_used": 12,
+  "joint_px_fit": 16.48546681310707,
+  "height_px": 445.0
+ },
+ {
+  "name": "ab2192beaefb58e872ce55099cbed8fe",
+  "iou_cloth": 0.9403591851322373,
+  "iou_cloth_fit": 0.930142566191446,
+  "iou_body": 0.8117788135209738,
+  "joint_px": 8.758061343058479,
+  "joints_used": 12,
+  "joint_px_fit": 6.275133998283898,
+  "height_px": 488.0
+ },
+ {
+  "name": "baf3c945fa6b4349c59953a97740e70f",
+  "iou_cloth": 0.9469220304395884,
+  "iou_cloth_fit": 0.9372083065724685,
+  "iou_body": 0.6864185826025124,
+  "joint_px": 10.453408059346165,
+  "joints_used": 12,
+  "joint_px_fit": 11.171235047924037,
+  "height_px": 470.0
+ },
+ {
+  "name": "c7ca6894119f235caba568a7e01684af",
+  "iou_cloth": 0.9489863631839145,
+  "iou_cloth_fit": 0.9390459069875828,
+  "iou_body": 0.7306721686048494,
+  "joint_px": 7.625462418288259,
+  "joints_used": 12,
+  "joint_px_fit": 8.61014451375633,
+  "height_px": 465.0
+ },
+ {
+  "name": "d5241b4de0cebd2722b05d855a5a9ca6",
+  "iou_cloth": 0.9555239316924558,
+  "iou_cloth_fit": 0.8819611786805305,
+  "iou_body": 0.8286242033045103,
+  "joint_px": 10.959240357357055,
+  "joints_used": 12,
+  "joint_px_fit": 8.636878452015901,
+  "height_px": 449.0
+ },
+ {
+  "name": "d6fcd37df9983973af08af3f9267cd1e",
+  "iou_cloth": 0.9406041696213303,
+  "iou_cloth_fit": 0.9348900630645987,
+  "iou_body": 0.8597143531633616,
+  "joint_px": 7.088017679598624,
+  "joints_used": 12,
+  "joint_px_fit": 4.982132226135153,
+  "height_px": 468.0
+ },
+ {
+  "name": "d7e876bc5f9e8277d58e30bd83c7452f",
+  "iou_cloth": 0.9641905715084703,
+  "iou_cloth_fit": 0.9553680026105787,
+  "iou_body": 0.8624045202469394,
+  "joint_px": 11.00003200274737,
+  "joints_used": 12,
+  "joint_px_fit": 9.054497105160436,
+  "height_px": 464.0
+ },
+ {
+  "name": "da135ecd046333c0dc437a383325c90b",
+  "iou_cloth": 0.9613380860981628,
+  "iou_cloth_fit": 0.9542711607736961,
+  "iou_body": 0.835171996462319,
+  "joint_px": 6.862264002654572,
+  "joints_used": 12,
+  "joint_px_fit": 6.0227270927282675,
+  "height_px": 471.0
+ },
+ {
+  "name": "df90cff51a84dd602024ac3aa03ad182",
+  "iou_cloth": 0.9455211323369296,
+  "iou_cloth_fit": 0.9325506766857348,
+  "iou_body": 0.6937012036434613,
+  "joint_px": 11.775690424745013,
+  "joints_used": 12,
+  "joint_px_fit": 9.867101862994966,
+  "height_px": 444.0
+ },
+ {
+  "name": "e80b36c782ce869caef9abb55b37d464",
+  "iou_cloth": 0.9359587575142841,
+  "iou_cloth_fit": 0.8689343111249805,
+  "iou_body": 0.6970261991285983,
+  "joint_px": 14.165123874990881,
+  "joints_used": 12,
+  "joint_px_fit": 11.021549570163083,
+  "height_px": 469.0
+ }
+]

@@ -1,0 +1,600 @@
+[
+ {
+  "name": "00032_longshort_flying_eagle_f1",
+  "subject": "00032",
+  "outfit": "longshort",
+  "take": "longshort_flying_eagle",
+  "source": 1,
+  "targets": [
+   72,
+   143,
+   213,
+   284
+  ]
+ },
+ {
+  "name": "00032_longshort_shoulders_mill_f1",
+  "subject": "00032",
+  "outfit": "longshort",
+  "take": "longshort_shoulders_mill",
+  "source": 1,
+  "targets": [
+   51,
+   101,
+   152,
+   202
+  ]
+ },
+ {
+  "name": "00032_longshort_tilt_twist_left_f1",
+  "subject": "00032",
+  "outfit": "longshort",
+  "take": "longshort_tilt_twist_left",
+  "source": 1,
+  "targets": [
+   65,
+   185,
+   248,
+   312
+  ]
+ },
+ {
+  "name": "00032_shortlong_flying_eagle_f1",
+  "subject": "00032",
+  "outfit": "shortlong",
+  "take": "shortlong_flying_eagle",
+  "source": 1,
+  "targets": [
+   98,
+   195,
+   293,
+   390
+  ]
+ },
+ {
+  "name": "00032_shortlong_ATUsquat_f1",
+  "subject": "00032",
+  "outfit": "shortlong",
+  "take": "shortlong_ATUsquat",
+  "source": 1,
+  "targets": [
+   63,
+   125,
+   188,
+   250
+  ]
+ },
+ {
+  "name": "00032_shortshort_bend_back_and_front_f1",
+  "subject": "00032",
+  "outfit": "shortshort",
+  "take": "shortshort_bend_back_and_front",
+  "source": 1,
+  "targets": [
+   79,
+   157,
+   236,
+   314
+  ]
+ },
+ {
+  "name": "00032_shortshort_pose_model_f1",
+  "subject": "00032",
+  "outfit": "shortshort",
+  "take": "shortshort_pose_model",
+  "source": 1,
+  "targets": [
+   35,
+   70,
+   171,
+   205
+  ]
+ },
+ {
+  "name": "00032_shortshort_soccer_f1",
+  "subject": "00032",
+  "outfit": "shortshort",
+  "take": "shortshort_soccer",
+  "source": 1,
+  "targets": [
+   44,
+   87,
+   130,
+   173
+  ]
+ },
+ {
+  "name": "00122_shortlong_ballerina_spin_f1",
+  "subject": "00122",
+  "outfit": "shortlong",
+  "take": "shortlong_ballerina_spin",
+  "source": 1,
+  "targets": [
+   66,
+   131,
+   196,
+   261
+  ]
+ },
+ {
+  "name": "00122_shortlong_punching_f1",
+  "subject": "00122",
+  "outfit": "shortlong",
+  "take": "shortlong_punching",
+  "source": 1,
+  "targets": [
+   47,
+   92,
+   137,
+   183
+  ]
+ },
+ {
+  "name": "00122_shortlong_soccer_f1",
+  "subject": "00122",
+  "outfit": "shortlong",
+  "take": "shortlong_soccer",
+  "source": 1,
+  "targets": [
+   47,
+   95,
+   142,
+   188
+  ]
+ },
+ {
+  "name": "00122_shortshort_ballerina_spin_f1",
+  "subject": "00122",
+  "outfit": "shortshort",
+  "take": "shortshort_ballerina_spin",
+  "source": 1,
+  "targets": [
+   59,
+   116,
+   174,
+   231
+  ]
+ },
+ {
+  "name": "00122_shortshort_chicken_wings_f1",
+  "subject": "00122",
+  "outfit": "shortshort",
+  "take": "shortshort_chicken_wings",
+  "source": 1,
+  "targets": [
+   51,
+   101,
+   150,
+   200
+  ]
+ },
+ {
+  "name": "00122_shortshort_pose_model_f1",
+  "subject": "00122",
+  "outfit": "shortshort",
+  "take": "shortshort_pose_model",
+  "source": 1,
+  "targets": [
+   70,
+   139,
+   209,
+   278
+  ]
+ },
+ {
+  "name": "00122_shortshort_ATUsquat_f1",
+  "subject": "00122",
+  "outfit": "shortshort",
+  "take": "shortshort_ATUsquat",
+  "source": 1,
+  "targets": [
+   53,
+   106,
+   160,
+   212
+  ]
+ },
+ {
+  "name": "00122_shortshort_tilt_twist_left_f1",
+  "subject": "00122",
+  "outfit": "shortshort",
+  "take": "shortshort_tilt_twist_left",
+  "source": 1,
+  "targets": [
+   83,
+   165,
+   248,
+   330
+  ]
+ },
+ {
+  "name": "00127_shortlong_ballerina_spin_f1",
+  "subject": "00127",
+  "outfit": "shortlong",
+  "take": "shortlong_ballerina_spin",
+  "source": 1,
+  "targets": [
+   92,
+   162,
+   232,
+   302
+  ]
+ },
+ {
+  "name": "00127_shortlong_bend_back_and_front_f1",
+  "subject": "00127",
+  "outfit": "shortlong",
+  "take": "shortlong_bend_back_and_front",
+  "source": 1,
+  "targets": [
+   78,
+   155,
+   234,
+   311
+  ]
+ },
+ {
+  "name": "00127_shortlong_hips_f1",
+  "subject": "00127",
+  "outfit": "shortlong",
+  "take": "shortlong_hips",
+  "source": 1,
+  "targets": [
+   94,
+   187,
+   280,
+   373
+  ]
+ },
+ {
+  "name": "00127_shortlong_pose_model_f1",
+  "subject": "00127",
+  "outfit": "shortlong",
+  "take": "shortlong_pose_model",
+  "source": 1,
+  "targets": [
+   123,
+   245,
+   398,
+   573
+  ]
+ },
+ {
+  "name": "00127_shortlong_ATUsquat_f1",
+  "subject": "00127",
+  "outfit": "shortlong",
+  "take": "shortlong_ATUsquat",
+  "source": 1,
+  "targets": [
+   66,
+   131,
+   195,
+   260
+  ]
+ },
+ {
+  "name": "00127_shortlong_soccer_f1",
+  "subject": "00127",
+  "outfit": "shortlong",
+  "take": "shortlong_soccer",
+  "source": 1,
+  "targets": [
+   87,
+   174,
+   261,
+   347
+  ]
+ },
+ {
+  "name": "02474_longlong_ROM_lower_f1",
+  "subject": "02474",
+  "outfit": "longlong",
+  "take": "longlong_ROM_lower",
+  "source": 1,
+  "targets": [
+   205,
+   333,
+   453,
+   573
+  ]
+ },
+ {
+  "name": "02474_longlong_bend_twist_f1",
+  "subject": "02474",
+  "outfit": "longlong",
+  "take": "longlong_bend_twist",
+  "source": 1,
+  "targets": [
+   71,
+   142,
+   249,
+   319
+  ]
+ },
+ {
+  "name": "02474_longlong_move_shoulders_f1",
+  "subject": "02474",
+  "outfit": "longlong",
+  "take": "longlong_move_shoulders",
+  "source": 1,
+  "targets": [
+   66,
+   131,
+   195,
+   260
+  ]
+ },
+ {
+  "name": "02474_longlong_ATUsquat_f1",
+  "subject": "02474",
+  "outfit": "longlong",
+  "take": "longlong_ATUsquat",
+  "source": 1,
+  "targets": [
+   47,
+   93,
+   139,
+   185
+  ]
+ },
+ {
+  "name": "02474_longshort_ROM_lower_f1",
+  "subject": "02474",
+  "outfit": "longshort",
+  "take": "longshort_ROM_lower",
+  "source": 1,
+  "targets": [
+   219,
+   361,
+   503,
+   645
+  ]
+ },
+ {
+  "name": "02474_longshort_improvise_f1",
+  "subject": "02474",
+  "outfit": "longshort",
+  "take": "longshort_improvise",
+  "source": 1,
+  "targets": [
+   85,
+   168,
+   251,
+   335
+  ]
+ },
+ {
+  "name": "02474_longshort_rotate_hips_f1",
+  "subject": "02474",
+  "outfit": "longshort",
+  "take": "longshort_rotate_hips",
+  "source": 1,
+  "targets": [
+   88,
+   175,
+   262,
+   349
+  ]
+ },
+ {
+  "name": "02474_longshort_walk_march_f243",
+  "subject": "02474",
+  "outfit": "longshort",
+  "take": "longshort_walk_march",
+  "source": 243,
+  "targets": [
+   268,
+   293,
+   319,
+   344
+  ]
+ },
+ {
+  "name": "03284_longlong_hips_f1",
+  "subject": "03284",
+  "outfit": "longlong",
+  "take": "longlong_hips",
+  "source": 1,
+  "targets": [
+   53,
+   105,
+   156,
+   208
+  ]
+ },
+ {
+  "name": "03284_longlong_simple_f1",
+  "subject": "03284",
+  "outfit": "longlong",
+  "take": "longlong_simple",
+  "source": 1,
+  "targets": [
+   45,
+   89,
+   132,
+   176
+  ]
+ },
+ {
+  "name": "03284_longlong_ATUsquat_f1",
+  "subject": "03284",
+  "outfit": "longlong",
+  "take": "longlong_ATUsquat",
+  "source": 1,
+  "targets": [
+   49,
+   97,
+   144,
+   192
+  ]
+ },
+ {
+  "name": "03284_longshort_simple_f1",
+  "subject": "03284",
+  "outfit": "longshort",
+  "take": "longshort_simple",
+  "source": 1,
+  "targets": [
+   37,
+   73,
+   109,
+   145
+  ]
+ },
+ {
+  "name": "03284_shortlong_punching_f1",
+  "subject": "03284",
+  "outfit": "shortlong",
+  "take": "shortlong_punching",
+  "source": 1,
+  "targets": [
+   66,
+   131,
+   197,
+   262
+  ]
+ },
+ {
+  "name": "03284_shortlong_twist_tilt_left_f1",
+  "subject": "03284",
+  "outfit": "shortlong",
+  "take": "shortlong_twist_tilt_left",
+  "source": 1,
+  "targets": [
+   97,
+   193,
+   288,
+   384
+  ]
+ },
+ {
+  "name": "03284_shortshort_punching_f1",
+  "subject": "03284",
+  "outfit": "shortshort",
+  "take": "shortshort_punching",
+  "source": 1,
+  "targets": [
+   55,
+   110,
+   165,
+   219
+  ]
+ },
+ {
+  "name": "03284_shortshort_twist_tilt_left_f1",
+  "subject": "03284",
+  "outfit": "shortshort",
+  "take": "shortshort_twist_tilt_left",
+  "source": 1,
+  "targets": [
+   78,
+   155,
+   232,
+   309
+  ]
+ },
+ {
+  "name": "03394_longlong_ROM_lower_f1",
+  "subject": "03394",
+  "outfit": "longlong",
+  "take": "longlong_ROM_lower",
+  "source": 1,
+  "targets": [
+   185,
+   410,
+   595,
+   779
+  ]
+ },
+ {
+  "name": "03394_longlong_bend_twist_f1",
+  "subject": "03394",
+  "outfit": "longlong",
+  "take": "longlong_bend_twist",
+  "source": 1,
+  "targets": [
+   95,
+   189,
+   282,
+   397
+  ]
+ },
+ {
+  "name": "03394_longlong_move_shoulders_f1",
+  "subject": "03394",
+  "outfit": "longlong",
+  "take": "longlong_move_shoulders",
+  "source": 1,
+  "targets": [
+   75,
+   150,
+   225,
+   299
+  ]
+ },
+ {
+  "name": "03394_longlong_ATUsquat_f1",
+  "subject": "03394",
+  "outfit": "longlong",
+  "take": "longlong_ATUsquat",
+  "source": 1,
+  "targets": [
+   66,
+   131,
+   196,
+   261
+  ]
+ },
+ {
+  "name": "03394_longlong_walk_march_f1",
+  "subject": "03394",
+  "outfit": "longlong",
+  "take": "longlong_walk_march",
+  "source": 1,
+  "targets": [
+   68,
+   134,
+   200,
+   266
+  ]
+ },
+ {
+  "name": "03394_longshort_ROM_upper_f1",
+  "subject": "03394",
+  "outfit": "longshort",
+  "take": "longshort_ROM_upper",
+  "source": 1,
+  "targets": [
+   138,
+   411,
+   650,
+   813
+  ]
+ },
+ {
+  "name": "03394_longshort_rotate_hips_f1",
+  "subject": "03394",
+  "outfit": "longshort",
+  "take": "longshort_rotate_hips",
+  "source": 1,
+  "targets": [
+   86,
+   171,
+   256,
+   341
+  ]
+ },
+ {
+  "name": "03394_longshort_twist_tilt_f1",
+  "subject": "03394",
+  "outfit": "longshort",
+  "take": "longshort_twist_tilt",
+  "source": 1,
+  "targets": [
+   124,
+   247,
+   370,
+   493
+  ]
+ }
+]

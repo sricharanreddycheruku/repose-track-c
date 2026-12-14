@@ -1,0 +1,210 @@
+[
+ {
+  "name": "00122_Inner_Take5_f00001",
+  "subject": "00122",
+  "outfit": "Inner",
+  "take": "Take5",
+  "source": "00001",
+  "targets": [
+   "00038",
+   "00075",
+   "00113",
+   "00150"
+  ]
+ },
+ {
+  "name": "00122_Inner_Take8_f00011",
+  "subject": "00122",
+  "outfit": "Inner",
+  "take": "Take8",
+  "source": "00011",
+  "targets": [
+   "00048",
+   "00085",
+   "00123",
+   "00160"
+  ]
+ },
+ {
+  "name": "00122_Outer_Take11_f00001",
+  "subject": "00122",
+  "outfit": "Outer",
+  "take": "Take11",
+  "source": "00001",
+  "targets": [
+   "00026",
+   "00051",
+   "00075",
+   "00100"
+  ]
+ },
+ {
+  "name": "00122_Outer_Take16_f00016",
+  "subject": "00122",
+  "outfit": "Outer",
+  "take": "Take16",
+  "source": "00016",
+  "targets": [
+   "00078",
+   "00140",
+   "00203",
+   "00265"
+  ]
+ },
+ {
+  "name": "00123_Inner_Take3_f00001",
+  "subject": "00123",
+  "outfit": "Inner",
+  "take": "Take3",
+  "source": "00001",
+  "targets": [
+   "00038",
+   "00075",
+   "00113",
+   "00150"
+  ]
+ },
+ {
+  "name": "00123_Inner_Take5_f00001",
+  "subject": "00123",
+  "outfit": "Inner",
+  "take": "Take5",
+  "source": "00001",
+  "targets": [
+   "00038",
+   "00075",
+   "00113",
+   "00150"
+  ]
+ },
+ {
+  "name": "00123_Outer_Take10_f00001",
+  "subject": "00123",
+  "outfit": "Outer",
+  "take": "Take10",
+  "source": "00001",
+  "targets": [
+   "00041",
+   "00081",
+   "00120",
+   "00160"
+  ]
+ },
+ {
+  "name": "00123_Outer_Take11_f00001",
+  "subject": "00123",
+  "outfit": "Outer",
+  "take": "Take11",
+  "source": "00001",
+  "targets": [
+   "00038",
+   "00075",
+   "00113",
+   "00150"
+  ]
+ },
+ {
+  "name": "00190_Inner_Take2_f00011",
+  "subject": "00190",
+  "outfit": "Inner",
+  "take": "Take2",
+  "source": "00011",
+  "targets": [
+   "00053",
+   "00095",
+   "00138",
+   "00180"
+  ]
+ },
+ {
+  "name": "00190_Inner_Take7_f00001",
+  "subject": "00190",
+  "outfit": "Inner",
+  "take": "Take7",
+  "source": "00001",
+  "targets": [
+   "00038",
+   "00075",
+   "00113",
+   "00150"
+  ]
+ },
+ {
+  "name": "00190_Outer_Take14_f00031",
+  "subject": "00190",
+  "outfit": "Outer",
+  "take": "Take14",
+  "source": "00031",
+  "targets": [
+   "00063",
+   "00095",
+   "00128",
+   "00160"
+  ]
+ },
+ {
+  "name": "00190_Outer_Take17_f00021",
+  "subject": "00190",
+  "outfit": "Outer",
+  "take": "Take17",
+  "source": "00021",
+  "targets": [
+   "00046",
+   "00071",
+   "00095",
+   "00120"
+  ]
+ },
+ {
+  "name": "00134_Inner_Take5_f00016",
+  "subject": "00134",
+  "outfit": "Inner",
+  "take": "Take5",
+  "source": "00016",
+  "targets": [
+   "00053",
+   "00090",
+   "00128",
+   "00165"
+  ]
+ },
+ {
+  "name": "00134_Inner_Take6_f00006",
+  "subject": "00134",
+  "outfit": "Inner",
+  "take": "Take6",
+  "source": "00006",
+  "targets": [
+   "00032",
+   "00058",
+   "00084",
+   "00110"
+  ]
+ },
+ {
+  "name": "00134_Outer_Take12_f00011",
+  "subject": "00134",
+  "outfit": "Outer",
+  "take": "Take12",
+  "source": "00011",
+  "targets": [
+   "00049",
+   "00088",
+   "00127",
+   "00165"
+  ]
+ },
+ {
+  "name": "00134_Outer_Take19_f00001",
+  "subject": "00134",
+  "outfit": "Outer",
+  "take": "Take19",
+  "source": "00001",
+  "targets": [
+   "00041",
+   "00081",
+   "00120",
+   "00160"
+  ]
+ }
+]
