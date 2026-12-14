@@ -1,0 +1,901 @@
+[
+ {
+  "name": "00145_shortlong_hips_f1",
+  "subject": "00145",
+  "outfit": "shortlong",
+  "take": "shortlong_hips",
+  "old": {
+   "pa_pve_cm": 8.632365034949112,
+   "pa_mpjpe_cm": 6.991781357787675,
+   "scale": 1.0014655415434057
+  },
+  "init": {
+   "pa_pve_cm": 5.6228753277937855,
+   "pa_mpjpe_cm": 4.734207809269079,
+   "scale": 0.9135000034436587
+  },
+  "sil": {
+   "pa_pve_cm": 6.48463690919925,
+   "pa_mpjpe_cm": 5.508372103479417,
+   "scale": 0.9385182617415838
+  },
+  "silkp": {
+   "pa_pve_cm": 9.960074892063126,
+   "pa_mpjpe_cm": 8.339025349098774,
+   "scale": 0.915190657177938
+  },
+  "full": {
+   "pa_pve_cm": 8.334545246111382,
+   "pa_mpjpe_cm": 6.938737092225773,
+   "scale": 0.9176280761288884
+  }
+ },
+ {
+  "name": "00145_shortlong_punching_f1",
+  "subject": "00145",
+  "outfit": "shortlong",
+  "take": "shortlong_punching",
+  "old": {
+   "pa_pve_cm": 8.477557633580442,
+   "pa_mpjpe_cm": 7.211398897122462,
+   "scale": 0.9773585542599816
+  },
+  "init": {
+   "pa_pve_cm": 5.853899661092445,
+   "pa_mpjpe_cm": 4.7672287702823,
+   "scale": 0.9139772090528627
+  },
+  "sil": {
+   "pa_pve_cm": 6.922164883596123,
+   "pa_mpjpe_cm": 5.805128935985954,
+   "scale": 0.9426767639248251
+  },
+  "silkp": {
+   "pa_pve_cm": 10.580914720510009,
+   "pa_mpjpe_cm": 9.068406401067469,
+   "scale": 0.9141375275587461
+  },
+  "full": {
+   "pa_pve_cm": 8.432016602121147,
+   "pa_mpjpe_cm": 7.204680929682112,
+   "scale": 0.9187277766977592
+  }
+ },
+ {
+  "name": "00145_shortlong_simple_f1",
+  "subject": "00145",
+  "outfit": "shortlong",
+  "take": "shortlong_simple",
+  "old": {
+   "pa_pve_cm": 7.084853539630527,
+   "pa_mpjpe_cm": 5.9017741736664275,
+   "scale": 1.0150967302250171
+  },
+  "init": {
+   "pa_pve_cm": 5.643833873270312,
+   "pa_mpjpe_cm": 4.70378152070625,
+   "scale": 0.9196066636328861
+  },
+  "sil": {
+   "pa_pve_cm": 6.504781037804428,
+   "pa_mpjpe_cm": 5.4220352001627425,
+   "scale": 0.9433927443249384
+  },
+  "silkp": {
+   "pa_pve_cm": 10.564086885165649,
+   "pa_mpjpe_cm": 9.045094466844368,
+   "scale": 0.9186897103047506
+  },
+  "full": {
+   "pa_pve_cm": 8.88215432856895,
+   "pa_mpjpe_cm": 7.640198773973229,
+   "scale": 0.9253956433116938
+  }
+ },
+ {
+  "name": "00145_shortlong_twist_tilt_left_f1",
+  "subject": "00145",
+  "outfit": "shortlong",
+  "take": "shortlong_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 6.321984259858068,
+   "pa_mpjpe_cm": 5.506417505557761,
+   "scale": 0.9751350862771475
+  },
+  "init": {
+   "pa_pve_cm": 5.3538192178290185,
+   "pa_mpjpe_cm": 4.423834613511693,
+   "scale": 0.9152013975716207
+  },
+  "sil": {
+   "pa_pve_cm": 6.896964296739343,
+   "pa_mpjpe_cm": 5.883632928868736,
+   "scale": 0.9395664687555025
+  },
+  "silkp": {
+   "pa_pve_cm": 8.555455712652181,
+   "pa_mpjpe_cm": 7.499848293143936,
+   "scale": 0.9176001442875698
+  },
+  "full": {
+   "pa_pve_cm": 5.708878580291351,
+   "pa_mpjpe_cm": 5.051250066433414,
+   "scale": 0.9255515414931934
+  }
+ },
+ {
+  "name": "00159_longlong_pose_model_f1",
+  "subject": "00159",
+  "outfit": "longlong",
+  "take": "longlong_pose_model",
+  "old": {
+   "pa_pve_cm": 5.765848462332223,
+   "pa_mpjpe_cm": 4.890075109958017,
+   "scale": 1.0147446489795613
+  },
+  "init": {
+   "pa_pve_cm": 4.159756080120827,
+   "pa_mpjpe_cm": 3.7097704138903094,
+   "scale": 0.9514359829857855
+  },
+  "sil": {
+   "pa_pve_cm": 4.354699868134008,
+   "pa_mpjpe_cm": 3.5757646403389285,
+   "scale": 0.9518361705614815
+  },
+  "silkp": {
+   "pa_pve_cm": 5.171775926161973,
+   "pa_mpjpe_cm": 4.772090369926241,
+   "scale": 0.965716831490228
+  },
+  "full": {
+   "pa_pve_cm": 5.603905327249741,
+   "pa_mpjpe_cm": 5.209456791202386,
+   "scale": 0.9661343341496987
+  }
+ },
+ {
+  "name": "00159_longlong_ATUsquat_f1",
+  "subject": "00159",
+  "outfit": "longlong",
+  "take": "longlong_ATUsquat",
+  "old": {
+   "pa_pve_cm": 12.44800915781382,
+   "pa_mpjpe_cm": 9.703277552914498,
+   "scale": 0.9942039840870526
+  },
+  "init": {
+   "pa_pve_cm": 3.6348173844673175,
+   "pa_mpjpe_cm": 3.167232311520064,
+   "scale": 0.9526016233344101
+  },
+  "sil": {
+   "pa_pve_cm": 4.044901210093971,
+   "pa_mpjpe_cm": 3.3811282016542883,
+   "scale": 0.9522656813443006
+  },
+  "silkp": {
+   "pa_pve_cm": 8.612080201998108,
+   "pa_mpjpe_cm": 7.178648131874132,
+   "scale": 0.9507033069294566
+  },
+  "full": {
+   "pa_pve_cm": 10.710178670358035,
+   "pa_mpjpe_cm": 8.648311992736717,
+   "scale": 0.9335898797419658
+  }
+ },
+ {
+  "name": "00159_longlong_twist_tilt_left_f1",
+  "subject": "00159",
+  "outfit": "longlong",
+  "take": "longlong_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 26.02522231672729,
+   "pa_mpjpe_cm": 22.672012885232927,
+   "scale": 0.9823214857078854
+  },
+  "init": {
+   "pa_pve_cm": 3.481508904695177,
+   "pa_mpjpe_cm": 3.0259781738726015,
+   "scale": 0.9517390732169845
+  },
+  "sil": {
+   "pa_pve_cm": 6.66996601233541,
+   "pa_mpjpe_cm": 5.77882993413654,
+   "scale": 0.9566379945429242
+  },
+  "silkp": {
+   "pa_pve_cm": 8.409607234950826,
+   "pa_mpjpe_cm": 6.966547462261342,
+   "scale": 0.9340438827697335
+  },
+  "full": {
+   "pa_pve_cm": 8.028405196241835,
+   "pa_mpjpe_cm": 6.617667375136911,
+   "scale": 0.9326384159923544
+  }
+ },
+ {
+  "name": "00159_longshort_pose_model_f1",
+  "subject": "00159",
+  "outfit": "longshort",
+  "take": "longshort_pose_model",
+  "old": {
+   "pa_pve_cm": 7.994045658316949,
+   "pa_mpjpe_cm": 6.534914253955458,
+   "scale": 0.9862083127621041
+  },
+  "init": {
+   "pa_pve_cm": 4.140644586749282,
+   "pa_mpjpe_cm": 3.744801971673913,
+   "scale": 0.9464409277575382
+  },
+  "sil": {
+   "pa_pve_cm": 7.859714255596339,
+   "pa_mpjpe_cm": 6.886376565016581,
+   "scale": 0.9458608084967776
+  },
+  "silkp": {
+   "pa_pve_cm": 9.784575898181707,
+   "pa_mpjpe_cm": 8.282005491848281,
+   "scale": 0.9201154229817295
+  },
+  "full": {
+   "pa_pve_cm": 9.934842872629535,
+   "pa_mpjpe_cm": 8.401933301646151,
+   "scale": 0.9179583763642822
+  }
+ },
+ {
+  "name": "00159_longshort_ATUsquat_f1",
+  "subject": "00159",
+  "outfit": "longshort",
+  "take": "longshort_ATUsquat",
+  "old": {
+   "pa_pve_cm": 11.365239030682115,
+   "pa_mpjpe_cm": 9.276848732493647,
+   "scale": 0.9863937193072037
+  },
+  "init": {
+   "pa_pve_cm": 4.674064859129596,
+   "pa_mpjpe_cm": 4.170610805820222,
+   "scale": 0.9471231707220973
+  },
+  "sil": {
+   "pa_pve_cm": 8.807863241730805,
+   "pa_mpjpe_cm": 7.689139352541819,
+   "scale": 0.9483784397461856
+  },
+  "silkp": {
+   "pa_pve_cm": 12.225481232499593,
+   "pa_mpjpe_cm": 10.338247859395024,
+   "scale": 0.9147262812842525
+  },
+  "full": {
+   "pa_pve_cm": 12.247704746643192,
+   "pa_mpjpe_cm": 10.33387280781729,
+   "scale": 0.913111347574443
+  }
+ },
+ {
+  "name": "00159_longshort_twist_tilt_left_f1",
+  "subject": "00159",
+  "outfit": "longshort",
+  "take": "longshort_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 26.452163423441867,
+   "pa_mpjpe_cm": 23.41046648102127,
+   "scale": 0.9527782334126569
+  },
+  "init": {
+   "pa_pve_cm": 3.977597961060845,
+   "pa_mpjpe_cm": 3.603130930721103,
+   "scale": 0.9535236309996622
+  },
+  "sil": {
+   "pa_pve_cm": 6.515587245701247,
+   "pa_mpjpe_cm": 5.7119797081158445,
+   "scale": 0.9551577269010195
+  },
+  "silkp": {
+   "pa_pve_cm": 8.698541619592225,
+   "pa_mpjpe_cm": 7.3726533391643185,
+   "scale": 0.9325154396937823
+  },
+  "full": {
+   "pa_pve_cm": 8.847203759092084,
+   "pa_mpjpe_cm": 7.461563227693739,
+   "scale": 0.9302806610420119
+  }
+ },
+ {
+  "name": "00159_shortlong_pose_model_f1",
+  "subject": "00159",
+  "outfit": "shortlong",
+  "take": "shortlong_pose_model",
+  "old": {
+   "pa_pve_cm": 26.47587888351862,
+   "pa_mpjpe_cm": 22.826545837137413,
+   "scale": 0.9368715877534296
+  },
+  "init": {
+   "pa_pve_cm": 3.042814143399667,
+   "pa_mpjpe_cm": 2.8279443610049535,
+   "scale": 0.9497849244981234
+  },
+  "sil": {
+   "pa_pve_cm": 5.369025059157774,
+   "pa_mpjpe_cm": 4.742095373222174,
+   "scale": 0.9558336778119038
+  },
+  "silkp": {
+   "pa_pve_cm": 8.866752390550591,
+   "pa_mpjpe_cm": 7.412876752376514,
+   "scale": 0.926431881155534
+  },
+  "full": {
+   "pa_pve_cm": 8.864682684471882,
+   "pa_mpjpe_cm": 7.405033441903846,
+   "scale": 0.9260266048590784
+  }
+ },
+ {
+  "name": "00159_shortlong_ATUsquat_f1",
+  "subject": "00159",
+  "outfit": "shortlong",
+  "take": "shortlong_ATUsquat",
+  "old": {
+   "pa_pve_cm": 30.729034319372197,
+   "pa_mpjpe_cm": 25.81035577496679,
+   "scale": 0.8744044844331488
+  },
+  "init": {
+   "pa_pve_cm": 4.156420291993211,
+   "pa_mpjpe_cm": 3.6466338918939836,
+   "scale": 0.9517069884752575
+  },
+  "sil": {
+   "pa_pve_cm": 7.322172206667654,
+   "pa_mpjpe_cm": 5.584194081110722,
+   "scale": 0.9698725991037365
+  },
+  "silkp": {
+   "pa_pve_cm": 9.454066637632968,
+   "pa_mpjpe_cm": 8.970188811021206,
+   "scale": 0.9756614919892558
+  },
+  "full": {
+   "pa_pve_cm": 10.867914150100944,
+   "pa_mpjpe_cm": 10.006424306598106,
+   "scale": 0.9614856355635245
+  }
+ },
+ {
+  "name": "00159_shortlong_twist_tilt_left_f1",
+  "subject": "00159",
+  "outfit": "shortlong",
+  "take": "shortlong_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 7.461491379487291,
+   "pa_mpjpe_cm": 6.369216433759325,
+   "scale": 1.0099997530098213
+  },
+  "init": {
+   "pa_pve_cm": 3.1116469857864573,
+   "pa_mpjpe_cm": 2.728215727446562,
+   "scale": 0.9512925217691808
+  },
+  "sil": {
+   "pa_pve_cm": 5.852473743532454,
+   "pa_mpjpe_cm": 5.014439625376085,
+   "scale": 0.9576198736162017
+  },
+  "silkp": {
+   "pa_pve_cm": 7.2252379047582265,
+   "pa_mpjpe_cm": 6.225232733023792,
+   "scale": 0.943028599867541
+  },
+  "full": {
+   "pa_pve_cm": 5.219168423141253,
+   "pa_mpjpe_cm": 4.361027275768576,
+   "scale": 0.9464641396176983
+  }
+ },
+ {
+  "name": "00159_shortshort_pose_model_f1",
+  "subject": "00159",
+  "outfit": "shortshort",
+  "take": "shortshort_pose_model",
+  "old": {
+   "pa_pve_cm": 7.405002884019114,
+   "pa_mpjpe_cm": 5.979576662726685,
+   "scale": 0.9941322390009604
+  },
+  "init": {
+   "pa_pve_cm": 4.291724280090243,
+   "pa_mpjpe_cm": 3.7937861959805472,
+   "scale": 0.9538112145863276
+  },
+  "sil": {
+   "pa_pve_cm": 7.591762169871317,
+   "pa_mpjpe_cm": 6.664655056380847,
+   "scale": 0.9560199740527189
+  },
+  "silkp": {
+   "pa_pve_cm": 9.298768520303902,
+   "pa_mpjpe_cm": 7.874898050926234,
+   "scale": 0.9293019338977185
+  },
+  "full": {
+   "pa_pve_cm": 9.550401570996051,
+   "pa_mpjpe_cm": 8.05914537239734,
+   "scale": 0.9275932685292472
+  }
+ },
+ {
+  "name": "00159_shortshort_ATUsquat_f1",
+  "subject": "00159",
+  "outfit": "shortshort",
+  "take": "shortshort_ATUsquat",
+  "old": {
+   "pa_pve_cm": 5.402559164664047,
+   "pa_mpjpe_cm": 4.65794332780897,
+   "scale": 1.0140324609876372
+  },
+  "init": {
+   "pa_pve_cm": 3.4181907114089665,
+   "pa_mpjpe_cm": 2.9306044566721288,
+   "scale": 0.956044798156956
+  },
+  "sil": {
+   "pa_pve_cm": 7.475383006834716,
+   "pa_mpjpe_cm": 6.5159014860770625,
+   "scale": 0.9570601371627511
+  },
+  "silkp": {
+   "pa_pve_cm": 9.389925655003633,
+   "pa_mpjpe_cm": 7.931196508808893,
+   "scale": 0.9259577131734764
+  },
+  "full": {
+   "pa_pve_cm": 9.713238506615053,
+   "pa_mpjpe_cm": 8.182709837345216,
+   "scale": 0.9242067276618172
+  }
+ },
+ {
+  "name": "00159_shortshort_twist_tilt_left_f1",
+  "subject": "00159",
+  "outfit": "shortshort",
+  "take": "shortshort_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 6.615482706268574,
+   "pa_mpjpe_cm": 5.525541018634261,
+   "scale": 1.0188089160315061
+  },
+  "init": {
+   "pa_pve_cm": 3.492616619527631,
+   "pa_mpjpe_cm": 3.1171112095005267,
+   "scale": 0.9543397720471236
+  },
+  "sil": {
+   "pa_pve_cm": 5.017225699558078,
+   "pa_mpjpe_cm": 4.418034226046,
+   "scale": 0.9544611378154465
+  },
+  "silkp": {
+   "pa_pve_cm": 7.508484127514977,
+   "pa_mpjpe_cm": 6.426553931822269,
+   "scale": 0.9461995282909978
+  },
+  "full": {
+   "pa_pve_cm": 6.503950014838083,
+   "pa_mpjpe_cm": 5.502180839155981,
+   "scale": 0.9481485740530564
+  }
+ },
+ {
+  "name": "03331_longshort_chicken_wings_f1",
+  "subject": "03331",
+  "outfit": "longshort",
+  "take": "longshort_chicken_wings",
+  "old": {
+   "pa_pve_cm": 3.97159815441792,
+   "pa_mpjpe_cm": 3.2608510726306825,
+   "scale": 0.9873223276908932
+  },
+  "init": {
+   "pa_pve_cm": 3.2866409506682857,
+   "pa_mpjpe_cm": 2.857202485601897,
+   "scale": 0.9448820532551906
+  },
+  "sil": {
+   "pa_pve_cm": 5.174486273901067,
+   "pa_mpjpe_cm": 4.5431851728182036,
+   "scale": 0.9544715240218331
+  },
+  "silkp": {
+   "pa_pve_cm": 8.056971733998546,
+   "pa_mpjpe_cm": 6.965796737851564,
+   "scale": 0.9378831920245069
+  },
+  "full": {
+   "pa_pve_cm": 7.688105506050295,
+   "pa_mpjpe_cm": 6.685040095950057,
+   "scale": 0.9356492689947293
+  }
+ },
+ {
+  "name": "03331_longshort_hips_f1",
+  "subject": "03331",
+  "outfit": "longshort",
+  "take": "longshort_hips",
+  "old": {
+   "pa_pve_cm": 14.230548298173632,
+   "pa_mpjpe_cm": 11.913283521121375,
+   "scale": 0.931045508355912
+  },
+  "init": {
+   "pa_pve_cm": 9.653875859863447,
+   "pa_mpjpe_cm": 8.701023861530931,
+   "scale": 0.9264283332623664
+  },
+  "sil": {
+   "pa_pve_cm": 13.11129025095212,
+   "pa_mpjpe_cm": 11.480289298579994,
+   "scale": 0.9178440551626016
+  },
+  "silkp": {
+   "pa_pve_cm": 16.253010282892244,
+   "pa_mpjpe_cm": 13.79081431809135,
+   "scale": 0.8707925191934845
+  },
+  "full": {
+   "pa_pve_cm": 16.08161139538554,
+   "pa_mpjpe_cm": 13.656510212816666,
+   "scale": 0.871072842619772
+  }
+ },
+ {
+  "name": "03331_longshort_punching_f1",
+  "subject": "03331",
+  "outfit": "longshort",
+  "take": "longshort_punching",
+  "old": {
+   "pa_pve_cm": 3.697804398287769,
+   "pa_mpjpe_cm": 3.076810078760837,
+   "scale": 0.9748306405435406
+  },
+  "init": {
+   "pa_pve_cm": 2.748771345449886,
+   "pa_mpjpe_cm": 2.391033225785445,
+   "scale": 0.9443731322592158
+  },
+  "sil": {
+   "pa_pve_cm": 5.864746192694528,
+   "pa_mpjpe_cm": 5.304829658236977,
+   "scale": 0.9500455563390688
+  },
+  "silkp": {
+   "pa_pve_cm": 7.176259272708306,
+   "pa_mpjpe_cm": 6.337714125719739,
+   "scale": 0.9361088356409037
+  },
+  "full": {
+   "pa_pve_cm": 6.432661560924643,
+   "pa_mpjpe_cm": 5.706207494750786,
+   "scale": 0.9364256942919561
+  }
+ },
+ {
+  "name": "03331_longshort_simple_f1",
+  "subject": "03331",
+  "outfit": "longshort",
+  "take": "longshort_simple",
+  "old": {
+   "pa_pve_cm": 3.1677040000310885,
+   "pa_mpjpe_cm": 2.6170159518990603,
+   "scale": 0.9847554042797643
+  },
+  "init": {
+   "pa_pve_cm": 3.27161830125274,
+   "pa_mpjpe_cm": 2.750511953138379,
+   "scale": 0.9470672508327664
+  },
+  "sil": {
+   "pa_pve_cm": 3.611392855886574,
+   "pa_mpjpe_cm": 3.04589379686858,
+   "scale": 0.9627125509290458
+  },
+  "silkp": {
+   "pa_pve_cm": 8.620149667652994,
+   "pa_mpjpe_cm": 7.4208160273281685,
+   "scale": 0.9343571899720057
+  },
+  "full": {
+   "pa_pve_cm": 8.642079100701794,
+   "pa_mpjpe_cm": 7.472670537621857,
+   "scale": 0.9306958512921123
+  }
+ },
+ {
+  "name": "03331_longshort_twist_tilt_left_f1",
+  "subject": "03331",
+  "outfit": "longshort",
+  "take": "longshort_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 4.314652475837045,
+   "pa_mpjpe_cm": 3.551616949993192,
+   "scale": 0.9676957509652603
+  },
+  "init": {
+   "pa_pve_cm": 2.7657854666562844,
+   "pa_mpjpe_cm": 2.3862995176118744,
+   "scale": 0.9492489584020554
+  },
+  "sil": {
+   "pa_pve_cm": 3.5906990278301847,
+   "pa_mpjpe_cm": 3.1347602878298226,
+   "scale": 0.96575108027919
+  },
+  "silkp": {
+   "pa_pve_cm": 6.767918888673038,
+   "pa_mpjpe_cm": 6.0687107753834795,
+   "scale": 0.9403861149703312
+  },
+  "full": {
+   "pa_pve_cm": 6.208854856815563,
+   "pa_mpjpe_cm": 5.595358824194271,
+   "scale": 0.9391808902260342
+  }
+ },
+ {
+  "name": "03331_shortshort_chicken_wings_f1",
+  "subject": "03331",
+  "outfit": "shortshort",
+  "take": "shortshort_chicken_wings",
+  "old": {
+   "pa_pve_cm": 27.11555224884492,
+   "pa_mpjpe_cm": 21.644921981457188,
+   "scale": 0.8676905060912393
+  },
+  "init": {
+   "pa_pve_cm": 2.651754281596325,
+   "pa_mpjpe_cm": 2.3676451316472695,
+   "scale": 0.9503582135309019
+  },
+  "sil": {
+   "pa_pve_cm": 3.990027505263786,
+   "pa_mpjpe_cm": 3.6666764492783477,
+   "scale": 0.9602126718052322
+  },
+  "silkp": {
+   "pa_pve_cm": 7.025963188949487,
+   "pa_mpjpe_cm": 6.111398628724446,
+   "scale": 0.9381711737483895
+  },
+  "full": {
+   "pa_pve_cm": 7.143971311846449,
+   "pa_mpjpe_cm": 6.20712344443386,
+   "scale": 0.9339572132070205
+  }
+ },
+ {
+  "name": "03331_shortshort_hips_f1",
+  "subject": "03331",
+  "outfit": "shortshort",
+  "take": "shortshort_hips",
+  "old": {
+   "pa_pve_cm": 25.99693659120308,
+   "pa_mpjpe_cm": 21.762481846856854,
+   "scale": 0.9050151086922344
+  },
+  "init": {
+   "pa_pve_cm": 4.811480525158003,
+   "pa_mpjpe_cm": 4.151560368123219,
+   "scale": 0.9502626016007042
+  },
+  "sil": {
+   "pa_pve_cm": 5.883980303238329,
+   "pa_mpjpe_cm": 5.06854439672859,
+   "scale": 0.9610322619579036
+  },
+  "silkp": {
+   "pa_pve_cm": 6.36745175088229,
+   "pa_mpjpe_cm": 5.746687709141585,
+   "scale": 0.9519452751673306
+  },
+  "full": {
+   "pa_pve_cm": 7.304887779721259,
+   "pa_mpjpe_cm": 6.785093777874961,
+   "scale": 0.9466784954007563
+  }
+ },
+ {
+  "name": "03331_shortshort_punching_f1",
+  "subject": "03331",
+  "outfit": "shortshort",
+  "take": "shortshort_punching",
+  "old": {
+   "pa_pve_cm": 29.449469442683096,
+   "pa_mpjpe_cm": 25.15259663351475,
+   "scale": 0.8455414742454068
+  },
+  "init": {
+   "pa_pve_cm": 3.149206482482169,
+   "pa_mpjpe_cm": 2.698892160322271,
+   "scale": 0.9515401789133033
+  },
+  "sil": {
+   "pa_pve_cm": 6.322238856839285,
+   "pa_mpjpe_cm": 5.653963227002425,
+   "scale": 0.9620674896405987
+  },
+  "silkp": {
+   "pa_pve_cm": 7.928465661683493,
+   "pa_mpjpe_cm": 6.908291953038289,
+   "scale": 0.9407514487769041
+  },
+  "full": {
+   "pa_pve_cm": 7.635653341902933,
+   "pa_mpjpe_cm": 6.6483577829780165,
+   "scale": 0.9387251825159437
+  }
+ },
+ {
+  "name": "03331_shortshort_simple_f1",
+  "subject": "03331",
+  "outfit": "shortshort",
+  "take": "shortshort_simple",
+  "old": {
+   "pa_pve_cm": 23.683457435162044,
+   "pa_mpjpe_cm": 19.65967766435793,
+   "scale": 0.8794225057182393
+  },
+  "init": {
+   "pa_pve_cm": 3.8393239827548364,
+   "pa_mpjpe_cm": 3.241766963656037,
+   "scale": 0.9500817838849227
+  },
+  "sil": {
+   "pa_pve_cm": 7.895763515509745,
+   "pa_mpjpe_cm": 7.077131544654379,
+   "scale": 0.9517895623815792
+  },
+  "silkp": {
+   "pa_pve_cm": 9.740887785654577,
+   "pa_mpjpe_cm": 8.44982545219986,
+   "scale": 0.9294035880763686
+  },
+  "full": {
+   "pa_pve_cm": 8.92510544865256,
+   "pa_mpjpe_cm": 7.7734515291006625,
+   "scale": 0.9312326185386769
+  }
+ },
+ {
+  "name": "03331_shortshort_twist_tilt_left_f1",
+  "subject": "03331",
+  "outfit": "shortshort",
+  "take": "shortshort_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 28.904714929124037,
+   "pa_mpjpe_cm": 24.079025744959896,
+   "scale": 0.9045945519288143
+  },
+  "init": {
+   "pa_pve_cm": 3.3124494571499437,
+   "pa_mpjpe_cm": 2.746430641990308,
+   "scale": 0.9481870745122145
+  },
+  "sil": {
+   "pa_pve_cm": 5.825031381638912,
+   "pa_mpjpe_cm": 5.148722584895599,
+   "scale": 0.9585579324179729
+  },
+  "silkp": {
+   "pa_pve_cm": 6.534697109971852,
+   "pa_mpjpe_cm": 5.59586195192945,
+   "scale": 0.9421410221547937
+  },
+  "full": {
+   "pa_pve_cm": 6.61806363333152,
+   "pa_mpjpe_cm": 5.683831152244109,
+   "scale": 0.9397576586742408
+  }
+ },
+ {
+  "name": "03383_shortlong_pose_model_f1",
+  "subject": "03383",
+  "outfit": "shortlong",
+  "take": "shortlong_pose_model",
+  "old": {
+   "pa_pve_cm": 4.177564649761194,
+   "pa_mpjpe_cm": 3.8182306179362144,
+   "scale": 1.0231465370304988
+  },
+  "init": {
+   "pa_pve_cm": 2.749107667723446,
+   "pa_mpjpe_cm": 2.534845946640178,
+   "scale": 0.974834447843146
+  },
+  "sil": {
+   "pa_pve_cm": 2.6237199038344907,
+   "pa_mpjpe_cm": 2.1314184903364164,
+   "scale": 0.9900308495881658
+  },
+  "silkp": {
+   "pa_pve_cm": 9.14856444714324,
+   "pa_mpjpe_cm": 7.9605708155022326,
+   "scale": 0.9580284430543812
+  },
+  "full": {
+   "pa_pve_cm": 8.94825238124578,
+   "pa_mpjpe_cm": 7.760871512504759,
+   "scale": 0.9556638519077427
+  }
+ },
+ {
+  "name": "03383_shortlong_ATUsquat_f1",
+  "subject": "03383",
+  "outfit": "shortlong",
+  "take": "shortlong_ATUsquat",
+  "old": {
+   "pa_pve_cm": 6.307846895082149,
+   "pa_mpjpe_cm": 5.375136657499263,
+   "scale": 1.0302136139503413
+  },
+  "init": {
+   "pa_pve_cm": 2.917734115758913,
+   "pa_mpjpe_cm": 2.701579239335961,
+   "scale": 0.9725744543145426
+  },
+  "sil": {
+   "pa_pve_cm": 5.810556088341804,
+   "pa_mpjpe_cm": 4.777029989586406,
+   "scale": 0.9830605815743052
+  },
+  "silkp": {
+   "pa_pve_cm": 7.0882818391609685,
+   "pa_mpjpe_cm": 5.992518976876218,
+   "scale": 0.9683474676207655
+  },
+  "full": {
+   "pa_pve_cm": 7.524841432079846,
+   "pa_mpjpe_cm": 6.437968527181328,
+   "scale": 0.9653389216416165
+  }
+ },
+ {
+  "name": "03383_shortlong_twist_tilt_left_f1",
+  "subject": "03383",
+  "outfit": "shortlong",
+  "take": "shortlong_twist_tilt_left",
+  "old": {
+   "pa_pve_cm": 26.545195878245597,
+   "pa_mpjpe_cm": 20.46997942011678,
+   "scale": 0.9025662292007809
+  },
+  "init": {
+   "pa_pve_cm": 2.1542291251957555,
+   "pa_mpjpe_cm": 1.8676937862206768,
+   "scale": 0.9773246517499814
+  },
+  "sil": {
+   "pa_pve_cm": 5.065828518046818,
+   "pa_mpjpe_cm": 4.503526489126694,
+   "scale": 0.9907219014835207
+  },
+  "silkp": {
+   "pa_pve_cm": 7.875084048358048,
+   "pa_mpjpe_cm": 6.678572118737598,
+   "scale": 0.9710099109760487
+  },
+  "full": {
+   "pa_pve_cm": 7.449503402852069,
+   "pa_mpjpe_cm": 6.356010921421694,
+   "scale": 0.9722115182883339
+  }
+ }
+]

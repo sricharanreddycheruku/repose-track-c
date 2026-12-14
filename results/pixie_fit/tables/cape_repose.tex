@@ -1,0 +1,18 @@
+\begin{tabular}{lcccccc}
+\toprule
+Method & Chamfer (cm) & P2S (cm) & Chamfer near joints (cm) & Normal & New pen. (\%) & Stretch (\%) \\
+\midrule
+ECON avatarizer (released) & 3.18 $\pm$ 2.35 & 2.93 $\pm$ 2.36 & 2.66 $\pm$ 1.65 & 0.144 $\pm$ 0.070 & 13.10 $\pm$ 4.41 & 9.18 $\pm$ 3.00 \\
+ECON avatarizer, body joints & 1.75 $\pm$ 0.46 & 1.63 $\pm$ 0.52 & 1.79 $\pm$ 0.54 & 0.088 $\pm$ 0.023 & 1.59 $\pm$ 1.50 & 8.90 $\pm$ 3.02 \\
+kNN weights + LBS & 1.81 $\pm$ 0.54 & 1.53 $\pm$ 0.37 & 1.74 $\pm$ 0.48 & 0.098 $\pm$ 0.032 & 5.55 $\pm$ 4.89 & 16.64 $\pm$ 14.40 \\
+kNN weights + DQS & 2.27 $\pm$ 1.15 & 1.55 $\pm$ 0.40 & 1.90 $\pm$ 0.57 & 0.114 $\pm$ 0.052 & 5.08 $\pm$ 5.85 & 17.48 $\pm$ 16.35 \\
+nearest weights + LBS & 1.82 $\pm$ 0.55 & 1.53 $\pm$ 0.37 & 1.74 $\pm$ 0.49 & 0.099 $\pm$ 0.033 & 5.64 $\pm$ 5.07 & 15.87 $\pm$ 13.98 \\
+gated + inpainted weights, LBS & 1.74 $\pm$ 0.44 & 1.59 $\pm$ 0.46 & 1.74 $\pm$ 0.53 & 0.092 $\pm$ 0.025 & 4.61 $\pm$ 3.80 & 10.94 $\pm$ 7.52 \\
+gated + inpainted weights, DQS & 2.08 $\pm$ 0.88 & 1.63 $\pm$ 0.48 & 1.85 $\pm$ 0.54 & 0.102 $\pm$ 0.036 & 3.14 $\pm$ 3.05 & 11.60 $\pm$ 8.76 \\
++ body-anchored transport & 1.76 $\pm$ 0.46 & 1.59 $\pm$ 0.46 & 1.76 $\pm$ 0.53 & 0.093 $\pm$ 0.026 & 2.20 $\pm$ 3.27 & 12.18 $\pm$ 8.38 \\
++ penetration refinement & 1.76 $\pm$ 0.46 & 1.59 $\pm$ 0.46 & 1.76 $\pm$ 0.53 & 0.093 $\pm$ 0.026 & 2.12 $\pm$ 3.22 & 12.47 $\pm$ 8.34 \\
++ contact handling (full) & 1.73 $\pm$ 0.44 & 1.59 $\pm$ 0.46 & 1.74 $\pm$ 0.52 & 0.090 $\pm$ 0.024 & 1.85 $\pm$ 1.82 & 9.65 $\pm$ 4.54 \\
+full, source penetration also removed & 1.74 $\pm$ 0.44 & 1.59 $\pm$ 0.46 & 1.77 $\pm$ 0.52 & 0.090 $\pm$ 0.024 & 1.85 $\pm$ 1.81 & 10.08 $\pm$ 4.67 \\
+full, DQS away from the body & 1.83 $\pm$ 0.54 & 1.60 $\pm$ 0.47 & 1.76 $\pm$ 0.53 & 0.094 $\pm$ 0.027 & 1.70 $\pm$ 1.57 & 9.71 $\pm$ 4.75 \\
+\bottomrule
+\end{tabular}

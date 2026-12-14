@@ -1,0 +1,32 @@
+{
+ "takes": 16,
+ "pairs_per_method": 64,
+ "pose_deg_mean": 21.710946243503503,
+ "align_body_cm_mean": 1.3287934415426115,
+ "wins_vs_bodyJ_pct": {
+  "full": {
+   "chamfer": 51.5625,
+   "p2s": 37.5,
+   "chamfer_joint": 28.125,
+   "normal": 29.6875,
+   "penetration_new": 54.6875,
+   "penetration_vtx": 62.5
+  },
+  "full_clear": {
+   "chamfer": 62.5,
+   "p2s": 70.3125,
+   "chamfer_joint": 70.3125,
+   "normal": 54.6875,
+   "penetration_new": 64.0625,
+   "penetration_vtx": 100.0
+  },
+  "full_phys_clear": {
+   "chamfer": 71.875,
+   "p2s": 62.5,
+   "chamfer_joint": 76.5625,
+   "normal": 54.6875,
+   "penetration_new": 70.3125,
+   "penetration_vtx": 100.0
+  }
+ }
+}

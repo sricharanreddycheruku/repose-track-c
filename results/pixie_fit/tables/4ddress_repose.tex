@@ -1,0 +1,26 @@
+\begin{tabular}{lcccccccc}
+\toprule
+Method & Chamfer (cm) & P2S (cm) & Chamfer near joints (cm) & Normal & New pen. (\%) & Stretch (\%) & Chamfer Inner & Chamfer Outer \\
+\midrule
+ECON avatarizer (released) & 3.14 $\pm$ 1.65 & 3.25 $\pm$ 1.68 & 2.65 $\pm$ 1.29 & 0.181 $\pm$ 0.071 & 13.06 $\pm$ 3.01 & 8.78 $\pm$ 2.02 & 2.34 & 3.94 \\
+ECON avatarizer, body joints & 1.57 $\pm$ 0.37 & 1.64 $\pm$ 0.49 & 1.35 $\pm$ 0.31 & 0.099 $\pm$ 0.021 & 0.91 $\pm$ 0.78 & 8.61 $\pm$ 1.97 & 1.31 & 1.83 \\
+kNN weights + LBS & 1.86 $\pm$ 0.62 & 1.64 $\pm$ 0.46 & 1.41 $\pm$ 0.32 & 0.116 $\pm$ 0.037 & 5.82 $\pm$ 2.94 & 21.28 $\pm$ 14.95 & 1.73 & 1.99 \\
+kNN weights + DQS & 3.13 $\pm$ 2.56 & 1.61 $\pm$ 0.44 & 1.46 $\pm$ 0.40 & 0.138 $\pm$ 0.059 & 3.55 $\pm$ 2.70 & 22.47 $\pm$ 17.06 & 3.15 & 3.10 \\
+nearest weights + LBS & 1.86 $\pm$ 0.63 & 1.64 $\pm$ 0.47 & 1.41 $\pm$ 0.32 & 0.115 $\pm$ 0.035 & 5.69 $\pm$ 2.82 & 19.21 $\pm$ 12.21 & 1.73 & 1.99 \\
+gated + inpainted weights, LBS & 1.74 $\pm$ 0.47 & 1.67 $\pm$ 0.49 & 1.41 $\pm$ 0.32 & 0.111 $\pm$ 0.031 & 5.92 $\pm$ 2.89 & 16.36 $\pm$ 10.10 & 1.56 & 1.92 \\
+gated + inpainted weights, DQS & 2.42 $\pm$ 1.41 & 1.65 $\pm$ 0.47 & 1.45 $\pm$ 0.37 & 0.125 $\pm$ 0.045 & 4.18 $\pm$ 2.92 & 17.21 $\pm$ 10.78 & 2.34 & 2.49 \\
++ body-anchored transport & 1.75 $\pm$ 0.49 & 1.63 $\pm$ 0.48 & 1.38 $\pm$ 0.30 & 0.111 $\pm$ 0.032 & 1.11 $\pm$ 2.04 & 18.07 $\pm$ 11.34 & 1.59 & 1.91 \\
++ penetration refinement & 1.75 $\pm$ 0.49 & 1.63 $\pm$ 0.48 & 1.38 $\pm$ 0.30 & 0.111 $\pm$ 0.032 & 0.96 $\pm$ 1.99 & 18.14 $\pm$ 11.36 & 1.59 & 1.91 \\
++ contact handling (full) & 1.68 $\pm$ 0.47 & 1.68 $\pm$ 0.53 & 1.45 $\pm$ 0.41 & 0.105 $\pm$ 0.026 & 0.87 $\pm$ 1.62 & 10.03 $\pm$ 3.50 & 1.46 & 1.90 \\
+full, source penetration also removed & 1.60 $\pm$ 0.43 & 1.60 $\pm$ 0.52 & 1.34 $\pm$ 0.39 & 0.101 $\pm$ 0.025 & 0.81 $\pm$ 1.52 & 12.27 $\pm$ 6.47 & 1.39 & 1.82 \\
+full, DQS away from the body & 1.91 $\pm$ 1.08 & 1.68 $\pm$ 0.52 & 1.45 $\pm$ 0.40 & 0.109 $\pm$ 0.028 & 0.77 $\pm$ 1.55 & 10.13 $\pm$ 3.57 & 1.89 & 1.92 \\
+full, held objects rigid & 1.68 $\pm$ 0.47 & 1.68 $\pm$ 0.53 & 1.45 $\pm$ 0.41 & 0.105 $\pm$ 0.026 & 0.87 $\pm$ 1.62 & 10.03 $\pm$ 3.50 & 1.46 & 1.90 \\
+full + cloth physics & 1.63 $\pm$ 0.41 & 1.73 $\pm$ 0.56 & 1.46 $\pm$ 0.43 & 0.103 $\pm$ 0.024 & 0.56 $\pm$ 0.77 & 7.46 $\pm$ 3.10 & 1.38 & 1.88 \\
+full, source penetration removed + cloth physics & 1.56 $\pm$ 0.38 & 1.64 $\pm$ 0.55 & 1.35 $\pm$ 0.40 & 0.100 $\pm$ 0.023 & 0.42 $\pm$ 0.52 & 8.54 $\pm$ 5.07 & 1.31 & 1.80 \\
+cloth physics, no collision & 1.57 $\pm$ 0.39 & 1.65 $\pm$ 0.55 & 1.36 $\pm$ 0.42 & 0.100 $\pm$ 0.023 & 0.95 $\pm$ 1.09 & 7.72 $\pm$ 3.39 & 1.32 & 1.81 \\
+cloth physics, no bending & 1.55 $\pm$ 0.38 & 1.64 $\pm$ 0.55 & 1.34 $\pm$ 0.40 & 0.100 $\pm$ 0.023 & 0.42 $\pm$ 0.52 & 8.08 $\pm$ 4.84 & 1.31 & 1.80 \\
+cloth physics, uniform attachment & 1.55 $\pm$ 0.38 & 1.64 $\pm$ 0.55 & 1.34 $\pm$ 0.40 & 0.099 $\pm$ 0.022 & 0.40 $\pm$ 0.52 & 8.72 $\pm$ 4.99 & 1.31 & 1.80 \\
+cloth physics, 5 iterations & 1.59 $\pm$ 0.41 & 1.64 $\pm$ 0.55 & 1.35 $\pm$ 0.40 & 0.100 $\pm$ 0.024 & 0.43 $\pm$ 0.73 & 9.10 $\pm$ 5.99 & 1.38 & 1.80 \\
+cloth physics, 40 iterations & 1.55 $\pm$ 0.38 & 1.64 $\pm$ 0.55 & 1.34 $\pm$ 0.40 & 0.100 $\pm$ 0.023 & 0.42 $\pm$ 0.51 & 8.14 $\pm$ 4.10 & 1.31 & 1.80 \\
+\bottomrule
+\end{tabular}
