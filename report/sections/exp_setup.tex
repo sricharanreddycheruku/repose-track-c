@@ -1,0 +1,13 @@
+\section{Experiments}
+\label{sec:exp}
+
+\paragraph{Data and protocol.} The in-the-wild set is the 34 test images released with ECON, each re-posed to 16 frames of ECON's example dance
+(544 meshes per method). Besides ECON's released avatarizer we evaluate a stronger variant
+posed with the fitted body's joints (``body joints'').
+
+\paragraph{Metrics.} \emph{Penetration rate}: the fraction of surface area (100k samples) more than 2\,mm inside the target body (fast winding number). \emph{New} penetration further requires depth to increase by more than 2\,mm from the reconstruction. \emph{Vertex} penetration counts vertices, and \emph{cloth-vertex} penetration (the target's measure) counts cloth vertices without further exclusions. Cloth vertices are weighted most strongly outside the head, neck and hands. \emph{Cloth} area penetration uses each method's own skinning weights and excludes penetrating samples whose closest body point remains inside after a 3\,mm outward probe. \emph{Self-int.} reports that buried portion of the penetrating area. \emph{Silhouette IoU} and \emph{2D landmark error} compare with the image
+(u2net~\cite{qin2020u2net}, Keypoint R-CNN~\cite{he2017maskrcnn}, both unused by the fit); volume change and edge stretch grow when surfaces tear.
+\emph{Tests:} targets from one source are not independent, so we compare per-source mean
+differences (Wilcoxon $p_S$, 95\% bootstrap interval over sources); lower or higher means $p_S<0.05$ with an interval excluding zero, else tie
+(\texttt{results/tables/stats*.md}; main ones in \cref{tab:stats}). Holm correction within each file keeps
+85 of 93 main and 603 of 839 secondary verdicts (no 12-source motion test passes); the 8 main ones that fail are flagged where used and listed in Appendix~\ref{sec:holm}. \emph{Ours} (``the default'') is one fixed method for every single-frame result: 40 refinement iterations in step 4, cloth stage, fitted hands, light smoothing, face kept. Only long sequences use a separate motion preset (\cref{sec:physexp}).

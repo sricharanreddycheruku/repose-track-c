@@ -1,0 +1,17 @@
+\begin{abstract}
+ECON recovers a clothed surface from one image, frozen in the photo's pose. Copying the skinning weights of the nearest body vertex
+fails for loose garments, accidental contacts (a hand on the hip) and tight clothing that sinks into a bending body.
+Our training-free re-posing stage (i) gates body weights by distance and normal agreement and inpaints the rest harmonically,
+(ii) cuts contacts found on the rest-pose body, (iii) moves near-body vertices with their anchor on the deforming body, and
+(iv) reduces remaining penetrations with a Laplacian-regularised field and a projective-dynamics cloth stage.
+On 34 in-the-wild images, vertices inside the body fall from 22.4\% with ECON's avatarizer (8.3\% with
+body joints) to 0.44\%, while face similarity stays at 0.86 (avatarizer 0.79, body joints 0.87). On CAPE, Chamfer distance falls from 2.14 to 1.36\,cm.
+Our source-penetration step is modular: added to ECON's body-joint avatarizer it lowers 4D-DRESS Chamfer from 1.57 to 1.48\,cm (CAPE 1.38 to 1.35).
+Against this ECON + our step, the rest of our stage keeps Chamfer within 0.04\,cm (1.46 against 1.48 on 4D-DRESS, 1.60 against 1.64 on 28 unseen people; CAPE 0.013 worse)
+and lowers cloth penetration (unseen people 0.30 against 1.57\%, lower for all 28) and edge stretch (4D-DRESS 7.2 against 9.5\%).
+Against the body-joint variant, 4D-DRESS Chamfer falls from 1.57 to 1.46\,cm in all 52 takes and for each of the 4 people
+(smallest per-person gain 0.054\,cm, 95\% interval [0.033, 0.079]), and from 1.68 to 1.60\,cm on 28 people unseen when the
+default was fixed ($-0.08$ [$-0.18$, $-0.04$], lower for 26). Leave-one-out runs credit the gain to removing the cloth ECON placed inside
+the body (57\%), fitted hands (20\%) and the cloth stage (16\%). Cloth penetration meets the 1\% target on every set and in every frame
+(cloth vertices: at most 0.026\%; cloth area: 0.52\% in the wild, 0.25 on CAPE, 0.23 on 4D-DRESS), below every ECON baseline.
+\end{abstract}

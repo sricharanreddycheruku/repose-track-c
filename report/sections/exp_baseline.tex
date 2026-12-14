@@ -1,0 +1,12 @@
+\subsection{Stage 1: ECON baseline and body fit}
+\label{sec:baseline}
+We run ECON at the released commit with the paper's settings on one RTX 4060 Ti 16\,GB. On ECON's CAPE benchmark (100 scans $\times$ 3 views,
+ECON$_\mathrm{EX}$) we reach Chamfer/P2S 0.943/0.942\,cm and normal error 0.0373 against
+0.926/0.917\,cm and 0.0367 in the paper~\cite{xiu2023econ}, a gap of at most 2.7\%. The notebook ran end to end on a free Kaggle T4 (1.4\,h, before the final default).
+
+\paragraph{Body fit.} ECON's PIXIE fit is off by
+more than 15\,cm (PA-PVE) on 10 of our 29 CAPE sources. Multi-HMR~\cite{baradel2024multihmr}
+lowers PA-PVE from 14.0 to 4.0\,cm but pokes through ECON's surface (re-posed Chamfer 2.18\,cm). Refined to ECON's silhouette, 2D joints and normals (our Stage 1), it leaves 0.9\% of the
+cloth inside (PIXIE 3.1\%) and re-posed Chamfer falls from 1.73 to 1.39\,cm (\emph{full}; 1.36 for the default), at a cost in body accuracy: PA-PVE rises from 4.0 to 8.4\,cm (still below PIXIE's 14.0), since the fit follows the clothed surface. ECON's fit was used when Multi-HMR missed a person. Per image: 0.9\,s Multi-HMR, 29\,s refinement (136\,s with the exact rasteriser all scored runs used), $53\pm2$\,s ECON (11.3\,GiB peak);
+ECON's avatarizer spends 66\,s once per image on its canonical mesh, then 0.17\,s per frame;
+ours takes 4.7\,s per frame (one worker, setup cached across frames). The reconstructions match the image: silhouette IoU $0.94\pm0.02$, 2D landmark error $11.3\pm4.1$\,px ($2.4\pm0.9$\% of body height).

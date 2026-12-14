@@ -1,0 +1,24 @@
+\section{Introduction}
+ICON~\cite{xiu2022icon} and its
+explicit successor ECON~\cite{xiu2023econ} recover a clothed 3D human from one photograph: they fit a parametric body (SMPL-X~\cite{pavlakos2019smplx}, via
+PIXIE~\cite{feng2021pixie}) and carve the clothed surface from predicted normal maps. The result is frozen in the photograph's pose; for games or try-on it must be \emph{animation-ready}: follow new poses without
+tearing, cloth sinking into the body or losing the person's appearance. ECON's ``avatarizer'' re-meshes the reconstruction in a
+canonical pose and copies nearest SMPL-X skinning weights, which fails in three frequent cases.
+\textbf{Loose clothing} (skirts, coats, long hair) is torn between limbs that move apart.
+\textbf{Accidental contacts} (hands on hips, an arm on the torso) are fused into one surface, which
+skinning stretches into a membrane. \textbf{Tight clothing} follows the bones but not the deforming body
+surface, so it penetrates the skin at bent joints.
+
+\paragraph{Relation to learned avatars.} Animatable avatars are learned from many poses
+(ARCH~\cite{huang2020arch}, ARCH++~\cite{he2021archpp}, SCANimate~\cite{saito2021scanimate}, SNARF~\cite{chen2021snarf}) or from priors that replace the reconstruction: Gaussians
+(LHM~\cite{qiu2025lhm}, Forwardrobe~\cite{jin2026forwardrobe}, AniGS~\cite{qiu2025anigs}, Disco4D~\cite{pang2025disco4d}), generated views or videos (AdaHuman~\cite{huang2025adahuman}, PERSONA~\cite{sim2025persona}), motion-dependent cloth (DynaAvatar~\cite{kwon2026dynaavatar}), or predicted weights without body-cloth interaction
+(FRESA~\cite{wang2025fresa}); garment models (SkiRT~\cite{ma2022skirt}, CloSET~\cite{zhang2023closet}) are fitted to scans; TERZI~\cite{bilgic2026terzi} generates garments with a trained, penetration-penalised generator. Ours needs no training, keeps ECON's surface apart from light body smoothing and the hands, and enforces clearance explicitly; LHM (public single-image code) is our learned baseline.
+\textbf{Contributions.} (1) A modular \textbf{source-penetration step}: our refinement also removes the cloth ECON already placed
+inside its own body (except on the head). It improves ECON's own body-joint avatarizer (4D-DRESS Chamfer 1.57 to 1.48\,cm), so
+\emph{ECON + our step} is our strongest baseline and isolates what the rest adds. (2) Over it, \textbf{confidence-gated weights with harmonic inpainting},
+\textbf{rest-pose contact reasoning} that cuts and caps fused surfaces, \textbf{body-anchored transport} (clearance loss zero at body vertices, $\le d(1-\cos\psi)/(1-Kd)$ in faces, \cref{prop:transport})
+and a \textbf{projective-dynamics cloth stage} keep Chamfer close (4D-DRESS 1.46 against 1.48; CAPE 0.013\,cm worse) and lower cloth penetration
+(28 unseen people: 0.30 against 1.57\%, lower for every one) and stretch (4D-DRESS 7.2 against 9.5\%, CAPE 5.5 against 8.0\%; Table~\ref{tab:twobytwo}).
+(3) \textbf{Evidence per person and per component}: bootstrap intervals for each of the four 4D-DRESS development subjects, a run on 28 unseen people,
+and leave-one-out ablations that attribute the gain (\cref{tab:byperson_main,tab:loo_main}). Selection rules were fixed before each test-set run, but the default was chosen on the same
+test sets; 28 unseen people are the clean check. We evaluate on \textbf{in-the-wild images}, \textbf{CAPE}, \textbf{4D-DRESS} and long motions.

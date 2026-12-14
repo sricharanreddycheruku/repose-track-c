@@ -1,0 +1,26 @@
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, node distance=2.2mm,
+  th/.style={inner sep=0pt, anchor=south}, lab/.style={align=center, inner sep=1pt, anchor=north},
+  st/.style={draw, rounded corners=2pt, align=center, fill=blue!8, inner sep=2pt},
+  ar/.style={-{Latex[length=1.8mm]}, thick}]
+\def\h{1.6cm}
+\node[th] (a) at (0.7,0) {\includegraphics[height=\h]{\figdir/pipeline_0.png}};
+\node[th] (b) at (4.1,0) {\includegraphics[height=\h]{\figdir/pipeline_1.png}};
+\node[th] (c) at (5.5,0) {\includegraphics[height=\h]{\figdir/pipeline_2.png}};
+\node[th] (d) at (11.1,0) {\includegraphics[height=\h]{\figdir/pipeline_3.png}};
+\node[th] (e) at (16.2,0) {\includegraphics[height=\h]{\figdir/pipeline_4.png}};
+\node[lab] at (a.south) {Input image};
+\node[lab] at (4.8,0) {ECON~\cite{xiu2023econ} mesh $\mathbf{X}$, fit $\theta_s$};
+\node[lab] at (d.south) {Skin groups, cut};
+\node[lab] at (e.south) {Re-posed $\mathbf{Y}$, $\theta_t$};
+\draw[ar] (1.6,0.65) -- node[above=1pt] {ECON} (3.3,0.65);
+\draw[ar] (6.3,0.65) -- node[st, midway] {\textbf{1. Weights}, \textbf{2. Contacts}\\gate, inpaint; cut, cap} (10.2,0.65);
+\draw[ar] (12.0,0.65) -- node[st, midway] {\textbf{3. Posing}, \textbf{4. Refinement}\\anchored LBS; cloth stage} (15.3,0.65);
+\end{tikzpicture}
+\vspace{-2mm}
+\caption{Overview. Stage 1 is ECON; Stage 2 (blue, ours) replaces ECON's avatarizer. Steps target loose garments (1), accidental contacts (2),
+cloth ignoring the deforming body (3) and remaining penetrations (4). Fourth image: kinematic group of the top weight (hand cut off).}
+\label{fig:overview}
+\vspace{-3mm}
+\end{figure*}

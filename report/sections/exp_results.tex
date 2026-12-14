@@ -1,0 +1,22 @@
+\subsection{Stage 2: re-posing and ablation}
+\label{sec:results}
+\begin{table*}[t]\centering\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.78}
+\input{\tabdir/wild}
+\caption{Re-posing 34 in-the-wild reconstructions to 16 motion frames (544 meshes per row), mean $\pm$ std over meshes. After ECON's avatarizer (first two rows) each row adds one component, except the last (the default): cloth stage (30 iterations, edge-midpoint contacts), fitted hands, smoothing with the head kept, 40 refinement iterations. Other rows: 20 iterations, no cloth stage. Time: s per frame (cloth stage on the GPU; rows above the last were run on loaded boxes, noise about 5\,s); the last row's 4.73\,s is a rerun of all 544 frames with the per-frame cache (one worker, \cref{sec:baseline}); the main run, on loaded boxes before the cache, took 46.16\,s. Self-int.\ was recorded only in the runs of the last two rows.}
+\label{tab:wild}
+\end{table*}
+\begin{figure*}[t]\centering
+\includegraphics[height=3.6cm]{\figdir/qualitative.png}\hfill
+\includegraphics[height=3.6cm]{\figdir/heatmaps.png}
+\caption{Left: reconstructions re-posed and textured from the input; top ECON's avatarizer, bottom ours. Right: 4D-DRESS target scan, then its distance
+(blue 0 to yellow 5\,cm) to the avatarizer, body-joint variant and ours; mean over scan vertices 2.33, 1.90, 1.76\,cm (top, 00134) and 3.74, 1.54, 1.39\,cm (bottom, 00122).}
+\label{fig:qualitative}
+\end{figure*}
+
+\Cref{tab:wild} gives the ablation (each step against the row before it, 34 sources).
+Gating and inpainting lower the edge stretch of kNN
+weights from 25.2\% to 17.9\% ($p_S=10^{-10}$). \emph{Anchored transport} is the largest gain: new penetration
+drops from 7.9\% to 2.3\% ($p_S=10^{-10}$). The \emph{refinement} lowers new penetration to 1.8\% ($p_S=10^{-10}$) but dominates the run time.
+\emph{Contact handling} removes membranes between limbs that touch in the photograph
+(Figure~\ref{fig:contact}), lowering stretch from 20.6\% to 13.4\% ($p_S<10^{-8}$) and volume change from 4.3\% to
+3.1\% ($p_S<10^{-3}$, not after Holm); area penetration rises by 0.9 points while vertex penetration falls. The cost of the default is volume: pushing ECON's buried surface out raises volume change from 3.1\% to 4.3\%, and the default changes volume more than the body-joint avatarizer (4.28 against 1.74\%, $p_S=3\cdot10^{-7}$), with stretch tied (10.2 against 9.9\%).

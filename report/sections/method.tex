@@ -1,0 +1,123 @@
+\section{Method}
+\label{sec:method}
+
+\paragraph{Input.} ECON~\cite{xiu2023econ} returns a clothed mesh $\mathcal{M}=(\mathbf{X},\mathcal{F})$ and a
+fitted SMPL-X body~\cite{pavlakos2019smplx} with shape $\beta$ and pose $\theta_s$. We write $\mathbf{V}^s$ and
+$\mathbf{V}^t$ for the body vertices in the source pose $\theta_s$ and in a target pose $\theta_t$,
+$\mathcal{F}_b$ for the body faces, $\mathbf{W}_b\in\mathbb{R}^{|\mathbf{V}|\times 55}$ for the SMPL-X
+skinning weights and $\mathbf{T}_j$ for the relative joint transforms from $\theta_s$ to $\theta_t$. For
+every clothed vertex $\mathbf{x}_i$, $\mathbf{c}_i$ is its closest point on the source body, lying on face
+$f_i$ with barycentric coordinates $\mathbf{b}_i$ at distance $d_i$. Re-posing maps
+$\mathbf{X}$ to $\mathbf{Y}$ in four steps (\cref{fig:overview}), the last ending in the cloth stage of \cref{sec:phys}; each is switched off in the ablation.
+The default first smooths the ECON mesh with 3 Humphrey iterations (head kept) and replaces ECON's hands by the fitted SMPL-X hands; the mesh is then split to edges of at most 2\,cm.
+
+\subsection{Gated weights, harmonic inpainting}
+A vertex is \emph{confident} when
+\begin{equation}
+  d_i<\tau_d,\qquad \langle\mathbf{n}_i,\mathbf{n}_b(f_i)\rangle>\tau_n,\qquad i\notin\mathcal{A},
+\end{equation}
+with $\mathbf{n}_i$ the normal of a Laplacian-smoothed copy of $\mathcal{M}$, $\mathbf{n}_b$ the body face
+normal and $\mathcal{A}$ the contact-ambiguous vertices of \cref{sec:contact}. Confident vertices $\mathcal{K}$
+take the weights at their closest body point, $\tilde{\mathbf{w}}_i=\sum_k b_{ik}\mathbf{W}_b[\mathcal{F}_b(f_i,k)]$.
+All other weights (skirts, coat tails, hair, open jackets) are inpainted over the clothed surface,
+\begin{equation}
+  \mathbf{W}=\arg\min_{\mathbf{W}} \operatorname{tr}\!\left(\mathbf{W}^\top\mathbf{L}\,\mathbf{W}\right)
+  \;\;\text{s.t.}\;\; \mathbf{W}_{\mathcal{K}}=\tilde{\mathbf{W}}_{\mathcal{K}},
+  \label{eq:inpaint}
+\end{equation}
+Unlike inpainting with explicit simplex constraints~\cite{abdrashitov2023robust}, $\mathbf{L}$ is the intrinsic-Delaunay cotangent Laplacian~\cite{sharp2020laplacian}: its non-negative edge weights make, by the discrete maximum principle, every inpainted row a convex combination of
+confident rows (a skirt blends both legs and the pelvis) without constraints; a component with no confident vertex keeps its closest-point weights.
+
+\subsection{Contact handling}
+\label{sec:contact}
+ECON fuses the surface across accidental contacts (a hand on the hip). We split SMPL-X into five kinematic groups (torso with head, two arms with hands, two legs) and, for each vertex,
+measure the distance $d_{ig}$ to every group's surface (only surfaces facing the same way as
+$\mathbf{n}_i$). Let $g_1,g_2$ be the closest two groups, at closest points $\mathbf{p}_{i g_1},\mathbf{p}_{i g_2}$,
+and $\bar{\mathbf{p}}$ the same surface points on the body unposed to its rest pose. The vertex is ambiguous,
+$i\in\mathcal{A}$, when
+\begin{equation}
+\begin{gathered}
+  d_{ig_2}-d_{ig_1}<\delta_c,\qquad d_{ig_2}<\tau_d,\\
+  \|\bar{\mathbf{p}}_{ig_1}-\bar{\mathbf{p}}_{ig_2}\| > \|\mathbf{p}_{ig_1}-\mathbf{p}_{ig_2}\|+\rho .
+\end{gathered}
+  \label{eq:contact}
+\end{equation}
+The last test separates accidental from anatomical contact (armpits are also close in the
+rest pose, a hand and a hip are not). The \emph{bridges} are the faces whose corners lie in more than one group,
+are all near the body ($d_i<\tau_d$) and pass the rest-pose test of \cref{eq:contact} for that pair of groups at
+two or more corners.
+We remove bridges with their one-ring and close each hole \emph{per group} with a cap of concentric
+rings, smoothed and projected onto the group's body at the rim's median clearance.
+Ambiguous vertices are finally anchored to the body faces of the group their inpainted weights select.
+
+\subsection{Posing: body-anchored transport}
+Away from the body, vertices are posed by linear blend skinning,
+$\mathbf{y}_i^{\mathrm{lb}}=\sum_j w_{ij}\mathbf{T}_j\mathbf{x}_i$ (rotation part
+$\mathbf{M}_i=\sum_j w_{ij}\mathbf{R}_j$). Near the body, skinning ignores how the body surface itself
+deforms (a bent knee), so tight clothing drifts into or away from the skin. Such vertices are
+transported with their anchor on the body:
+\begin{equation}
+  \mathbf{y}_i^{\mathrm{an}}\!=\mathbf{p}^t_i\!+\mathbf{Q}_i(\mathbf{x}_i\!-\!\mathbf{p}^s_i),\,
+  \mathbf{p}^{s|t}_i\!=\!\textstyle\sum_k\! b_{ik}\mathbf{V}^{s|t}[\mathcal{F}_b(f_i,k)],
+\end{equation}
+where $\mathbf{Q}_i$ blends, with the barycentrics $\mathbf{b}_i$, per-body-vertex rotations
+$\mathbf{R}_v=\mathbf{R}_{\min}(\mathbf{R}^{\mathrm{dq}}_v\mathbf{n}^s_v\!\rightarrow\!\mathbf{n}^t_v)\,\mathbf{R}^{\mathrm{dq}}_v$:
+the dual-quaternion~\cite{kavan2007skinning} rotation of the body vertex, corrected by the smallest rotation mapping its
+source normal onto its target normal, so the offset keeps its length and angle to the surface. The two paths are blended with
+$\mathbf{y}_i=\alpha_i\mathbf{y}^{\mathrm{an}}_i+(1-\alpha_i)\mathbf{y}^{\mathrm{lb}}_i$,
+$\alpha_i=\mathcal{S}(e^{-d_i^2/\sigma^2})$, where $\mathcal{S}$ is ten steps of Laplacian smoothing on $\mathcal{M}$
+so the transition between the paths has no seam.
+\begin{proposition}\label{prop:transport}
+For $\mathbf{x}$ outside the source body at distance $d<1/K$ from smooth embedded bodies of reach $\ge1/K$, taking each path alone ($\alpha=1$ or $0$; the blend is not bounded), with $s_t$ the signed distance to the target body, $\mathbf{n},\mathbf{n}'$ the source and target normals at the anchor, $\mathbf{R}\mathbf{n}=\mathbf{n}'$ and $\psi\le60^\circ$ the angle between $\mathbf{Q}\mathbf{n}$ and $\mathbf{n}'$ (0 at body vertices): $0\le d-s_t(\mathbf{y}^{\mathrm{an}})\le d(1-\cos\psi)/(1-Kd)$, while skinning, if it maps the anchor to $\mathbf{p}^t$ with $\langle\mathbf{M}\mathbf{n},\mathbf{n}'\rangle\ge0$, loses at least $d\langle(\mathbf{R}-\mathbf{M})\mathbf{n},\mathbf{n}'\rangle-\tfrac K2d^2\|\mathbf{M}-\mathbf{R}\|^2$ (Appendix~\ref{sec:proofs}).
+\end{proposition}
+
+\subsection{Penetration-aware refinement}
+With $s_t(\cdot)$ the signed
+distance to the target body (sign from the fast winding number~\cite{barill2018fast}),
+$\mathbf{Y}^0$ the posed vertices and $\mathcal{C}$ the vertices that have violated
+$s_t(\mathbf{y}_i)\ge\phi_i$ so far and are not released,
+\begin{equation}
+  \textstyle\min\limits_{\mathbf{Y}}\sum\limits_{i\in\mathcal{C}}\!\|\mathbf{y}_i\!-\!\mathbf{y}_i^{\star}\|^2
+  \!+\!\mu\!\sum\limits_{i\notin\mathcal{C}}\!\|\mathbf{y}_i\!-\!\mathbf{y}^0_i\|^2
+  \!+\!\lambda\|\mathbf{L}_u(\mathbf{Y}\!-\!\mathbf{Y}^0)\|_F^2 .
+  \label{eq:refine}
+\end{equation}
+A current violator gets $\mathbf{y}^\star_i=\mathbf{y}_i+(\phi_i-s_t(\mathbf{y}_i))\,\mathbf{n}_b$, a push along the
+interpolated body normal to its allowed depth; an earlier violator that is now clear gets its current position as target,
+which discourages the smooth field from pulling it back. $\mathbf{L}_u$ is the graph Laplacian of $\mathcal{M}$. With
+$s_s$ the signed distance to the source body and $\mathcal{H}=\{i:\arg\max_j w_{ij}\in\{\text{head, jaw, eyes}\}\}$,
+the allowed depth is
+\begin{equation}
+  \phi_i=\begin{cases}\min(s_s(\mathbf{x}_i),\varepsilon) & i\in\mathcal{P},\\
+  \varepsilon & \text{otherwise.}\end{cases}
+  \label{eq:phi}
+\end{equation}
+where $\mathcal{P}$ is the set of vertices that keep their source depth: all vertices in the \emph{full} variant, only the head set $\mathcal{H}$ in the default, none when the source penetration is cleared.
+Cloth ECON placed under the body (hair under the scalp) may not go deeper; \emph{ours} clears it
+except on $\mathcal{H}$ (face and hair). Where the target body intersects itself, moving the cloth
+alone may not clear it, so vertex $i$ is released to $\mathbf{y}^0_i$ once
+$\|\mathbf{y}_i-\mathbf{y}^0_i\|>\kappa+\max(0,\phi_i-s_t(\mathbf{y}^0_i))$ (at most 40 iterations). Each iteration is a strictly convex quadratic ($\mu>0$) whose solution never enlarges the requested displacement in the weighted norm $\|\mathbf{W}^{1/2}\cdot\|$, the released set and the union of violators and released vertices only grow, and an early stop certifies $s_t\ge\phi_i-10^{-5}$\,m for every kept vertex (Proposition~\ref{prop:refine}).
+
+\subsection{Cloth stage}
+\label{sec:phys}
+A quasi-static solve relaxes the stretch skinning leaves in the refined result $\mathbf{S}$ by minimising
+\begin{equation}
+\begin{split}
+  \tfrac12\textstyle\big[&k_s\sum_{ij}(\|\mathbf{y}_i-\mathbf{y}_j\|-l_{ij})^2\\
+  &+k_b\sum_h(\theta_h-\theta_h^0)^2+\sum_i k_i\|\mathbf{y}_i-\mathbf{t}_i\|^2\big]
+\end{split}
+\end{equation}
+subject to $\mathbf{n}_i^\top(\mathbf{y}_i-\mathbf{u}_i)\ge\phi_i$ (planes at $\mathbf{u}_i$, the closest target-body point, with normal $\mathbf{n}_i$),
+with the edge lengths $l_{ij}$ and dihedral angles $\theta^0_h$ of the reconstruction. The attachment
+$k_i=k_\mathrm{far}+(k_\mathrm{near}-k_\mathrm{far})\alpha_i$ holds near-body cloth where it was posed and
+loose cloth only by $k_\mathrm{far}=g/2$\,cm; its target
+$\mathbf{t}_i=\mathbf{s}_i+\tfrac{g}{k_i}(\hat{\mathbf{g}}-\mathbf{M}_i\hat{\mathbf{g}})$ adds only the change of
+gravity direction, as the reconstruction already hangs under gravity. Projective
+dynamics~\cite{bouaziz2014projective} solves stretch and attachment, with edge-midpoint contacts; each of its 30 iterations ends with a
+bending projection of every hinge, $\Delta\mathbf{y}_h=-C_h\nabla C_h/(\|\nabla C_h\|^2+k_b^{-1})$ with
+$C_h=\theta_h-\theta^0_h$, and a collision projection
+$\mathbf{y}_i\leftarrow\mathbf{y}_i+\max(0,\phi_i-\mathbf{n}_i^\top(\mathbf{y}_i-\mathbf{u}_i))\,\mathbf{n}_i$; violated contacts also enter the global step with weight $10^6$, and 5 more rounds with planes refreshed at the current positions follow (an approximate solver, not an exact minimiser).
+On sequences, each frame is also pulled toward a prediction $\tilde{\mathbf{y}}_i$ of the previous frame's cloth: with $w_i=\max(\alpha_i,0.5)$ it blends the cloth carried in its body-anchor frame, $\mathbf{a}_i=\mathbf{p}^t_i+\mathbf{Q}_i\mathbf{Q}_i'^{-1}(\mathbf{y}'_i-\mathbf{p}'^t_i)$, with its offset from the skinned position rotated by the change of the blended skinning rotation. The term $\tfrac{k_t}{2}\sum_i\|\mathbf{y}_i-\tilde{\mathbf{y}}_i\|^2$, $k_t=3k_\mathrm{near}$ ($k_t=0$ only warm-starts from the previous frame), is added to the energy above.
+
+\paragraph{Parameters.} $\tau_d=5$\,cm, $\tau_n=0.5$, $\delta_c=2$\,cm, $\rho=3$\,cm, $\sigma=3$\,cm,
+$\lambda=1$, $\mu=0.1$, $\varepsilon=2$\,mm, $\kappa=3$\,cm, $k_s=2\cdot10^4$, $k_b=2$, $k_\mathrm{near}=3\cdot10^3$, fixed throughout. Re-posing runs on the CPU, the cloth stage on the GPU.
