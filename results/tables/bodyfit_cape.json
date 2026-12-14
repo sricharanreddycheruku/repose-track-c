@@ -1,0 +1,52 @@
+{
+ "old": {
+  "n": 29,
+  "pa_pve_cm": 14.00757873281089,
+  "pa_pve_median_cm": 8.477557633580442,
+  "pa_mpjpe_cm": 11.71206117744302,
+  "over_15cm": 10,
+  "source_chamfer": 2.8396003191663604,
+  "repose_chamfer": 1.7306520423581147,
+  "repose_vtx_pen": 3.646836914823061,
+  "pairs": 116,
+  "cloth_inside_pct": 3.060649654514065
+ },
+ "init": {
+  "n": 29,
+  "pa_pve_cm": 3.978214084487063,
+  "pa_pve_median_cm": 3.492616619527631,
+  "pa_mpjpe_cm": 3.46521925673692,
+  "over_15cm": 0,
+  "source_chamfer": 1.596620590724191,
+  "repose_chamfer": 2.179304259117026,
+  "repose_vtx_pen": 7.918734367897721,
+  "pairs": 116,
+  "cloth_inside_pct": 5.586362835641779
+ },
+ "sil": {
+  "n": 29,
+  "pa_pve_cm": 6.153761431742433,
+  "pa_pve_median_cm": 5.883980303238329,
+  "pa_mpjpe_cm": 5.3144027173950406,
+  "over_15cm": 0
+ },
+ "silkp": {
+  "n": 29,
+  "pa_pve_cm": 8.720328801285131,
+  "pa_pve_median_cm": 8.612080201998108,
+  "pa_mpjpe_cm": 7.5079687428664394,
+  "over_15cm": 1
+ },
+ "full": {
+  "n": 29,
+  "pa_pve_cm": 8.415613166585544,
+  "pa_pve_median_cm": 8.334545246111382,
+  "pa_mpjpe_cm": 7.234230663613442,
+  "over_15cm": 1,
+  "source_chamfer": 2.3714854975013786,
+  "repose_chamfer": 1.3940440589404797,
+  "repose_vtx_pen": 1.5218493326376406,
+  "pairs": 116,
+  "cloth_inside_pct": 0.9358795804631077
+ }
+}

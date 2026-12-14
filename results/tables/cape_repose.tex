@@ -1,0 +1,21 @@
+\begin{tabular}{lcccccc}
+\toprule
+Method & Chamfer (cm) & P2S (cm) & Chamfer near joints (cm) & Normal & New pen. (\%) & Stretch (\%) \\
+\midrule
+ECON avatarizer (released) & 2.14 $\pm$ 0.47 & 1.96 $\pm$ 0.37 & 1.83 $\pm$ 0.30 & 0.101 $\pm$ 0.027 & 10.78 $\pm$ 4.25 & 8.18 $\pm$ 3.50 \\
+ECON avatarizer, body joints & 1.38 $\pm$ 0.29 & 1.30 $\pm$ 0.27 & 1.45 $\pm$ 0.30 & 0.074 $\pm$ 0.019 & 0.76 $\pm$ 0.81 & 7.58 $\pm$ 3.18 \\
+body joints + our source-penetration step & 1.35 $\pm$ 0.29 & 1.28 $\pm$ 0.28 & 1.42 $\pm$ 0.31 & 0.076 $\pm$ 0.020 & 0.78 $\pm$ 0.85 & 8.02 $\pm$ 3.17 \\
+kNN weights + LBS & 1.39 $\pm$ 0.31 & 1.33 $\pm$ 0.29 & 1.44 $\pm$ 0.31 & 0.076 $\pm$ 0.019 & 1.68 $\pm$ 2.24 & 6.89 $\pm$ 2.69 \\
+kNN weights + DQS & 1.45 $\pm$ 0.33 & 1.37 $\pm$ 0.30 & 1.51 $\pm$ 0.32 & 0.078 $\pm$ 0.020 & 1.14 $\pm$ 1.41 & 6.72 $\pm$ 2.60 \\
+nearest weights + LBS & 1.40 $\pm$ 0.31 & 1.33 $\pm$ 0.29 & 1.44 $\pm$ 0.31 & 0.076 $\pm$ 0.019 & 1.67 $\pm$ 2.15 & 6.33 $\pm$ 2.29 \\
+gated + inpainted weights, LBS & 1.39 $\pm$ 0.31 & 1.34 $\pm$ 0.29 & 1.44 $\pm$ 0.31 & 0.076 $\pm$ 0.019 & 1.65 $\pm$ 2.14 & 6.21 $\pm$ 2.27 \\
+gated + inpainted weights, DQS & 1.45 $\pm$ 0.33 & 1.38 $\pm$ 0.31 & 1.51 $\pm$ 0.32 & 0.078 $\pm$ 0.020 & 1.13 $\pm$ 1.37 & 6.31 $\pm$ 2.43 \\
++ body-anchored transport & 1.39 $\pm$ 0.31 & 1.33 $\pm$ 0.29 & 1.44 $\pm$ 0.32 & 0.076 $\pm$ 0.020 & 0.70 $\pm$ 0.90 & 6.75 $\pm$ 2.39 \\
++ penetration refinement & 1.39 $\pm$ 0.31 & 1.33 $\pm$ 0.29 & 1.44 $\pm$ 0.32 & 0.076 $\pm$ 0.020 & 0.73 $\pm$ 0.90 & 6.98 $\pm$ 2.45 \\
++ contact handling (full) & 1.39 $\pm$ 0.31 & 1.32 $\pm$ 0.29 & 1.44 $\pm$ 0.32 & 0.076 $\pm$ 0.020 & 1.08 $\pm$ 1.10 & 6.49 $\pm$ 2.18 \\
+full, source penetration also removed & 1.39 $\pm$ 0.32 & 1.32 $\pm$ 0.30 & 1.45 $\pm$ 0.32 & 0.076 $\pm$ 0.020 & 1.08 $\pm$ 1.11 & 6.68 $\pm$ 2.16 \\
+full, DQS away from the body & 1.41 $\pm$ 0.32 & 1.33 $\pm$ 0.30 & 1.46 $\pm$ 0.32 & 0.077 $\pm$ 0.020 & 1.03 $\pm$ 1.08 & 6.51 $\pm$ 2.22 \\
+full, source penetration removed except head & 1.39 $\pm$ 0.32 & 1.32 $\pm$ 0.29 & 1.45 $\pm$ 0.32 & 0.076 $\pm$ 0.020 & 1.08 $\pm$ 1.11 & 6.63 $\pm$ 2.16 \\
+Ours (full + cloth stage) & 1.36 $\pm$ 0.29 & 1.30 $\pm$ 0.29 & 1.41 $\pm$ 0.31 & 0.074 $\pm$ 0.020 & 0.29 $\pm$ 0.39 & 5.49 $\pm$ 1.83 \\
+\bottomrule
+\end{tabular}

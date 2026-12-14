@@ -1,0 +1,24 @@
+{
+ "takes": 29,
+ "pairs_per_method": 116,
+ "pose_deg_mean": 26.633942240121154,
+ "align_body_cm_mean": 2.734435340162066,
+ "wins_vs_bodyJ_pct": {
+  "full": {
+   "chamfer": 31.896551724137932,
+   "p2s": 6.896551724137931,
+   "chamfer_joint": 64.65517241379311,
+   "normal": 12.068965517241379,
+   "penetration_new": 37.93103448275862,
+   "penetration_vtx": 86.20689655172413
+  },
+  "ours": {
+   "chamfer": 62.06896551724138,
+   "p2s": 43.103448275862064,
+   "chamfer_joint": 86.20689655172413,
+   "normal": 43.96551724137931,
+   "penetration_new": 92.24137931034483,
+   "penetration_vtx": 100.0
+  }
+ }
+}

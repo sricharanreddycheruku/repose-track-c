@@ -1,0 +1,17 @@
+\begin{tabular}{lrrrrr}
+\hline
+Removed & 4DD Chamfer & $\Delta$ [95\% CI] & $p_{\mathrm{Holm}}$ & Share & $\Delta$ near-joint \\
+\hline
+Ours (nothing removed) & 1.465 & - & - & - & - \\
+kNN weights (no gating, inpainting, contact cut) & 1.475 & +0.010 {[}-0.001, +0.021{]} & 8.4e-02 & +10\% & -0.003 {[}-0.007, +0.002{]} \\
+no contact handling & 1.472 & +0.008 {[}-0.004, +0.019{]} & 2.1e-01 & +7\% & -0.001 {[}-0.007, +0.006{]} \\
+no body-anchored transport & 1.463 & -0.001 {[}-0.009, +0.007{]} & 1.0e+00 & -1\% & -0.007 {[}-0.013, +0.000{]} \\
+no penetration refinement & 1.467 & +0.003 {[}-0.000, +0.006{]} & 1.7e-01 & +3\% & +0.002 {[}-0.004, +0.009{]} \\
+source penetration kept & 1.526 & +0.061 {[}+0.024, +0.124{]} & 5.9e-09 & +57\% & +0.100 {[}+0.040, +0.192{]} \\
+no cloth stage & 1.482 & +0.017 {[}+0.000, +0.040{]} & 2.1e-04 & +16\% & +0.046 {[}+0.022, +0.083{]} \\
+cloth stage without midpoint contacts (15 it.) & 1.475 & +0.011 {[}+0.004, +0.021{]} & 4.2e-06 & +10\% & +0.027 {[}+0.012, +0.051{]} \\
+20 refinement iterations (not 40) & 1.465 & +0.000 {[}-0.001, +0.002{]} & 5.0e-01 & +0\% & +0.000 {[}-0.003, +0.003{]} \\
+reconstructed hands (no fitted hands) & 1.486 & +0.022 {[}+0.010, +0.039{]} & 3.9e-06 & +20\% & +0.044 {[}+0.017, +0.084{]} \\
+no input smoothing & 1.465 & +0.000 {[}-0.002, +0.003{]} & 1.0e+00 & +0\% & +0.001 {[}-0.002, +0.005{]} \\
+\hline
+\end{tabular}

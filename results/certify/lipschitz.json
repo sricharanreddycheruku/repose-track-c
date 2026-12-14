@@ -1,0 +1,83 @@
+{
+ "pairs_per_pose": 200000,
+ "poses": [
+  {
+   "pose": 0,
+   "boundary_edges": 32,
+   "max_ratio": 2.6891176562356844,
+   "n_bad": 6,
+   "share_bad": 3e-05,
+   "bad_dist_to_boundary_max_mm": 7.159926053055152,
+   "bad_dist_to_boundary_p50_mm": 6.535938438623946,
+   "bad_jump_max_mm": 7.00444445968096,
+   "max_ratio_outside_10mm": 0.9999998094785418,
+   "max_ratio_outside_20mm": 0.9999998094785418,
+   "max_ratio_outside_30mm": 0.9999998094785418
+  },
+  {
+   "pose": 1,
+   "boundary_edges": 32,
+   "max_ratio": 2.5608485479975145,
+   "n_bad": 7,
+   "share_bad": 3.5e-05,
+   "bad_dist_to_boundary_max_mm": 8.38781389869771,
+   "bad_dist_to_boundary_p50_mm": 6.796067396606932,
+   "bad_jump_max_mm": 8.35377130719141,
+   "max_ratio_outside_10mm": 0.9999980097889863,
+   "max_ratio_outside_20mm": 0.9999980097889863,
+   "max_ratio_outside_30mm": 0.9999980097889863
+  },
+  {
+   "pose": 2,
+   "boundary_edges": 32,
+   "max_ratio": 7.529471063535693,
+   "n_bad": 8,
+   "share_bad": 4e-05,
+   "bad_dist_to_boundary_max_mm": 9.444781335655163,
+   "bad_dist_to_boundary_p50_mm": 6.607468771396303,
+   "bad_jump_max_mm": 10.349616201914616,
+   "max_ratio_outside_10mm": 0.9999984002851687,
+   "max_ratio_outside_20mm": 0.9999984002851687,
+   "max_ratio_outside_30mm": 0.9999984002851687
+  },
+  {
+   "pose": 3,
+   "boundary_edges": 32,
+   "max_ratio": 2.8534591488591396,
+   "n_bad": 6,
+   "share_bad": 3e-05,
+   "bad_dist_to_boundary_max_mm": 8.160527005502807,
+   "bad_dist_to_boundary_p50_mm": 5.690283514242844,
+   "bad_jump_max_mm": 8.669374529147738,
+   "max_ratio_outside_10mm": 0.999981869862764,
+   "max_ratio_outside_20mm": 0.999981869862764,
+   "max_ratio_outside_30mm": 0.999981869862764
+  },
+  {
+   "pose": 4,
+   "boundary_edges": 32,
+   "max_ratio": 3.1583889027458882,
+   "n_bad": 5,
+   "share_bad": 2.5e-05,
+   "bad_dist_to_boundary_max_mm": 8.908902558200888,
+   "bad_dist_to_boundary_p50_mm": 7.7620878955447745,
+   "bad_jump_max_mm": 8.37537773571195,
+   "max_ratio_outside_10mm": 0.9999995964100271,
+   "max_ratio_outside_20mm": 0.9999995964100271,
+   "max_ratio_outside_30mm": 0.9999995964100271
+  },
+  {
+   "pose": 5,
+   "boundary_edges": 32,
+   "max_ratio": 3.7799051789540847,
+   "n_bad": 11,
+   "share_bad": 5.5e-05,
+   "bad_dist_to_boundary_max_mm": 9.107803704584024,
+   "bad_dist_to_boundary_p50_mm": 5.872389609625342,
+   "bad_jump_max_mm": 8.629151649265106,
+   "max_ratio_outside_10mm": 0.9999990222252644,
+   "max_ratio_outside_20mm": 0.9999990222252644,
+   "max_ratio_outside_30mm": 0.9999990222252644
+  }
+ ]
+}

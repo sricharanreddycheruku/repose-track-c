@@ -1,0 +1,16 @@
+{
+ "takes": 52,
+ "pairs_per_method": 208,
+ "pose_deg_mean": 21.504193777810634,
+ "align_body_cm_mean": 1.3354025085906813,
+ "wins_vs_bodyJ_pct": {
+  "ours": {
+   "chamfer": 94.23076923076923,
+   "p2s": 77.40384615384616,
+   "chamfer_joint": 99.03846153846155,
+   "normal": 80.28846153846155,
+   "penetration_new": 97.59615384615384,
+   "penetration_vtx": 100.0
+  }
+ }
+}

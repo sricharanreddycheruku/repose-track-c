@@ -1,0 +1,45 @@
+4dd_dev: 55 items
+cape_dev: 6 items
+wild_dev: 3 items
+identity_dev: 3 items
+4DD DEV people: 14 of 14, takes 55
+reference ours_e1k; candidates ['ours_r27_certf']
+
+== ours_r27_certf
+  4DD DEV Chamfer diff +0.0902 cm  95% CI [-0.0113, +0.2957]  (14 people, 55 takes)
+    [PASS] 4DD p2s <= +0.005: -0.1475  CI [-0.5182, -0.0033]
+    [FAIL] 4DD normal <= +0.0003: +0.0038  CI [+0.0010, +0.0078]
+    [PASS] 4DD penetration_cloth <= +0.05: -0.0047  CI [-0.0421, +0.0513]
+    [FAIL] CAPE chamfer <= +0.005: +0.3405  CI [+0.0030, +0.8068]  (6 sources)
+    [PASS] CAPE p2s <= +0.005: -0.0031  CI [-0.0058, -0.0007]  (6 sources)
+    [FAIL] CAPE normal <= +0.0003: +0.0173  CI [+0.0003, +0.0449]  (6 sources)
+    [PASS] wild penetration <= +0.05: -0.1490  (3 subjects)
+    [PASS] wild penetration_cloth <= +0.02: -0.1177  (3 subjects)
+    [FAIL] wild stretch <= +0.3: +0.7162  (3 subjects)
+    [FAIL] wild volume <= +0.3: +1.8635  (3 subjects)
+    [PASS] identity frontal >= -0.01: +0.0009 over 3 subjects (10 paired frames, pooled +0.0009)
+    [PASS] identity detections not fewer: candidate 10 vs reference 10 (frontal)
+    info identity yaw -30: -0.0080 (8 paired frames)
+    info identity yaw +30: -0.0003 (12 paired frames)
+  all guards pass: False
+  geometry track (Chamfer <= -0.01, CI upper < 0, guards): not eligible
+  identity track (frontal >= +0.015, detections, guards): not eligible
+
+== decision
+  geometry winner: none
+  identity winner: none
+
+FINAL CANDIDATE: none (ours_e1k stays)
+
+== R27A rule (R27A_RULES.md)
+  ours_r27_cert: no cert records
+  ours_r27_certp: no cert records
+  ours_r27_certf: frames 267
+    (a) certificate + independent check: 267/267 frames -> PASS
+    (b) 4DD cloth pen diff -0.0047 CI [-0.0421, +0.0513]; wild M2 diff -0.1177 -> FAIL
+    (c) select.py guards -> FAIL
+    (d) dropped for the post-pass (no convergence claim); stops {'tol': 0, 'budget': 0, 'stalled': 0, 'post': 267}
+    info: Chamfer diff +0.0902 CI [-0.0113, +0.2957]
+    info: iters mean 0.0, solve sec mean 7.7, released cloth area mean 0.03541 max 0.55626, excluded cloth area mean 0.00087, lb min -1.990 mm
+
+R27A DEV VERDICT: none (eligible: none) PROPOSED DEFAULT no

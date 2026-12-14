@@ -1,0 +1,24 @@
+\begin{tabular}{lcccccccc}
+\toprule
+Method & Vtx pen. (\%) & New pen. (\%) & Stretch (\%) & Vol. change (\%) & Jitter (cm/step²) & Worst vtx pen. (\%) & Worst new pen. (\%) & Vtx pen. $<$ 1\% (\%) \\
+\midrule
+ECON avatarizer (released) & 24.08 $\pm$ 4.78 & 12.52 $\pm$ 3.60 & 8.82 $\pm$ 2.37 & 2.55 $\pm$ 3.46 & 0.178 $\pm$ 0.139 & 27.96 & 18.22 & 0.0 \\
+ECON avatarizer, body joints & 7.98 $\pm$ 5.86 & 1.47 $\pm$ 1.52 & 8.77 $\pm$ 2.40 & 1.83 $\pm$ 1.80 & 0.024 $\pm$ 0.028 & 9.36 & 3.20 & 0.0 \\
+body joints + our source-penetration step & 0.96 $\pm$ 0.74 & 0.98 $\pm$ 1.03 & 9.73 $\pm$ 2.47 & 2.70 $\pm$ 2.03 & 0.042 $\pm$ 0.042 & 1.61 & 2.57 & 65.4 \\
++ contact handling (full) & 7.30 $\pm$ 5.11 & 1.75 $\pm$ 1.72 & 11.19 $\pm$ 4.77 & 2.69 $\pm$ 3.04 & 0.043 $\pm$ 0.040 & 8.18 & 3.85 & 0.0 \\
+full, source penetration also removed & 0.76 $\pm$ 0.54 & 1.76 $\pm$ 1.72 & 11.80 $\pm$ 5.14 & 2.93 $\pm$ 2.20 & 0.045 $\pm$ 0.042 & 1.63 & 3.99 & 68.9 \\
+full + cloth physics & 6.51 $\pm$ 4.92 & 2.89 $\pm$ 1.81 & 8.34 $\pm$ 3.24 & 3.50 $\pm$ 3.67 & 0.093 $\pm$ 0.063 & 6.95 & 6.90 & 16.0 \\
+full, source penetration removed + cloth physics & 0.19 $\pm$ 0.20 & 2.49 $\pm$ 1.64 & 8.77 $\pm$ 3.47 & 2.98 $\pm$ 2.33 & 0.095 $\pm$ 0.064 & 0.53 & 6.25 & 99.5 \\
+full + cloth physics, no warm start & 6.51 $\pm$ 4.92 & 1.13 $\pm$ 1.60 & 7.25 $\pm$ 2.86 & 3.19 $\pm$ 3.64 & 0.058 $\pm$ 0.049 & 6.94 & 3.38 & 12.6 \\
+Ours, warm start & 0.33 $\pm$ 0.35 & 0.99 $\pm$ 0.73 & 10.01 $\pm$ 5.17 & 4.57 $\pm$ 3.70 & 0.137 $\pm$ 0.087 & 0.41 & 2.05 & 90.4 \\
+Ours, warm start (20-iteration base) & 0.50 $\pm$ 0.43 & 2.50 $\pm$ 1.65 & 8.74 $\pm$ 3.49 & 2.96 $\pm$ 2.33 & 0.095 $\pm$ 0.064 & 0.86 & 6.17 & 86.4 \\
+Ours, temporal term 0.1 & 0.51 $\pm$ 0.44 & 1.09 $\pm$ 1.50 & 7.42 $\pm$ 3.05 & 2.88 $\pm$ 2.30 & 0.056 $\pm$ 0.048 & 0.88 & 3.40 & 86.5 \\
+Ours, temporal term 1 & 0.50 $\pm$ 0.43 & 1.03 $\pm$ 1.33 & 7.48 $\pm$ 3.08 & 2.86 $\pm$ 2.22 & 0.052 $\pm$ 0.046 & 0.85 & 3.29 & 86.5 \\
+Ours, temporal term 3 on the skinned offset & 0.53 $\pm$ 0.47 & 0.89 $\pm$ 1.29 & 7.60 $\pm$ 3.17 & 2.84 $\pm$ 2.21 & 0.038 $\pm$ 0.039 & 1.03 & 3.07 & 85.7 \\
+Ours, temporal term 10, skinned offset & 0.56 $\pm$ 0.50 & 0.88 $\pm$ 1.42 & 8.08 $\pm$ 3.40 & 2.79 $\pm$ 2.17 & 0.035 $\pm$ 0.037 & 1.10 & 3.00 & 84.6 \\
+Ours, temporal term 3, anchored prediction & 0.53 $\pm$ 0.46 & 0.93 $\pm$ 1.59 & 7.50 $\pm$ 3.16 & 2.84 $\pm$ 2.20 & 0.036 $\pm$ 0.038 & 1.02 & 3.37 & 85.8 \\
+Ours (temporal term 3, anchored prediction, floor 0.5) & 0.53 $\pm$ 0.46 & 0.93 $\pm$ 1.58 & 7.62 $\pm$ 3.25 & 2.83 $\pm$ 2.18 & 0.030 $\pm$ 0.030 & 1.02 & 3.37 & 85.8 \\
+Ours, near-body temporal term up to 10 & 0.55 $\pm$ 0.50 & 0.96 $\pm$ 2.03 & 7.80 $\pm$ 3.30 & 2.81 $\pm$ 2.18 & 0.026 $\pm$ 0.028 & 1.09 & 3.63 & 85.3 \\
+Ours, near-body temporal term up to 30 & 0.56 $\pm$ 0.52 & 1.14 $\pm$ 2.83 & 8.28 $\pm$ 3.48 & 2.78 $\pm$ 2.17 & 0.024 $\pm$ 0.026 & 1.12 & 3.42 & 85.0 \\
+\bottomrule
+\end{tabular}

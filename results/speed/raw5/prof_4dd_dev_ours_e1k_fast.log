@@ -1,0 +1,7 @@
+item 00147_Inner_Take12_f00021 frames 4 preset ours_e1k_fast verts 24987
+frame 0 total 2.820 {'Cloth': 0.05, 'anchor_blend': 0.019, 'anchor_frame': 0.029, 'head_mask': 0.026, 'humphrey_smooth': 0.017, 'lbs': 0.006, 'replace_hands': 0.069, 'resolve_penetration': 1.193, 'signed_distance': 0.019, 'skin': 0.428, 'solve': 0.892, 'subdivide': 0.057} nverts 29051
+frame 1 total 1.156 {'Cloth': 0.0, 'anchor_blend': 0.018, 'anchor_frame': 0.028, 'lbs': 0.006, 'resolve_penetration': 0.648, 'solve': 0.441} nverts 29051
+frame 2 total 1.323 {'Cloth': 0.0, 'anchor_blend': 0.019, 'anchor_frame': 0.029, 'lbs': 0.007, 'resolve_penetration': 0.822, 'solve': 0.433} nverts 29051
+frame 3 total 1.155 {'Cloth': 0.0, 'anchor_blend': 0.019, 'anchor_frame': 0.029, 'lbs': 0.006, 'resolve_penetration': 0.647, 'solve': 0.439} nverts 29051
+FIRST 2.82 WARM_MEDIAN 1.156
+WARM_STAGES {'Cloth': 0.0, 'anchor_blend': 0.019, 'anchor_frame': 0.029, 'lbs': 0.006, 'resolve_penetration': 0.648, 'solve': 0.439}

@@ -1,0 +1,414 @@
+{
+ "takes": 29,
+ "outfits": [
+  "longlong",
+  "longshort",
+  "shortlong",
+  "shortshort"
+ ],
+ "subjects": [
+  "00145",
+  "00159",
+  "03331",
+  "03383"
+ ],
+ "recon_median": {
+  "chamfer": 2.1818772295004947,
+  "p2s": 2.098293766291378,
+  "normal": 0.06970357149839401
+ },
+ "fit_threshold_cm": 15.0,
+ "takes_good_fit": 28,
+ "recon_good_fit_mean": {
+  "chamfer": 2.2502854720405026,
+  "p2s": 2.2288230632830572,
+  "normal": 0.0724225469997951
+ },
+ "worst_take": "03331_longshort_hips_f1",
+ "median": {
+  "econ_avatar": {
+   "chamfer": 2.0252296157498604,
+   "p2s": 1.8844645517954737,
+   "chamfer_joint": 1.7765740945277342,
+   "normal": 0.0944380834698677,
+   "penetration_new": 10.4665,
+   "penetration_vtx": 22.47991478108608
+  },
+  "econ_avatar_bodyJ": {
+   "chamfer": 1.333841624254628,
+   "p2s": 1.237345747057676,
+   "chamfer_joint": 1.4366120872723624,
+   "normal": 0.06994236260652542,
+   "penetration_new": 0.4625,
+   "penetration_vtx": 1.9311350342700737
+  },
+  "econ_avatar_bodyJ_clear": {
+   "chamfer": 1.3042676833909108,
+   "p2s": 1.2259976529364667,
+   "chamfer_joint": 1.40339957420761,
+   "normal": 0.07301434129476547,
+   "penetration_new": 0.3995,
+   "penetration_vtx": 0.41705004600552065
+  },
+  "lhm": {
+   "chamfer": 2.203992668224201,
+   "p2s": 2.2605829183838404,
+   "chamfer_joint": 1.8259428756616423,
+   "normal": 0.11776039749383926,
+   "penetration_new": 41.027,
+   "penetration_vtx": 66.79898804993933
+  },
+  "lbs_knn": {
+   "chamfer": 1.338099846228164,
+   "p2s": 1.2553375496931607,
+   "chamfer_joint": 1.4293813974992209,
+   "normal": 0.07331902533769608,
+   "penetration_new": 0.9995,
+   "penetration_vtx": 1.911957434658865
+  },
+  "full": {
+   "chamfer": 1.3347771199850347,
+   "p2s": 1.2570243412938613,
+   "chamfer_joint": 1.4391309952306592,
+   "normal": 0.07308857887983322,
+   "penetration_new": 0.887,
+   "penetration_vtx": 1.4437976840756082
+  },
+  "ours": {
+   "chamfer": 1.3110077957708932,
+   "p2s": 1.2447057558217511,
+   "chamfer_joint": 1.3962002296081713,
+   "normal": 0.06992397457361221,
+   "penetration_new": 0.14250000000000002,
+   "penetration_vtx": 0.07440244223103712
+  }
+ },
+ "good_fit_mean": {
+  "econ_avatar": {
+   "chamfer": 2.1525697498575296,
+   "p2s": 1.966689354811876,
+   "chamfer_joint": 1.8355493753588867,
+   "normal": 0.10105898041677262,
+   "penetration_new": 10.880464285714286,
+   "penetration_vtx": 21.482934272715827
+  },
+  "econ_avatar_bodyJ": {
+   "chamfer": 1.3690847472339274,
+   "p2s": 1.2913000471816163,
+   "chamfer_joint": 1.4417877934581536,
+   "normal": 0.07300506472321493,
+   "penetration_new": 0.7578750000000001,
+   "penetration_vtx": 2.069130425484151
+  },
+  "econ_avatar_bodyJ_clear": {
+   "chamfer": 1.3378642835354633,
+   "p2s": 1.2775636248803697,
+   "chamfer_joint": 1.4073625050841971,
+   "normal": 0.07579057730202164,
+   "penetration_new": 0.7743571428571429,
+   "penetration_vtx": 0.5145070774004413
+  },
+  "lhm": {
+   "chamfer": 2.1947047219895515,
+   "p2s": 2.2451962148719735,
+   "chamfer_joint": 1.8208376364092538,
+   "normal": 0.12200376098709446,
+   "penetration_new": 43.31092857142857,
+   "penetration_vtx": 67.44577224991234
+  },
+  "lbs_knn": {
+   "chamfer": 1.3861620953596525,
+   "p2s": 1.3258914193364613,
+   "chamfer_joint": 1.4340387815761504,
+   "normal": 0.07524340616406075,
+   "penetration_new": 1.7169821428571426,
+   "penetration_vtx": 2.6096768396917165
+  },
+  "full": {
+   "chamfer": 1.3861465689548744,
+   "p2s": 1.318588261930243,
+   "chamfer_joint": 1.4312704775476848,
+   "normal": 0.0752694255206734,
+   "penetration_new": 1.0775089285714288,
+   "penetration_vtx": 1.52787772963621
+  },
+  "ours": {
+   "chamfer": 1.3514005503062225,
+   "p2s": 1.2968040673855952,
+   "chamfer_joint": 1.3999100028947555,
+   "normal": 0.07360827423898238,
+   "penetration_new": 0.2928303571428571,
+   "penetration_vtx": 0.1275935636783485
+  }
+ },
+ "full_wins_pct": {
+  "econ_avatar": {
+   "chamfer": 100.0,
+   "p2s": 99.13793103448276,
+   "chamfer_joint": 93.96551724137932,
+   "normal": 92.24137931034483,
+   "penetration_new": 100.0,
+   "penetration_vtx": 100.0
+  },
+  "econ_avatar_bodyJ": {
+   "chamfer": 31.896551724137932,
+   "p2s": 6.896551724137931,
+   "chamfer_joint": 64.65517241379311,
+   "normal": 12.068965517241379,
+   "penetration_new": 37.93103448275862,
+   "penetration_vtx": 86.20689655172413
+  }
+ },
+ "ours_wins_pct": {
+  "econ_avatar": {
+   "chamfer": 100.0,
+   "p2s": 100.0,
+   "chamfer_joint": 97.41379310344827,
+   "normal": 93.96551724137932,
+   "penetration_new": 100.0,
+   "penetration_vtx": 100.0
+  },
+  "econ_avatar_bodyJ": {
+   "chamfer": 62.06896551724138,
+   "p2s": 43.103448275862064,
+   "chamfer_joint": 86.20689655172413,
+   "normal": 43.96551724137931,
+   "penetration_new": 92.24137931034483,
+   "penetration_vtx": 100.0
+  }
+ },
+ "per_subject": {
+  "00145": {
+   "econ_avatar": {
+    "chamfer": 2.714891811772311,
+    "p2s": 2.441540817264907,
+    "chamfer_joint": 2.2549344876952597,
+    "normal": 0.1318461108021438,
+    "penetration_new": 14.004875000000002,
+    "penetration_vtx": 27.881937132355098
+   },
+   "econ_avatar_bodyJ": {
+    "chamfer": 1.802937348021171,
+    "p2s": 1.7169205557745972,
+    "chamfer_joint": 1.8813067689699308,
+    "normal": 0.09690533392131329,
+    "penetration_new": 1.47025,
+    "penetration_vtx": 3.020251357058202
+   },
+   "econ_avatar_bodyJ_clear": {
+    "chamfer": 1.820772053138557,
+    "p2s": 1.7386857146090553,
+    "chamfer_joint": 1.9110420006479352,
+    "normal": 0.10059464443475008,
+    "penetration_new": 1.360625,
+    "penetration_vtx": 0.7733730554189968
+   },
+   "lhm": {
+    "chamfer": NaN,
+    "p2s": NaN,
+    "chamfer_joint": NaN,
+    "normal": NaN,
+    "penetration_new": NaN,
+    "penetration_vtx": NaN
+   },
+   "lbs_knn": {
+    "chamfer": 1.8474300833889066,
+    "p2s": 1.7771937663442139,
+    "chamfer_joint": 1.913660083862582,
+    "normal": 0.09828882245346904,
+    "penetration_new": 2.9029999999999996,
+    "penetration_vtx": 3.6418115242666915
+   },
+   "full": {
+    "chamfer": 1.8670363303980464,
+    "p2s": 1.786574284748013,
+    "chamfer_joint": 1.9491183465448607,
+    "normal": 0.09868976287543774,
+    "penetration_new": 2.1201875,
+    "penetration_vtx": 1.996194312601567
+   },
+   "ours": {
+    "chamfer": 1.835824950522934,
+    "p2s": 1.7671041829239507,
+    "chamfer_joint": 1.8967391351442462,
+    "normal": 0.09855057159438729,
+    "penetration_new": 0.6903125,
+    "penetration_vtx": 0.3129514086748358
+   }
+  },
+  "00159": {
+   "econ_avatar": {
+    "chamfer": 1.9627235139250097,
+    "p2s": 1.803856239298609,
+    "chamfer_joint": 1.7757531905966395,
+    "normal": 0.0949676629776756,
+    "penetration_new": 9.875708333333334,
+    "penetration_vtx": 18.718224791198086
+   },
+   "econ_avatar_bodyJ": {
+    "chamfer": 1.3384626825040773,
+    "p2s": 1.2639298092645306,
+    "chamfer_joint": 1.3787485358366895,
+    "normal": 0.06770364854795237,
+    "penetration_new": 0.3779791666666667,
+    "penetration_vtx": 1.678518703705555
+   },
+   "econ_avatar_bodyJ_clear": {
+    "chamfer": 1.2904786901951633,
+    "p2s": 1.2370615840590158,
+    "chamfer_joint": 1.3267636518818573,
+    "normal": 0.07025729926923911,
+    "penetration_new": 0.5570833333333333,
+    "penetration_vtx": 0.4831680199390204
+   },
+   "lhm": {
+    "chamfer": NaN,
+    "p2s": NaN,
+    "chamfer_joint": NaN,
+    "normal": NaN,
+    "penetration_new": NaN,
+    "penetration_vtx": NaN
+   },
+   "lbs_knn": {
+    "chamfer": 1.3538771557403073,
+    "p2s": 1.2928299777514527,
+    "chamfer_joint": 1.362171755176698,
+    "normal": 0.07003336811127762,
+    "penetration_new": 1.5276666666666667,
+    "penetration_vtx": 2.3078622098734036
+   },
+   "full": {
+    "chamfer": 1.3480222930555916,
+    "p2s": 1.2832609616480672,
+    "chamfer_joint": 1.3419775746249354,
+    "normal": 0.06991305931781729,
+    "penetration_new": 0.7227708333333333,
+    "penetration_vtx": 1.3090967184739626
+   },
+   "ours": {
+    "chamfer": 1.301965919941262,
+    "p2s": 1.257651106963815,
+    "chamfer_joint": 1.3115968965607492,
+    "normal": 0.06757848290726542,
+    "penetration_new": 0.10927083333333333,
+    "penetration_vtx": 0.09004734418257863
+   }
+  },
+  "03331": {
+   "econ_avatar": {
+    "chamfer": 2.070971795354876,
+    "p2s": 1.9632095761829071,
+    "chamfer_joint": 1.8003758558519583,
+    "normal": 0.09380431883037091,
+    "penetration_new": 10.67735,
+    "penetration_vtx": 23.994400422606617
+   },
+   "econ_avatar_bodyJ": {
+    "chamfer": 1.2639018164119638,
+    "p2s": 1.170097697582848,
+    "chamfer_joint": 1.4202908575420825,
+    "normal": 0.07292059622704983,
+    "penetration_new": 1.0162499999999999,
+    "penetration_vtx": 2.1956038318632105
+   },
+   "econ_avatar_bodyJ_clear": {
+    "chamfer": 1.2312042099128078,
+    "p2s": 1.1603994418609969,
+    "chamfer_joint": 1.3840726919139208,
+    "normal": 0.07583865486085414,
+    "penetration_new": 0.944275,
+    "penetration_vtx": 0.483671295588955
+   },
+   "lhm": {
+    "chamfer": NaN,
+    "p2s": NaN,
+    "chamfer_joint": NaN,
+    "normal": NaN,
+    "penetration_new": NaN,
+    "penetration_vtx": NaN
+   },
+   "lbs_knn": {
+    "chamfer": 1.274235219657779,
+    "p2s": 1.2058471421670514,
+    "chamfer_joint": 1.4018882960508252,
+    "normal": 0.07591340607032179,
+    "penetration_new": 1.3198750000000001,
+    "penetration_vtx": 2.3258634653649386
+   },
+   "full": {
+    "chamfer": 1.2740236877612854,
+    "p2s": 1.1928462949028735,
+    "chamfer_joint": 1.4104432526919939,
+    "normal": 0.0757926169782877,
+    "penetration_new": 1.20465,
+    "penetration_vtx": 1.5753342065420148
+   },
+   "ours": {
+    "chamfer": 1.247576496803797,
+    "p2s": 1.1801078687163788,
+    "chamfer_joint": 1.3823849553030123,
+    "normal": 0.07438092650845647,
+    "penetration_new": 0.38317499999999993,
+    "penetration_vtx": 0.09824499365443148
+   }
+  },
+  "03383": {
+   "econ_avatar": {
+    "chamfer": 2.3329386068783813,
+    "p2s": 1.915743075180938,
+    "chamfer_joint": 1.6024781081343074,
+    "normal": 0.1052097197001179,
+    "penetration_new": 10.407166666666669,
+    "penetration_vtx": 12.767488933775981
+   },
+   "econ_avatar_bodyJ": {
+    "chamfer": 1.330660114917998,
+    "p2s": 1.2961079286000312,
+    "chamfer_joint": 1.2765153196475134,
+    "normal": 0.06872805239011844,
+    "penetration_new": 0.45183333333333336,
+    "penetration_vtx": 1.9261413876778262
+   },
+   "econ_avatar_bodyJ_clear": {
+    "chamfer": 1.3134622789386674,
+    "p2s": 1.2800617234254072,
+    "chamfer_joint": 1.232092231343409,
+    "normal": 0.07103931779662769,
+    "penetration_new": 0.3731666666666667,
+    "penetration_vtx": 0.3791619801874591
+   },
+   "lhm": {
+    "chamfer": NaN,
+    "p2s": NaN,
+    "chamfer_joint": NaN,
+    "normal": NaN,
+    "penetration_new": NaN,
+    "penetration_vtx": NaN
+   },
+   "lbs_knn": {
+    "chamfer": 1.3502786812178942,
+    "p2s": 1.3078407469793287,
+    "chamfer_joint": 1.2832131069592123,
+    "normal": 0.06991047256936629,
+    "penetration_new": 1.84575,
+    "penetration_vtx": 2.9869072256939773
+   },
+   "full": {
+    "chamfer": 1.3475426644672581,
+    "p2s": 1.3062043980801743,
+    "chamfer_joint": 1.2654918768331849,
+    "normal": 0.07058256647239129,
+    "penetration_new": 0.7055833333333333,
+    "penetration_vtx": 1.5621169029925337
+   },
+   "ours": {
+    "chamfer": 1.3180048592241962,
+    "p2s": 1.273810330284522,
+    "chamfer_joint": 1.2507693152255044,
+    "normal": 0.06889830995351076,
+    "penetration_new": 0.20675000000000002,
+    "penetration_vtx": 0.09415086362587223
+   }
+  }
+ }
+}

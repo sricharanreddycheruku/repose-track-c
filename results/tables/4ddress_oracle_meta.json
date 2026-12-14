@@ -1,0 +1,47 @@
+{
+ "takes": 16,
+ "pairs": 64,
+ "pose_deg_mean": 21.7109462435035,
+ "lower_than_lbs_knn_pct": {
+  "dqs_knn": {
+   "chamfer": 23.4375,
+   "chamfer_joint": 54.6875
+  },
+  "lbs_nearest": {
+   "chamfer": 37.5,
+   "chamfer_joint": 56.25
+  },
+  "lbs_inpaint": {
+   "chamfer": 84.375,
+   "chamfer_joint": 62.5
+  },
+  "anchor": {
+   "chamfer": 93.75,
+   "chamfer_joint": 85.9375
+  },
+  "anchor_ref": {
+   "chamfer": 90.625,
+   "chamfer_joint": 93.75
+  },
+  "full": {
+   "chamfer": 92.1875,
+   "chamfer_joint": 95.3125
+  },
+  "full_clear": {
+   "chamfer": 85.9375,
+   "chamfer_joint": 85.9375
+  },
+  "full_phys_clear": {
+   "chamfer": 89.0625,
+   "chamfer_joint": 89.0625
+  },
+  "ours": {
+   "chamfer": 79.6875,
+   "chamfer_joint": 65.625
+  },
+  "ours_canon": {
+   "chamfer": 89.0625,
+   "chamfer_joint": 89.0625
+  }
+ }
+}

@@ -1,0 +1,1747 @@
+{
+ "rows": [
+  {
+   "set": "4dd_dev",
+   "item": "00149_Outer_Take14_f00011",
+   "height_m": 1.8196112513542175,
+   "n_vertices": 24993,
+   "volume_dm3": 128.5793752553716,
+   "subdivide_2cm": {
+    "n_vertices": 32474,
+    "max_dist_to_input_mm": 2.2761264355043343e-13,
+    "mean_dist_mm": 1.493145834237953e-15,
+    "volume_change_pct": -4.440892098500626e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.5983035898149063,
+    "p95_disp_mm": 5.560564637951143,
+    "max_disp_mm": 17.108920411536452,
+    "volume_change_pct": -0.16575065058521687,
+    "near_body_n": 7945,
+    "near_body_normal_disp_mm": 0.017429753573444378,
+    "head_mean_disp_mm": 2.413868993310435
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.4150688636078335,
+    "p95_disp_mm": 5.497270215629498,
+    "max_disp_mm": 17.108920411536452,
+    "volume_change_pct": -0.15199947957512672,
+    "near_body_n": 7945,
+    "near_body_normal_disp_mm": 0.00837389850790931,
+    "head_mean_disp_mm": 0.01867279025474419
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.808137804374601,
+    "p95_disp_mm": 5.976185663100968,
+    "max_disp_mm": 17.955881605761945,
+    "volume_change_pct": -0.21708251309883186,
+    "near_body_n": 7945,
+    "near_body_normal_disp_mm": 0.012367123597897062,
+    "head_mean_disp_mm": 2.6132457560675824
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.6097396011276217,
+    "p95_disp_mm": 5.911042691435361,
+    "max_disp_mm": 17.955881605761945,
+    "volume_change_pct": -0.19945817685280698,
+    "near_body_n": 7945,
+    "near_body_normal_disp_mm": 0.0015323209983880881,
+    "head_mean_disp_mm": 0.019751532687470208
+   },
+   "smooth_10": {
+    "mean_disp_mm": 3.010910138952732,
+    "p95_disp_mm": 6.37576313427994,
+    "max_disp_mm": 18.660357958710037,
+    "volume_change_pct": -0.2866550822163805,
+    "near_body_n": 7945,
+    "near_body_normal_disp_mm": 0.003150875256598949,
+    "head_mean_disp_mm": 2.8084334497185033
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7976606026382234,
+    "p95_disp_mm": 6.292855862351871,
+    "max_disp_mm": 18.660357958710037,
+    "volume_change_pct": -0.264077218368608,
+    "near_body_n": 7945,
+    "near_body_normal_disp_mm": -0.009717931931623429,
+    "head_mean_disp_mm": 0.020609167609352674
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 63,
+    "gap_to_hand_mean_mm": 1.4207742648502252e-14,
+    "gap_to_hand_max_mm": 7.97218214573518e-14,
+    "normal_jump_mean_deg": 25.170181015071933,
+    "normal_jump_p95_deg": 61.24220336602157,
+    "edge_len_ratio_recon_over_body_hand": 1.465787514469994
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00152_Inner_Take4_f00011",
+   "height_m": 1.7880473136901855,
+   "n_vertices": 24996,
+   "volume_dm3": 99.12854266435016,
+   "subdivide_2cm": {
+    "n_vertices": 30744,
+    "max_dist_to_input_mm": 2.317268526993508e-13,
+    "mean_dist_mm": 1.1449910821584795e-15,
+    "volume_change_pct": 2.220446049250313e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.3720905426773005,
+    "p95_disp_mm": 5.18131487711617,
+    "max_disp_mm": 17.20993036706515,
+    "volume_change_pct": -0.18782751785492158,
+    "near_body_n": 7359,
+    "near_body_normal_disp_mm": 0.0014868100848733684,
+    "head_mean_disp_mm": 2.24288199209879
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.1442932825629253,
+    "p95_disp_mm": 5.0928666984254685,
+    "max_disp_mm": 17.20993036706515,
+    "volume_change_pct": -0.1701662338865706,
+    "near_body_n": 7359,
+    "near_body_normal_disp_mm": -0.002146441113994455,
+    "head_mean_disp_mm": 0.01879159900955425
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.5618097452016415,
+    "p95_disp_mm": 5.553491749288135,
+    "max_disp_mm": 18.242401274505692,
+    "volume_change_pct": -0.2460678464861199,
+    "near_body_n": 7359,
+    "near_body_normal_disp_mm": -0.013801182097293582,
+    "head_mean_disp_mm": 2.424009262113799
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.3155426923247378,
+    "p95_disp_mm": 5.444853836195827,
+    "max_disp_mm": 18.242401274505692,
+    "volume_change_pct": -0.22295709182530432,
+    "near_body_n": 7359,
+    "near_body_normal_disp_mm": -0.01738856258244972,
+    "head_mean_disp_mm": 0.020300387524465124
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.7451279238658866,
+    "p95_disp_mm": 5.9056816389122,
+    "max_disp_mm": 19.047157221681644,
+    "volume_change_pct": -0.32443794269776394,
+    "near_body_n": 7359,
+    "near_body_normal_disp_mm": -0.037365907135415474,
+    "head_mean_disp_mm": 2.5999595062671035
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.480962146625735,
+    "p95_disp_mm": 5.795720275593334,
+    "max_disp_mm": 19.047157221681644,
+    "volume_change_pct": -0.29446131847052914,
+    "near_body_n": 7359,
+    "near_body_normal_disp_mm": -0.040723016818321155,
+    "head_mean_disp_mm": 0.022045175256619497
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 38,
+    "gap_to_hand_mean_mm": 1.5318255403164228e-14,
+    "gap_to_hand_max_mm": 6.206335383118183e-14,
+    "normal_jump_mean_deg": 28.0144691341207,
+    "normal_jump_p95_deg": 62.15856057915974,
+    "edge_len_ratio_recon_over_body_hand": 1.371540179560526
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00152_Outer_Take18_f00011",
+   "height_m": 1.777388334274292,
+   "n_vertices": 25002,
+   "volume_dm3": 129.24061283865632,
+   "subdivide_2cm": {
+    "n_vertices": 32142,
+    "max_dist_to_input_mm": 3.61888430622384e-13,
+    "mean_dist_mm": 1.3197405311133138e-15,
+    "volume_change_pct": -2.220446049250313e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.5655054928551744,
+    "p95_disp_mm": 5.546914246422851,
+    "max_disp_mm": 23.054443428097578,
+    "volume_change_pct": -0.16927149724808022,
+    "near_body_n": 8693,
+    "near_body_normal_disp_mm": -0.009709419463081929,
+    "head_mean_disp_mm": 2.4953437822336153
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3475192803014577,
+    "p95_disp_mm": 5.433838812402524,
+    "max_disp_mm": 23.054443428097578,
+    "volume_change_pct": -0.15338324412768056,
+    "near_body_n": 8693,
+    "near_body_normal_disp_mm": -0.015950080956239898,
+    "head_mean_disp_mm": 0.020938698627278478
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.773595287979683,
+    "p95_disp_mm": 5.997894757572226,
+    "max_disp_mm": 24.74673041753755,
+    "volume_change_pct": -0.22069492485284892,
+    "near_body_n": 8693,
+    "near_body_normal_disp_mm": -0.023772992381143394,
+    "head_mean_disp_mm": 2.704042379530868
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.5373817786433324,
+    "p95_disp_mm": 5.851901592202515,
+    "max_disp_mm": 24.74673041753755,
+    "volume_change_pct": -0.20020898618215988,
+    "near_body_n": 8693,
+    "near_body_normal_disp_mm": -0.03185062502755179,
+    "head_mean_disp_mm": 0.022578799756094704
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.9780251650366094,
+    "p95_disp_mm": 6.357612004274617,
+    "max_disp_mm": 26.14417482370928,
+    "volume_change_pct": -0.29097116045897486,
+    "near_body_n": 8693,
+    "near_body_normal_disp_mm": -0.04484537362530624,
+    "head_mean_disp_mm": 2.9068931586465094
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7240571654397274,
+    "p95_disp_mm": 6.228761427690907,
+    "max_disp_mm": 26.14417482370928,
+    "volume_change_pct": -0.2643107258904598,
+    "near_body_n": 8693,
+    "near_body_normal_disp_mm": -0.055372280713889076,
+    "head_mean_disp_mm": 0.02411162668572719
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 65,
+    "gap_to_hand_mean_mm": 0.33867463583566093,
+    "gap_to_hand_max_mm": 19.576223485566015,
+    "normal_jump_mean_deg": 33.54798520260719,
+    "normal_jump_p95_deg": 67.46918582101016,
+    "edge_len_ratio_recon_over_body_hand": 1.4983201840623042
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00156_Inner_Take8_f00021",
+   "height_m": 1.798325777053833,
+   "n_vertices": 24998,
+   "volume_dm3": 92.29956051457607,
+   "subdivide_2cm": {
+    "n_vertices": 29845,
+    "max_dist_to_input_mm": 2.2921992996970023e-13,
+    "mean_dist_mm": 9.790589322425917e-16,
+    "volume_change_pct": -1.1102230246251565e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.2773700819733604,
+    "p95_disp_mm": 5.022759687200876,
+    "max_disp_mm": 18.08935242129443,
+    "volume_change_pct": -0.14274039601264166,
+    "near_body_n": 6868,
+    "near_body_normal_disp_mm": 0.018433148757441686,
+    "head_mean_disp_mm": 2.114816670623996
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.1089564843032416,
+    "p95_disp_mm": 4.934873377749671,
+    "max_disp_mm": 18.08935242129443,
+    "volume_change_pct": -0.12868624477493373,
+    "near_body_n": 6868,
+    "near_body_normal_disp_mm": 0.012420176652767918,
+    "head_mean_disp_mm": 0.014909221523246922
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.4594057357315298,
+    "p95_disp_mm": 5.394032213325489,
+    "max_disp_mm": 19.180375228311153,
+    "volume_change_pct": -0.19119127646455292,
+    "near_body_n": 6868,
+    "near_body_normal_disp_mm": 0.008779546241971461,
+    "head_mean_disp_mm": 2.28929959642379
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.277099837925272,
+    "p95_disp_mm": 5.299934958747931,
+    "max_disp_mm": 19.180375228311153,
+    "volume_change_pct": -0.17241639840804845,
+    "near_body_n": 6868,
+    "near_body_normal_disp_mm": 0.0016451671817101566,
+    "head_mean_disp_mm": 0.015798925081493637
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.6348121495555747,
+    "p95_disp_mm": 5.73216956022584,
+    "max_disp_mm": 20.814092836598633,
+    "volume_change_pct": -0.2598187305946964,
+    "near_body_n": 6868,
+    "near_body_normal_disp_mm": -0.008296141704816835,
+    "head_mean_disp_mm": 2.461937234100306
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.4387760651488133,
+    "p95_disp_mm": 5.630776325354269,
+    "max_disp_mm": 20.814092836598633,
+    "volume_change_pct": -0.23451053472326455,
+    "near_body_n": 6868,
+    "near_body_normal_disp_mm": -0.016699489131118867,
+    "head_mean_disp_mm": 0.016607768726372034
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 10,
+    "gap_to_hand_mean_mm": 0.1246357533965451,
+    "gap_to_hand_max_mm": 1.2463575339653319,
+    "normal_jump_mean_deg": 9.463617691861064,
+    "normal_jump_p95_deg": 18.18408635943625,
+    "edge_len_ratio_recon_over_body_hand": 2.2138604273426807
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00163_Outer_Take13_f00021",
+   "height_m": 1.840371310710907,
+   "n_vertices": 25002,
+   "volume_dm3": 125.82063539389598,
+   "subdivide_2cm": {
+    "n_vertices": 33017,
+    "max_dist_to_input_mm": 3.3744970095372806e-13,
+    "mean_dist_mm": 1.7312648228965365e-15,
+    "volume_change_pct": -2.220446049250313e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.6110122230529877,
+    "p95_disp_mm": 5.683384160444555,
+    "max_disp_mm": 21.1556862047964,
+    "volume_change_pct": -0.1624892845067505,
+    "near_body_n": 6364,
+    "near_body_normal_disp_mm": -0.00026741538272731394,
+    "head_mean_disp_mm": 2.5797468739852967
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.4446095827024314,
+    "p95_disp_mm": 5.573790717718949,
+    "max_disp_mm": 21.1556862047964,
+    "volume_change_pct": -0.14883447246608617,
+    "near_body_n": 6364,
+    "near_body_normal_disp_mm": -0.009780883976544912,
+    "head_mean_disp_mm": 0.0172210618273778
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.821971543700404,
+    "p95_disp_mm": 6.134873698212434,
+    "max_disp_mm": 21.938338277990272,
+    "volume_change_pct": -0.21219914005295992,
+    "near_body_n": 6364,
+    "near_body_normal_disp_mm": -0.012813702004153877,
+    "head_mean_disp_mm": 2.7956570870940136
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.6416234912138594,
+    "p95_disp_mm": 6.002764657164049,
+    "max_disp_mm": 21.938338277990272,
+    "volume_change_pct": -0.19371423065773774,
+    "near_body_n": 6364,
+    "near_body_normal_disp_mm": -0.023857408485959884,
+    "head_mean_disp_mm": 0.0192113016098852
+   },
+   "smooth_10": {
+    "mean_disp_mm": 3.0283666257062762,
+    "p95_disp_mm": 6.516000095973207,
+    "max_disp_mm": 22.174104071524187,
+    "volume_change_pct": -0.27959940789529236,
+    "near_body_n": 6364,
+    "near_body_normal_disp_mm": -0.031293013808111295,
+    "head_mean_disp_mm": 3.01075971009981
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.834147725999408,
+    "p95_disp_mm": 6.401479686424782,
+    "max_disp_mm": 22.174104071524187,
+    "volume_change_pct": -0.25451053168523696,
+    "near_body_n": 6364,
+    "near_body_normal_disp_mm": -0.044127198203007374,
+    "head_mean_disp_mm": 0.021541705522831824
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 79,
+    "gap_to_hand_mean_mm": 1.1605937296937443e-14,
+    "gap_to_hand_max_mm": 1.2412670766236365e-13,
+    "normal_jump_mean_deg": 37.8088246795785,
+    "normal_jump_p95_deg": 70.06577377201933,
+    "edge_len_ratio_recon_over_body_hand": 1.4753909453908378
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00168_Inner_Take3_f00021",
+   "height_m": 1.8874258995056152,
+   "n_vertices": 25000,
+   "volume_dm3": 96.01601514499124,
+   "subdivide_2cm": {
+    "n_vertices": 30228,
+    "max_dist_to_input_mm": 2.2828756625205823e-13,
+    "mean_dist_mm": 1.1462286836702421e-15,
+    "volume_change_pct": 2.220446049250313e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.3658727780863624,
+    "p95_disp_mm": 5.086783419335067,
+    "max_disp_mm": 16.77853620530126,
+    "volume_change_pct": -0.18328832155405372,
+    "near_body_n": 8352,
+    "near_body_normal_disp_mm": -0.004620044261308266,
+    "head_mean_disp_mm": 2.2423700533466167
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.1768393431231905,
+    "p95_disp_mm": 4.993303235419663,
+    "max_disp_mm": 16.77853620530126,
+    "volume_change_pct": -0.17055154517082727,
+    "near_body_n": 8352,
+    "near_body_normal_disp_mm": -0.01168618608106485,
+    "head_mean_disp_mm": 0.015791524410261774
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.5569363499502065,
+    "p95_disp_mm": 5.488307199369622,
+    "max_disp_mm": 17.754507536460338,
+    "volume_change_pct": -0.24202029402266012,
+    "near_body_n": 8352,
+    "near_body_normal_disp_mm": -0.022340265761741238,
+    "head_mean_disp_mm": 2.4248295014909544
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.3525024025782693,
+    "p95_disp_mm": 5.3940856087819045,
+    "max_disp_mm": 17.754507536460338,
+    "volume_change_pct": -0.225885392323244,
+    "near_body_n": 8352,
+    "near_body_normal_disp_mm": -0.030742787197854275,
+    "head_mean_disp_mm": 0.016858336524657968
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.7443172907174156,
+    "p95_disp_mm": 5.845882308552692,
+    "max_disp_mm": 19.434311276344964,
+    "volume_change_pct": -0.3213734442617078,
+    "near_body_n": 8352,
+    "near_body_normal_disp_mm": -0.048719742966854385,
+    "head_mean_disp_mm": 2.6104171266066443
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.52423619022495,
+    "p95_disp_mm": 5.750368924182058,
+    "max_disp_mm": 19.434311276344964,
+    "volume_change_pct": -0.3004016991588032,
+    "near_body_n": 8352,
+    "near_body_normal_disp_mm": -0.058934030711893605,
+    "head_mean_disp_mm": 0.017739589544208394
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 46,
+    "gap_to_hand_mean_mm": 0.5245322323311057,
+    "gap_to_hand_max_mm": 17.236992885571517,
+    "normal_jump_mean_deg": 29.198776342245274,
+    "normal_jump_p95_deg": 50.342401273295536,
+    "edge_len_ratio_recon_over_body_hand": 1.40706813760379
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00168_Outer_Take16_f00021",
+   "height_m": 1.8237327337265015,
+   "n_vertices": 25000,
+   "volume_dm3": 112.71283918980438,
+   "subdivide_2cm": {
+    "n_vertices": 31590,
+    "max_dist_to_input_mm": 3.3486903561235225e-13,
+    "mean_dist_mm": 1.296381819718968e-15,
+    "volume_change_pct": 0.0
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.559368963365144,
+    "p95_disp_mm": 5.49091300261754,
+    "max_disp_mm": 17.05511266877096,
+    "volume_change_pct": -0.1729964666004058,
+    "near_body_n": 8447,
+    "near_body_normal_disp_mm": 0.015994931416777942,
+    "head_mean_disp_mm": 2.5003196259970184
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3670619899202516,
+    "p95_disp_mm": 5.3877732448492655,
+    "max_disp_mm": 17.05511266877096,
+    "volume_change_pct": -0.15890402164642214,
+    "near_body_n": 8447,
+    "near_body_normal_disp_mm": 0.007087985663269028,
+    "head_mean_disp_mm": 0.014313881338878365
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.766808698445154,
+    "p95_disp_mm": 5.959125559240945,
+    "max_disp_mm": 18.997578041640036,
+    "volume_change_pct": -0.22809770241761784,
+    "near_body_n": 8447,
+    "near_body_normal_disp_mm": 0.005007261676469644,
+    "head_mean_disp_mm": 2.691080720356699
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.559785477813773,
+    "p95_disp_mm": 5.828053501936373,
+    "max_disp_mm": 18.997578041640036,
+    "volume_change_pct": -0.21026128130827715,
+    "near_body_n": 8447,
+    "near_body_normal_disp_mm": -0.00505117324676321,
+    "head_mean_disp_mm": 0.015381347226769714
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.969410537690963,
+    "p95_disp_mm": 6.3154185966024325,
+    "max_disp_mm": 20.809216484465722,
+    "volume_change_pct": -0.30247184285553397,
+    "near_body_n": 8447,
+    "near_body_normal_disp_mm": -0.015359066305417297,
+    "head_mean_disp_mm": 2.8688275311903815
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.748680849059983,
+    "p95_disp_mm": 6.208697845969703,
+    "max_disp_mm": 20.809216484465722,
+    "volume_change_pct": -0.2799392802075529,
+    "near_body_n": 8447,
+    "near_body_normal_disp_mm": -0.026488496502312064,
+    "head_mean_disp_mm": 0.01648383519805303
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 43,
+    "gap_to_hand_mean_mm": 1.0046546993708702e-14,
+    "gap_to_hand_max_mm": 7.850462293418876e-14,
+    "normal_jump_mean_deg": 23.59994729741812,
+    "normal_jump_p95_deg": 51.19631159707302,
+    "edge_len_ratio_recon_over_body_hand": 1.6188739769777247
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00170_Inner_Take9_f00001",
+   "height_m": 1.828590989112854,
+   "n_vertices": 24993,
+   "volume_dm3": 96.17432423454807,
+   "subdivide_2cm": {
+    "n_vertices": 31000,
+    "max_dist_to_input_mm": 1.2165891662035066e-12,
+    "mean_dist_mm": 1.2936067511284118e-15,
+    "volume_change_pct": -8.881784197001252e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.4523846355346146,
+    "p95_disp_mm": 5.259782145540976,
+    "max_disp_mm": 16.239454354157424,
+    "volume_change_pct": -0.2183631411644238,
+    "near_body_n": 7803,
+    "near_body_normal_disp_mm": 0.007505251962324914,
+    "head_mean_disp_mm": 2.377636387002262
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.252319946928662,
+    "p95_disp_mm": 5.142635409503294,
+    "max_disp_mm": 16.239454354157424,
+    "volume_change_pct": -0.20385061398667803,
+    "near_body_n": 7803,
+    "near_body_normal_disp_mm": 0.0012143504226617267,
+    "head_mean_disp_mm": 0.01985116427283746
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.6537176988217186,
+    "p95_disp_mm": 5.638964742436212,
+    "max_disp_mm": 17.42350022234134,
+    "volume_change_pct": -0.28815370087488246,
+    "near_body_n": 7803,
+    "near_body_normal_disp_mm": -0.00204145483988331,
+    "head_mean_disp_mm": 2.5744519160347883
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.437097527751661,
+    "p95_disp_mm": 5.528362176896155,
+    "max_disp_mm": 17.42350022234134,
+    "volume_change_pct": -0.2694024512964077,
+    "near_body_n": 7803,
+    "near_body_normal_disp_mm": -0.009886143333908866,
+    "head_mean_disp_mm": 0.02171184770032891
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.849848228944501,
+    "p95_disp_mm": 6.025843299041636,
+    "max_disp_mm": 18.591974084135686,
+    "volume_change_pct": -0.3830890422493849,
+    "near_body_n": 7803,
+    "near_body_normal_disp_mm": -0.01671311489494784,
+    "head_mean_disp_mm": 2.763116151811514
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.6173385602962416,
+    "p95_disp_mm": 5.901351516842756,
+    "max_disp_mm": 18.591974084135686,
+    "volume_change_pct": -0.35869645281423335,
+    "near_body_n": 7803,
+    "near_body_normal_disp_mm": -0.02656801485136894,
+    "head_mean_disp_mm": 0.0238007351286153
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 56,
+    "gap_to_hand_mean_mm": 0.14453579513458797,
+    "gap_to_hand_max_mm": 5.692264742039846,
+    "normal_jump_mean_deg": 21.96900214578942,
+    "normal_jump_p95_deg": 54.680831370922746,
+    "edge_len_ratio_recon_over_body_hand": 1.4039975119484536
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00175_Outer_Take13_f00011",
+   "height_m": 1.6879194378852844,
+   "n_vertices": 25001,
+   "volume_dm3": 144.0037306742477,
+   "subdivide_2cm": {
+    "n_vertices": 33244,
+    "max_dist_to_input_mm": 2.387624894196368e-13,
+    "mean_dist_mm": 1.7278442077610839e-15,
+    "volume_change_pct": 4.440892098500626e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.6920693743046993,
+    "p95_disp_mm": 5.823619759505855,
+    "max_disp_mm": 19.389456841813864,
+    "volume_change_pct": -0.17909439767075375,
+    "near_body_n": 8970,
+    "near_body_normal_disp_mm": 0.02654130217850579,
+    "head_mean_disp_mm": 2.591923776519365
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.508364325579723,
+    "p95_disp_mm": 5.692929782587114,
+    "max_disp_mm": 19.389456841813864,
+    "volume_change_pct": -0.16056991554082023,
+    "near_body_n": 8970,
+    "near_body_normal_disp_mm": 0.015204250664975574,
+    "head_mean_disp_mm": 0.014058659199708142
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.9104681027865547,
+    "p95_disp_mm": 6.279150696364351,
+    "max_disp_mm": 20.849137141428542,
+    "volume_change_pct": -0.23761262363389823,
+    "near_body_n": 8970,
+    "near_body_normal_disp_mm": 0.02084158182206393,
+    "head_mean_disp_mm": 2.812620175590335
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.711171117271234,
+    "p95_disp_mm": 6.145314352036931,
+    "max_disp_mm": 20.849137141428542,
+    "volume_change_pct": -0.2133823550126035,
+    "near_body_n": 8970,
+    "near_body_normal_disp_mm": 0.007813539355114769,
+    "head_mean_disp_mm": 0.016143892529480217
+   },
+   "smooth_10": {
+    "mean_disp_mm": 3.1222253973607237,
+    "p95_disp_mm": 6.700443527563539,
+    "max_disp_mm": 22.46125389279989,
+    "volume_change_pct": -0.31882054851420927,
+    "near_body_n": 8970,
+    "near_body_normal_disp_mm": 0.010743294099145324,
+    "head_mean_disp_mm": 3.0293774350872775
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.907619068715948,
+    "p95_disp_mm": 6.525687967061847,
+    "max_disp_mm": 22.46125389279989,
+    "volume_change_pct": -0.28700762060067664,
+    "near_body_n": 8970,
+    "near_body_normal_disp_mm": -0.003787770406967552,
+    "head_mean_disp_mm": 0.018240422782026883
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 34,
+    "gap_to_hand_mean_mm": 1.2763909212006108,
+    "gap_to_hand_max_mm": 11.418773572398951,
+    "normal_jump_mean_deg": 16.498538103777463,
+    "normal_jump_p95_deg": 36.17916863139317,
+    "edge_len_ratio_recon_over_body_hand": 2.1312047041838116
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00179_Inner_Take4_f00021",
+   "height_m": 1.7337487936019897,
+   "n_vertices": 24998,
+   "volume_dm3": 128.34520523095307,
+   "subdivide_2cm": {
+    "n_vertices": 32802,
+    "max_dist_to_input_mm": 5.23691153334427e-13,
+    "mean_dist_mm": 1.6348145642709746e-15,
+    "volume_change_pct": 0.0
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.527333525249022,
+    "p95_disp_mm": 5.566050254509542,
+    "max_disp_mm": 18.7885965718051,
+    "volume_change_pct": -0.1823904024575551,
+    "near_body_n": 7639,
+    "near_body_normal_disp_mm": -0.011920139770532507,
+    "head_mean_disp_mm": 2.5151894364449174
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3573983422172966,
+    "p95_disp_mm": 5.473300075669854,
+    "max_disp_mm": 18.7885965718051,
+    "volume_change_pct": -0.16194589733301568,
+    "near_body_n": 7639,
+    "near_body_normal_disp_mm": -0.017003672765766444,
+    "head_mean_disp_mm": 0.019764938752967563
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.734346404447481,
+    "p95_disp_mm": 6.042149296962606,
+    "max_disp_mm": 19.43561735352584,
+    "volume_change_pct": -0.24298346529559867,
+    "near_body_n": 7639,
+    "near_body_normal_disp_mm": -0.03169565520212397,
+    "head_mean_disp_mm": 2.7319547010883927
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.5497205897292545,
+    "p95_disp_mm": 5.925115517094904,
+    "max_disp_mm": 19.43561735352584,
+    "volume_change_pct": -0.21610487778044307,
+    "near_body_n": 7639,
+    "near_body_normal_disp_mm": -0.0380971078673429,
+    "head_mean_disp_mm": 0.02092142128133662
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.9349252223957496,
+    "p95_disp_mm": 6.457477059712629,
+    "max_disp_mm": 19.693348128036753,
+    "volume_change_pct": -0.32782265076041206,
+    "near_body_n": 7639,
+    "near_body_normal_disp_mm": -0.06160556137880316,
+    "head_mean_disp_mm": 2.9510601992193948
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.735474381197871,
+    "p95_disp_mm": 6.325136774509854,
+    "max_disp_mm": 19.693348128036753,
+    "volume_change_pct": -0.29240277211495247,
+    "near_body_n": 7639,
+    "near_body_normal_disp_mm": -0.06981523318824444,
+    "head_mean_disp_mm": 0.02241359153852841
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 31,
+    "gap_to_hand_mean_mm": 0.0676841656550448,
+    "gap_to_hand_max_mm": 2.098209135306111,
+    "normal_jump_mean_deg": 12.688916264936985,
+    "normal_jump_p95_deg": 25.85665682783291,
+    "edge_len_ratio_recon_over_body_hand": 1.785405309144031
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00179_Outer_Take15_f00021",
+   "height_m": 1.7868351936340332,
+   "n_vertices": 24994,
+   "volume_dm3": 145.0787836893503,
+   "subdivide_2cm": {
+    "n_vertices": 33354,
+    "max_dist_to_input_mm": 3.3450938666784586e-13,
+    "mean_dist_mm": 1.7104254829185105e-15,
+    "volume_change_pct": -3.3306690738754696e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.676831123483064,
+    "p95_disp_mm": 5.785982362275555,
+    "max_disp_mm": 22.88481200729491,
+    "volume_change_pct": -0.14956405898423064,
+    "near_body_n": 7454,
+    "near_body_normal_disp_mm": 0.004968104635938014,
+    "head_mean_disp_mm": 2.57516515490646
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.505042787982441,
+    "p95_disp_mm": 5.711752434030949,
+    "max_disp_mm": 22.88481200729491,
+    "volume_change_pct": -0.13966930781510456,
+    "near_body_n": 7454,
+    "near_body_normal_disp_mm": -0.004811527534337396,
+    "head_mean_disp_mm": 0.016611865175819376
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.8912759789139777,
+    "p95_disp_mm": 6.228433819507125,
+    "max_disp_mm": 24.359404180322155,
+    "volume_change_pct": -0.19847803899611938,
+    "near_body_n": 7454,
+    "near_body_normal_disp_mm": -0.0065549457560736685,
+    "head_mean_disp_mm": 2.7809599332036132
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.7056974725310523,
+    "p95_disp_mm": 6.148634315624841,
+    "max_disp_mm": 24.359404180322155,
+    "volume_change_pct": -0.1852906423508771,
+    "near_body_n": 7454,
+    "near_body_normal_disp_mm": -0.017715914401002324,
+    "head_mean_disp_mm": 0.017985445581232048
+   },
+   "smooth_10": {
+    "mean_disp_mm": 3.0975693820547043,
+    "p95_disp_mm": 6.654799933534994,
+    "max_disp_mm": 25.493201334053005,
+    "volume_change_pct": -0.2656285835944683,
+    "near_body_n": 7454,
+    "near_body_normal_disp_mm": -0.02272754578073596,
+    "head_mean_disp_mm": 2.9824805851856486
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.8985057610035283,
+    "p95_disp_mm": 6.564903867504005,
+    "max_disp_mm": 25.493201334053005,
+    "volume_change_pct": -0.2477693595317243,
+    "near_body_n": 7454,
+    "near_body_normal_disp_mm": -0.0352574273432626,
+    "head_mean_disp_mm": 0.01938333709565103
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 57,
+    "gap_to_hand_mean_mm": 0.30572639079791397,
+    "gap_to_hand_max_mm": 8.488550578313877,
+    "normal_jump_mean_deg": 26.68489712705204,
+    "normal_jump_p95_deg": 54.575172832008754,
+    "edge_len_ratio_recon_over_body_hand": 1.387816576165308
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00185_Inner_Take8_f00011",
+   "height_m": 1.7903605103492737,
+   "n_vertices": 25002,
+   "volume_dm3": 116.20583762351127,
+   "subdivide_2cm": {
+    "n_vertices": 32201,
+    "max_dist_to_input_mm": 3.2368285245694687e-13,
+    "mean_dist_mm": 1.5546226864102286e-15,
+    "volume_change_pct": 4.440892098500626e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.6123021162329456,
+    "p95_disp_mm": 5.622319243660049,
+    "max_disp_mm": 23.900476768353162,
+    "volume_change_pct": -0.1353368651400455,
+    "near_body_n": 8423,
+    "near_body_normal_disp_mm": -0.0009997048611199845,
+    "head_mean_disp_mm": 2.4252467600913645
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.4246603909173494,
+    "p95_disp_mm": 5.53648183806165,
+    "max_disp_mm": 23.900476768353162,
+    "volume_change_pct": -0.12208000199295244,
+    "near_body_n": 8423,
+    "near_body_normal_disp_mm": -0.006073404812745247,
+    "head_mean_disp_mm": 0.020435545192844504
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.8190189166634894,
+    "p95_disp_mm": 6.060250745847608,
+    "max_disp_mm": 25.819077957647686,
+    "volume_change_pct": -0.18317853223086544,
+    "near_body_n": 8423,
+    "near_body_normal_disp_mm": -0.01442690843263411,
+    "head_mean_disp_mm": 2.6208045630874324
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.6162666653268025,
+    "p95_disp_mm": 5.972237795295497,
+    "max_disp_mm": 25.819077957647686,
+    "volume_change_pct": -0.16584946802814526,
+    "near_body_n": 8423,
+    "near_body_normal_disp_mm": -0.02028609010778461,
+    "head_mean_disp_mm": 0.02199983824823611
+   },
+   "smooth_10": {
+    "mean_disp_mm": 3.0169954056144497,
+    "p95_disp_mm": 6.432361705674403,
+    "max_disp_mm": 27.45335795839989,
+    "volume_change_pct": -0.25154365884775265,
+    "near_body_n": 8423,
+    "near_body_normal_disp_mm": -0.034390291414694504,
+    "head_mean_disp_mm": 2.808207915168235
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7997377112795134,
+    "p95_disp_mm": 6.335725518522528,
+    "max_disp_mm": 27.45335795839989,
+    "volume_change_pct": -0.2285288439670019,
+    "near_body_n": 8423,
+    "near_body_normal_disp_mm": -0.04122218504477722,
+    "head_mean_disp_mm": 0.023338671446466844
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 42,
+    "gap_to_hand_mean_mm": 3.0787319838420597e-14,
+    "gap_to_hand_max_mm": 1.2412670766236365e-13,
+    "normal_jump_mean_deg": 18.491606155155242,
+    "normal_jump_p95_deg": 47.45309369204735,
+    "edge_len_ratio_recon_over_body_hand": 1.5051718556525284
+   }
+  },
+  {
+   "set": "4dd_dev",
+   "item": "00188_Outer_Take18_f00021",
+   "height_m": 1.7575087547302246,
+   "n_vertices": 24997,
+   "volume_dm3": 131.78156001802833,
+   "subdivide_2cm": {
+    "n_vertices": 32972,
+    "max_dist_to_input_mm": 2.2929868617541514e-13,
+    "mean_dist_mm": 1.9899433536464223e-15,
+    "volume_change_pct": 0.0
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.6040836782313357,
+    "p95_disp_mm": 5.631609352803598,
+    "max_disp_mm": 24.522642947268398,
+    "volume_change_pct": -0.14141871798548644,
+    "near_body_n": 7412,
+    "near_body_normal_disp_mm": 0.04083419346653029,
+    "head_mean_disp_mm": 2.45053552579241
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.4192746173334707,
+    "p95_disp_mm": 5.534214409347982,
+    "max_disp_mm": 24.522642947268398,
+    "volume_change_pct": -0.12643709337192277,
+    "near_body_n": 7412,
+    "near_body_normal_disp_mm": 0.03455138022974014,
+    "head_mean_disp_mm": 0.017581382637959928
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.812406671323625,
+    "p95_disp_mm": 6.069567910028082,
+    "max_disp_mm": 26.3990389743911,
+    "volume_change_pct": -0.1901101428814056,
+    "near_body_n": 7412,
+    "near_body_normal_disp_mm": 0.04352721001058558,
+    "head_mean_disp_mm": 2.6563822470187053
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.6120406196057777,
+    "p95_disp_mm": 5.975806112695288,
+    "max_disp_mm": 26.3990389743911,
+    "volume_change_pct": -0.16984241154088808,
+    "near_body_n": 7412,
+    "near_body_normal_disp_mm": 0.036613655409595394,
+    "head_mean_disp_mm": 0.018933876345665374
+   },
+   "smooth_10": {
+    "mean_disp_mm": 3.0144916328136633,
+    "p95_disp_mm": 6.502522318639314,
+    "max_disp_mm": 27.509442971318478,
+    "volume_change_pct": -0.25949851918593003,
+    "near_body_n": 7412,
+    "near_body_normal_disp_mm": 0.04494776278052509,
+    "head_mean_disp_mm": 2.8572893643418023
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7989505339347,
+    "p95_disp_mm": 6.374938094531084,
+    "max_disp_mm": 27.509442971318478,
+    "volume_change_pct": -0.2320831753343744,
+    "near_body_n": 7412,
+    "near_body_normal_disp_mm": 0.03731012554062669,
+    "head_mean_disp_mm": 0.020409723752184708
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 12,
+    "gap_to_hand_mean_mm": 2.0816681711721685e-14,
+    "gap_to_hand_max_mm": 5.551115123125783e-14,
+    "normal_jump_mean_deg": 23.414448315316093,
+    "normal_jump_p95_deg": 65.84637945714384,
+    "edge_len_ratio_recon_over_body_hand": 2.3366456897797385
+   }
+  },
+  {
+   "set": "wild_dev",
+   "item": "02986d0998ce01aa0aa67a99fbd1e09a",
+   "height_m": 1.681264042854309,
+   "n_vertices": 24981,
+   "volume_dm3": 100.6199123208323,
+   "subdivide_2cm": {
+    "n_vertices": 32454,
+    "max_dist_to_input_mm": 2.367945201467118e-13,
+    "mean_dist_mm": 1.5093415271864305e-15,
+    "volume_change_pct": 4.440892098500626e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.564772570021533,
+    "p95_disp_mm": 5.478180645585272,
+    "max_disp_mm": 20.538702578884383,
+    "volume_change_pct": -0.1575246934639618,
+    "near_body_n": 7729,
+    "near_body_normal_disp_mm": 0.023101404874187874,
+    "head_mean_disp_mm": 2.5540523737778353
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.396823358247918,
+    "p95_disp_mm": 5.387952438382652,
+    "max_disp_mm": 20.538702578884383,
+    "volume_change_pct": -0.14565277349989358,
+    "near_body_n": 7729,
+    "near_body_normal_disp_mm": 0.01600540596971736,
+    "head_mean_disp_mm": 0.04844408385184237
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.7733900280217822,
+    "p95_disp_mm": 5.8876503272233105,
+    "max_disp_mm": 21.875577159311113,
+    "volume_change_pct": -0.21250528302589888,
+    "near_body_n": 7729,
+    "near_body_normal_disp_mm": 0.019268446388411575,
+    "head_mean_disp_mm": 2.779513951904085
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.590570959877701,
+    "p95_disp_mm": 5.79385814485602,
+    "max_disp_mm": 21.875577159311113,
+    "volume_change_pct": -0.19648463830262974,
+    "near_body_n": 7729,
+    "near_body_normal_disp_mm": 0.011744332114377688,
+    "head_mean_disp_mm": 0.05278888224261245
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.9789088558843706,
+    "p95_disp_mm": 6.3092701855771,
+    "max_disp_mm": 22.98547355052668,
+    "volume_change_pct": -0.28901222017300165,
+    "near_body_n": 7729,
+    "near_body_normal_disp_mm": 0.01131643222326117,
+    "head_mean_disp_mm": 3.009930634489674
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7808888475506213,
+    "p95_disp_mm": 6.193880201538906,
+    "max_disp_mm": 22.98547355052668,
+    "volume_change_pct": -0.2674609226829716,
+    "near_body_n": 7729,
+    "near_body_normal_disp_mm": 0.0037187021540633514,
+    "head_mean_disp_mm": 0.05774862349430706
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 85,
+    "gap_to_hand_mean_mm": 0.9926646417082797,
+    "gap_to_hand_max_mm": 27.977563645182173,
+    "normal_jump_mean_deg": 27.644988275824172,
+    "normal_jump_p95_deg": 67.61639536168313,
+    "edge_len_ratio_recon_over_body_hand": 1.5785900545745302
+   }
+  },
+  {
+   "set": "wild_dev",
+   "item": "0a64d9c7ac4a86aa0c29195bc6f55246",
+   "height_m": 1.8269240260124207,
+   "n_vertices": 25000,
+   "volume_dm3": 117.8200882730092,
+   "subdivide_2cm": {
+    "n_vertices": 31976,
+    "max_dist_to_input_mm": 2.383840817285749e-13,
+    "mean_dist_mm": 1.6271344591761325e-15,
+    "volume_change_pct": -2.220446049250313e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.527744026045182,
+    "p95_disp_mm": 5.441366380119441,
+    "max_disp_mm": 26.135573064678177,
+    "volume_change_pct": -0.10911822974872809,
+    "near_body_n": 9160,
+    "near_body_normal_disp_mm": 0.022143309512515898,
+    "head_mean_disp_mm": 2.5108818164534767
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3295580638737636,
+    "p95_disp_mm": 5.311490280571909,
+    "max_disp_mm": 26.135573064678177,
+    "volume_change_pct": -0.09349308987136595,
+    "near_body_n": 9160,
+    "near_body_normal_disp_mm": 0.019992027035056287,
+    "head_mean_disp_mm": 0.03036121141156405
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.7328415645335054,
+    "p95_disp_mm": 5.8479180230091075,
+    "max_disp_mm": 28.860593346958947,
+    "volume_change_pct": -0.14409870467194663,
+    "near_body_n": 9160,
+    "near_body_normal_disp_mm": 0.020716760879456387,
+    "head_mean_disp_mm": 2.723342457375172
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.5178888173650664,
+    "p95_disp_mm": 5.708834802548999,
+    "max_disp_mm": 28.860593346958947,
+    "volume_change_pct": -0.12347701228638819,
+    "near_body_n": 9160,
+    "near_body_normal_disp_mm": 0.017493614127696448,
+    "head_mean_disp_mm": 0.033662244070577135
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.936089198449152,
+    "p95_disp_mm": 6.256488700081841,
+    "max_disp_mm": 30.96702478054917,
+    "volume_change_pct": -0.19205142703536682,
+    "near_body_n": 9160,
+    "near_body_normal_disp_mm": 0.017754118192830792,
+    "head_mean_disp_mm": 2.9377671632157596
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.704227218699725,
+    "p95_disp_mm": 6.083116102519047,
+    "max_disp_mm": 30.96702478054917,
+    "volume_change_pct": -0.1646423582596701,
+    "near_body_n": 9160,
+    "near_body_normal_disp_mm": 0.012991712596011451,
+    "head_mean_disp_mm": 0.03737163679715215
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 77,
+    "gap_to_hand_mean_mm": 1.4586808014576456e-14,
+    "gap_to_hand_max_mm": 1.195827321860277e-13,
+    "normal_jump_mean_deg": 35.708754765023684,
+    "normal_jump_p95_deg": 83.43508066881616,
+    "edge_len_ratio_recon_over_body_hand": 1.8477086450916826
+   }
+  },
+  {
+   "set": "wild_dev",
+   "item": "105545f93dcaecd13f2e3f01db92331c",
+   "height_m": 1.3256332278251648,
+   "n_vertices": 25002,
+   "volume_dm3": 95.63883938436814,
+   "subdivide_2cm": {
+    "n_vertices": 32248,
+    "max_dist_to_input_mm": 2.8305244335018377e-13,
+    "mean_dist_mm": 2.249891043685421e-15,
+    "volume_change_pct": -1.1102230246251565e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.4021367873872355,
+    "p95_disp_mm": 5.297461322748065,
+    "max_disp_mm": 21.523770737004746,
+    "volume_change_pct": -0.344671880069114,
+    "near_body_n": 12060,
+    "near_body_normal_disp_mm": 0.017688461237917133,
+    "head_mean_disp_mm": 2.3934127838638317
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.1772781510455794,
+    "p95_disp_mm": 5.191533352350032,
+    "max_disp_mm": 21.523770737004746,
+    "volume_change_pct": -0.32639275550936375,
+    "near_body_n": 12060,
+    "near_body_normal_disp_mm": 0.010549750239942517,
+    "head_mean_disp_mm": 0.013143048969425924
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.6001545935310926,
+    "p95_disp_mm": 5.717552975768612,
+    "max_disp_mm": 23.024863922147905,
+    "volume_change_pct": -0.45794800104101974,
+    "near_body_n": 12060,
+    "near_body_normal_disp_mm": 0.008003227531933494,
+    "head_mean_disp_mm": 2.6008646365082053
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.355819752051521,
+    "p95_disp_mm": 5.587390887734676,
+    "max_disp_mm": 23.024863922147905,
+    "volume_change_pct": -0.4342783721307808,
+    "near_body_n": 12060,
+    "near_body_normal_disp_mm": -0.00012262524310470142,
+    "head_mean_disp_mm": 0.01445400247427207
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.7955863350192223,
+    "p95_disp_mm": 6.1333679054165895,
+    "max_disp_mm": 24.24691957365867,
+    "volume_change_pct": -0.6176372494640092,
+    "near_body_n": 12060,
+    "near_body_normal_disp_mm": -0.008374426430774505,
+    "head_mean_disp_mm": 2.799273692908899
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.5326123589647827,
+    "p95_disp_mm": 5.9774034351160195,
+    "max_disp_mm": 24.24691957365867,
+    "volume_change_pct": -0.5863971681559721,
+    "near_body_n": 12060,
+    "near_body_normal_disp_mm": -0.01747440470915135,
+    "head_mean_disp_mm": 0.015676959373975865
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 24,
+    "gap_to_hand_mean_mm": 0.9731383462626007,
+    "gap_to_hand_max_mm": 9.800813133676382,
+    "normal_jump_mean_deg": 20.47907081951936,
+    "normal_jump_p95_deg": 44.056701302323326,
+    "edge_len_ratio_recon_over_body_hand": 2.166343287440472
+   }
+  },
+  {
+   "set": "cape_dev",
+   "item": "00145_shortlong_ATUsquat_f1",
+   "height_m": 1.8144948482513428,
+   "n_vertices": 24999,
+   "volume_dm3": 131.60466578252957,
+   "subdivide_2cm": {
+    "n_vertices": 33188,
+    "max_dist_to_input_mm": 2.3754946299780604e-13,
+    "mean_dist_mm": 1.807233473239861e-15,
+    "volume_change_pct": 0.0
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.6133697482540286,
+    "p95_disp_mm": 5.642151957855036,
+    "max_disp_mm": 18.698228117110588,
+    "volume_change_pct": -0.13572811633200121,
+    "near_body_n": 6523,
+    "near_body_normal_disp_mm": 0.00803278042353358,
+    "head_mean_disp_mm": 2.668446509265035
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.4378896665269223,
+    "p95_disp_mm": 5.524952384324803,
+    "max_disp_mm": 18.698228117110588,
+    "volume_change_pct": -0.11837642986822772,
+    "near_body_n": 6523,
+    "near_body_normal_disp_mm": 0.0006678050259128286,
+    "head_mean_disp_mm": 0.02454947351930548
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.827646656630258,
+    "p95_disp_mm": 6.12319990327102,
+    "max_disp_mm": 19.743801553741278,
+    "volume_change_pct": -0.18139725089849623,
+    "near_body_n": 6523,
+    "near_body_normal_disp_mm": -0.004965876212926592,
+    "head_mean_disp_mm": 2.9055074384747708
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.6365221471084244,
+    "p95_disp_mm": 5.973840545104895,
+    "max_disp_mm": 19.743801553741278,
+    "volume_change_pct": -0.15912882345457957,
+    "near_body_n": 6523,
+    "near_body_normal_disp_mm": -0.01279910684867311,
+    "head_mean_disp_mm": 0.026011955869538854
+   },
+   "smooth_10": {
+    "mean_disp_mm": 3.037282796488142,
+    "p95_disp_mm": 6.501712127759908,
+    "max_disp_mm": 20.598140716389494,
+    "volume_change_pct": -0.24347697972354476,
+    "near_body_n": 6523,
+    "near_body_normal_disp_mm": -0.02419552666387817,
+    "head_mean_disp_mm": 3.1364379175247774
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.8309132421775396,
+    "p95_disp_mm": 6.376016903779454,
+    "max_disp_mm": 20.598140716389494,
+    "volume_change_pct": -0.21446892615226698,
+    "near_body_n": 6523,
+    "near_body_normal_disp_mm": -0.032234360478905356,
+    "head_mean_disp_mm": 0.0275077610392027
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 38,
+    "gap_to_hand_mean_mm": 1.484812667464406e-14,
+    "gap_to_hand_max_mm": 1.1107649934270854e-13,
+    "normal_jump_mean_deg": 28.58587967529827,
+    "normal_jump_p95_deg": 68.199296363895,
+    "edge_len_ratio_recon_over_body_hand": 1.6739767605427016
+   }
+  },
+  {
+   "set": "cape_dev",
+   "item": "00145_shortlong_ATUsquat_f12",
+   "height_m": 1.8039973378181458,
+   "n_vertices": 25001,
+   "volume_dm3": 127.39982102975684,
+   "subdivide_2cm": {
+    "n_vertices": 32562,
+    "max_dist_to_input_mm": 1.2719202621569003e-13,
+    "mean_dist_mm": 1.5650278837257545e-15,
+    "volume_change_pct": 0.0
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.556659399778574,
+    "p95_disp_mm": 5.492135804890132,
+    "max_disp_mm": 17.153646465205988,
+    "volume_change_pct": -0.16823864364332586,
+    "near_body_n": 6705,
+    "near_body_normal_disp_mm": 0.015576687478488024,
+    "head_mean_disp_mm": 2.4576807206438915
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3819262475135443,
+    "p95_disp_mm": 5.399313882232027,
+    "max_disp_mm": 17.153646465205988,
+    "volume_change_pct": -0.15108177240498177,
+    "near_body_n": 6705,
+    "near_body_normal_disp_mm": 0.0074337481123120264,
+    "head_mean_disp_mm": 0.016275296661316524
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.7655884823837873,
+    "p95_disp_mm": 5.909042680986344,
+    "max_disp_mm": 17.913204717479896,
+    "volume_change_pct": -0.2183370444404753,
+    "near_body_n": 6705,
+    "near_body_normal_disp_mm": 0.006306483733191363,
+    "head_mean_disp_mm": 2.6606778444550834
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.57639413013707,
+    "p95_disp_mm": 5.802611554408913,
+    "max_disp_mm": 17.913204717479896,
+    "volume_change_pct": -0.19678359979251603,
+    "near_body_n": 6705,
+    "near_body_normal_disp_mm": -0.002687756301035419,
+    "head_mean_disp_mm": 0.017402021700257966
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.969688682414573,
+    "p95_disp_mm": 6.304988195269204,
+    "max_disp_mm": 18.743910825662905,
+    "volume_change_pct": -0.2876666034911657,
+    "near_body_n": 6705,
+    "near_body_normal_disp_mm": -0.007581962356756257,
+    "head_mean_disp_mm": 2.8586486978107906
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7663845926848696,
+    "p95_disp_mm": 6.2265610023793965,
+    "max_disp_mm": 18.743910825662905,
+    "volume_change_pct": -0.2603839656154183,
+    "near_body_n": 6705,
+    "near_body_normal_disp_mm": -0.01748212122672097,
+    "head_mean_disp_mm": 0.01839226637318555
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 51,
+    "gap_to_hand_mean_mm": 0.6284146938895461,
+    "gap_to_hand_max_mm": 12.1257846981992,
+    "normal_jump_mean_deg": 26.652544721344817,
+    "normal_jump_p95_deg": 53.85923446945106,
+    "edge_len_ratio_recon_over_body_hand": 1.768489692081769
+   }
+  },
+  {
+   "set": "cape_dev",
+   "item": "00145_shortlong_pose_model_f1",
+   "height_m": 1.8053343892097473,
+   "n_vertices": 24998,
+   "volume_dm3": 123.15528382088392,
+   "subdivide_2cm": {
+    "n_vertices": 32286,
+    "max_dist_to_input_mm": 2.27883512767113e-13,
+    "mean_dist_mm": 1.4832533692474754e-15,
+    "volume_change_pct": 2.220446049250313e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.5453325766936823,
+    "p95_disp_mm": 5.503405326500667,
+    "max_disp_mm": 21.66312577282883,
+    "volume_change_pct": -0.18052122458809272,
+    "near_body_n": 5832,
+    "near_body_normal_disp_mm": 0.009261749704496105,
+    "head_mean_disp_mm": 2.469904298671329
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3755805874945137,
+    "p95_disp_mm": 5.420422208260697,
+    "max_disp_mm": 21.66312577282883,
+    "volume_change_pct": -0.16380492797039015,
+    "near_body_n": 5832,
+    "near_body_normal_disp_mm": -0.0022669368524062105,
+    "head_mean_disp_mm": 0.016548218432069797
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.7552103682567264,
+    "p95_disp_mm": 5.932620095102659,
+    "max_disp_mm": 22.876811816390582,
+    "volume_change_pct": -0.2364697395672022,
+    "near_body_n": 5832,
+    "near_body_normal_disp_mm": -0.007894845095199636,
+    "head_mean_disp_mm": 2.6822712092967933
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.5708413854768115,
+    "p95_disp_mm": 5.830945272820767,
+    "max_disp_mm": 22.876811816390582,
+    "volume_change_pct": -0.2147272935845268,
+    "near_body_n": 5832,
+    "near_body_normal_disp_mm": -0.021229932082238723,
+    "head_mean_disp_mm": 0.018194613006528845
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.959423211932787,
+    "p95_disp_mm": 6.329375262052647,
+    "max_disp_mm": 23.491241586538628,
+    "volume_change_pct": -0.31120336583847497,
+    "near_body_n": 5832,
+    "near_body_normal_disp_mm": -0.035669594987281374,
+    "head_mean_disp_mm": 2.885191832674582
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.761085430178179,
+    "p95_disp_mm": 6.228465141479494,
+    "max_disp_mm": 23.491241586538628,
+    "volume_change_pct": -0.28247047231850786,
+    "near_body_n": 5832,
+    "near_body_normal_disp_mm": -0.050960493092566575,
+    "head_mean_disp_mm": 0.019835303761789894
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 48,
+    "gap_to_hand_mean_mm": 0.10835066145833823,
+    "gap_to_hand_max_mm": 5.200831749999928,
+    "normal_jump_mean_deg": 27.00307396865014,
+    "normal_jump_p95_deg": 58.91660360865981,
+    "edge_len_ratio_recon_over_body_hand": 1.667917097671876
+   }
+  },
+  {
+   "set": "cape_dev",
+   "item": "00145_shortlong_pose_model_f12",
+   "height_m": 1.7960379123687744,
+   "n_vertices": 24999,
+   "volume_dm3": 125.22058609515449,
+   "subdivide_2cm": {
+    "n_vertices": 32598,
+    "max_dist_to_input_mm": 2.2444399102644433e-13,
+    "mean_dist_mm": 1.5927785610964773e-15,
+    "volume_change_pct": 0.0
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.559296673476422,
+    "p95_disp_mm": 5.522073639916585,
+    "max_disp_mm": 26.162951511094132,
+    "volume_change_pct": -0.1770423619632422,
+    "near_body_n": 6262,
+    "near_body_normal_disp_mm": 0.032137251178087904,
+    "head_mean_disp_mm": 2.4777955545033583
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3820091138067006,
+    "p95_disp_mm": 5.414823861352271,
+    "max_disp_mm": 26.162951511094132,
+    "volume_change_pct": -0.16156776925837502,
+    "near_body_n": 6262,
+    "near_body_normal_disp_mm": 0.018307147837524757,
+    "head_mean_disp_mm": 0.018433853132977428
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.76849791562027,
+    "p95_disp_mm": 5.955415159213861,
+    "max_disp_mm": 27.398709542649154,
+    "volume_change_pct": -0.23207251055595846,
+    "near_body_n": 6262,
+    "near_body_normal_disp_mm": 0.025618056799087574,
+    "head_mean_disp_mm": 2.690199678608639
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.5759513895156636,
+    "p95_disp_mm": 5.8445020838387505,
+    "max_disp_mm": 27.398709542649154,
+    "volume_change_pct": -0.21185098000763292,
+    "near_body_n": 6262,
+    "near_body_normal_disp_mm": 0.009269660983697445,
+    "head_mean_disp_mm": 0.01967620302648678
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.9717848297802045,
+    "p95_disp_mm": 6.34708174078309,
+    "max_disp_mm": 28.508954218579927,
+    "volume_change_pct": -0.30509729890797477,
+    "near_body_n": 6262,
+    "near_body_normal_disp_mm": 0.012884929729459255,
+    "head_mean_disp_mm": 2.9009541655665734
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7640936180101874,
+    "p95_disp_mm": 6.227118537000007,
+    "max_disp_mm": 28.508954218579927,
+    "volume_change_pct": -0.2789554384575732,
+    "near_body_n": 6262,
+    "near_body_normal_disp_mm": -0.006411743855437184,
+    "head_mean_disp_mm": 0.02077531379763599
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 47,
+    "gap_to_hand_mean_mm": 0.3364241040262785,
+    "gap_to_hand_max_mm": 7.057299991255451,
+    "normal_jump_mean_deg": 27.203663435116166,
+    "normal_jump_p95_deg": 53.99527069308247,
+    "edge_len_ratio_recon_over_body_hand": 1.5585350168141072
+   }
+  },
+  {
+   "set": "cape_dev",
+   "item": "00145_shortlong_pose_model_f34",
+   "height_m": 1.7828828692436218,
+   "n_vertices": 25001,
+   "volume_dm3": 119.70261022463629,
+   "subdivide_2cm": {
+    "n_vertices": 32006,
+    "max_dist_to_input_mm": 2.288783399261119e-13,
+    "mean_dist_mm": 1.5122086709234148e-15,
+    "volume_change_pct": -3.3306690738754696e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.513901230074312,
+    "p95_disp_mm": 5.434515282400293,
+    "max_disp_mm": 22.785522139016393,
+    "volume_change_pct": -0.1725334962585756,
+    "near_body_n": 6749,
+    "near_body_normal_disp_mm": 0.017727628147848232,
+    "head_mean_disp_mm": 2.566917256145246
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3310740731219597,
+    "p95_disp_mm": 5.308867154213662,
+    "max_disp_mm": 22.785522139016393,
+    "volume_change_pct": -0.15774468055009816,
+    "near_body_n": 6749,
+    "near_body_normal_disp_mm": 0.008873334149891368,
+    "head_mean_disp_mm": 0.01945901013767004
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.7182568711313917,
+    "p95_disp_mm": 5.834335203484402,
+    "max_disp_mm": 23.713620889530848,
+    "volume_change_pct": -0.22610928967276012,
+    "near_body_n": 6749,
+    "near_body_normal_disp_mm": 0.009777664447202664,
+    "head_mean_disp_mm": 2.7782811341249323
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.520359545381402,
+    "p95_disp_mm": 5.707896731882948,
+    "max_disp_mm": 23.713620889530848,
+    "volume_change_pct": -0.20739089090310303,
+    "near_body_n": 6749,
+    "near_body_normal_disp_mm": -0.0011486499455113733,
+    "head_mean_disp_mm": 0.020949395059475833
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.9163715361643554,
+    "p95_disp_mm": 6.211624474009808,
+    "max_disp_mm": 24.162872648044864,
+    "volume_change_pct": -0.2987646267741173,
+    "near_body_n": 6749,
+    "near_body_normal_disp_mm": -0.0037100425006072264,
+    "head_mean_disp_mm": 2.9823889168207653
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7038981690535544,
+    "p95_disp_mm": 6.112974821000968,
+    "max_disp_mm": 24.162872648044864,
+    "volume_change_pct": -0.2751122315223342,
+    "near_body_n": 6749,
+    "near_body_normal_disp_mm": -0.017353708230603934,
+    "head_mean_disp_mm": 0.022343774202499007
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 54,
+    "gap_to_hand_mean_mm": 5.51099209288256e-15,
+    "gap_to_hand_max_mm": 5.928593550334434e-14,
+    "normal_jump_mean_deg": 27.246080428799793,
+    "normal_jump_p95_deg": 62.315529715903416,
+    "edge_len_ratio_recon_over_body_hand": 1.7136077002063885
+   }
+  },
+  {
+   "set": "cape_dev",
+   "item": "00145_shortlong_pose_model_f57",
+   "height_m": 1.7808510661125183,
+   "n_vertices": 25002,
+   "volume_dm3": 122.29351375881579,
+   "subdivide_2cm": {
+    "n_vertices": 32664,
+    "max_dist_to_input_mm": 2.2761264355043343e-13,
+    "mean_dist_mm": 1.7744689058141366e-15,
+    "volume_change_pct": 6.661338147750939e-14
+   },
+   "smooth_3": {
+    "mean_disp_mm": 2.543860271426179,
+    "p95_disp_mm": 5.515690447739644,
+    "max_disp_mm": 28.650573424721227,
+    "volume_change_pct": -0.1883104422399584,
+    "near_body_n": 7635,
+    "near_body_normal_disp_mm": 0.008718576028573002,
+    "head_mean_disp_mm": 2.5277722863435335
+   },
+   "smooth_3_keephead": {
+    "mean_disp_mm": 2.3616004848381804,
+    "p95_disp_mm": 5.385148233846559,
+    "max_disp_mm": 28.650573424721227,
+    "volume_change_pct": -0.17045814505785017,
+    "near_body_n": 7635,
+    "near_body_normal_disp_mm": -0.0004580148665456,
+    "head_mean_disp_mm": 0.020360385640009433
+   },
+   "smooth_5": {
+    "mean_disp_mm": 2.749644025873005,
+    "p95_disp_mm": 5.939075820243386,
+    "max_disp_mm": 29.43337026940493,
+    "volume_change_pct": -0.24620543962765584,
+    "near_body_n": 7635,
+    "near_body_normal_disp_mm": -0.004795682822627413,
+    "head_mean_disp_mm": 2.7368207734120364
+   },
+   "smooth_5_keephead": {
+    "mean_disp_mm": 2.5523290794300775,
+    "p95_disp_mm": 5.804484947744892,
+    "max_disp_mm": 29.43337026940493,
+    "volume_change_pct": -0.22307796718029627,
+    "near_body_n": 7635,
+    "near_body_normal_disp_mm": -0.015809024526691147,
+    "head_mean_disp_mm": 0.02181607794080904
+   },
+   "smooth_10": {
+    "mean_disp_mm": 2.949856552062448,
+    "p95_disp_mm": 6.343432264246654,
+    "max_disp_mm": 29.63008790206058,
+    "volume_change_pct": -0.32408708177965595,
+    "near_body_n": 7635,
+    "near_body_normal_disp_mm": -0.025408406817294695,
+    "head_mean_disp_mm": 2.9411632659084748
+   },
+   "smooth_10_keephead": {
+    "mean_disp_mm": 2.7378403684501467,
+    "p95_disp_mm": 6.188556038931094,
+    "max_disp_mm": 29.63008790206058,
+    "volume_change_pct": -0.29372890926301354,
+    "near_body_n": 7635,
+    "near_body_normal_disp_mm": -0.038741763269753926,
+    "head_mean_disp_mm": 0.023299284451739122
+   },
+   "hand_seam": {
+    "n_hand_vertices": 1620,
+    "n_seam_vertices": 40,
+    "gap_to_hand_mean_mm": 0.27742992969689256,
+    "gap_to_hand_max_mm": 2.9466067080102065,
+    "normal_jump_mean_deg": 20.674141395866307,
+    "normal_jump_p95_deg": 42.88663062811311,
+    "edge_len_ratio_recon_over_body_hand": 1.638775365761958
+   }
+  }
+ ],
+ "mean": {
+  "subdivide_2cm": {
+   "n_vertices": 32163.409090909092,
+   "max_dist_to_input_mm": 3.1133540525576615e-13,
+   "mean_dist_mm": 1.5519730293758553e-15,
+   "volume_change_pct": -1.0092936587501424e-15
+  },
+  "smooth_3": {
+   "mean_disp_mm": 2.533709154909912,
+   "p95_disp_mm": 5.481317179869951,
+   "max_disp_mm": 20.885887045822713,
+   "volume_change_pct": -0.17382821845779842,
+   "near_body_n": 7744.727272727273,
+   "near_body_normal_disp_mm": 0.011821119132850645,
+   "head_mean_disp_mm": 2.4614503923645494
+  },
+  "smooth_3_keephead": {
+   "mean_disp_mm": 2.347506771997698,
+   "p95_disp_mm": 5.379524274860478,
+   "max_disp_mm": 20.885887045822713,
+   "volume_change_pct": -0.15843865525812215,
+   "near_body_n": 7744.727272727273,
+   "near_body_normal_disp_mm": 0.004113823252365264,
+   "head_mean_disp_mm": 0.019841677908166353
+  },
+  "smooth_5": {
+   "mean_disp_mm": 2.7391422474691764,
+   "p95_disp_mm": 5.907692647252659,
+   "max_disp_mm": 22.179188246794467,
+   "volume_change_pct": -0.22968243021862608,
+   "near_body_n": 7744.727272727273,
+   "near_body_normal_disp_mm": 0.0015959023873849975,
+   "head_mean_disp_mm": 2.667128043784577
+  },
+  "smooth_5_keephead": {
+   "mean_disp_mm": 2.5373793854630176,
+   "p95_disp_mm": 5.794657822138566,
+   "max_disp_mm": 22.179188246794467,
+   "volume_change_pct": -0.20963515187315443,
+   "near_body_n": 7744.727272727273,
+   "near_body_normal_disp_mm": -0.007389118955786003,
+   "head_mean_disp_mm": 0.021478743067621583
+  },
+  "smooth_10": {
+   "mean_disp_mm": 2.93918259540475,
+   "p95_disp_mm": 6.298150729008376,
+   "max_disp_mm": 23.255482674717687,
+   "volume_change_pct": -0.3063967030599917,
+   "near_body_n": 7744.727272727273,
+   "near_body_normal_disp_mm": -0.014793559385903392,
+   "head_mean_disp_mm": 2.8686598024710652
+  },
+  "smooth_10_keephead": {
+   "mean_disp_mm": 2.722185936697011,
+   "p95_disp_mm": 6.179568012285609,
+   "max_disp_mm": 23.255482674717687,
+   "volume_change_pct": -0.28010545114977936,
+   "near_body_n": 7744.727272727273,
+   "near_body_normal_disp_mm": -0.02524323315541928,
+   "head_mean_disp_mm": 0.02316710334446023
+  },
+  "hand_seam": {
+   "n_hand_vertices": 1620.0,
+   "n_seam_vertices": 47.27272727272727,
+   "gap_to_hand_mean_mm": 0.27720919415425194,
+   "gap_to_hand_max_mm": 5.9484669027039,
+   "normal_jump_mean_deg": 24.897700316380575,
+   "normal_jump_p95_deg": 54.56957129051327,
+   "edge_len_ratio_recon_over_body_hand": 1.6915921196576007
+  }
+ }
+}

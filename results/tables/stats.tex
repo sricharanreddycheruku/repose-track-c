@@ -1,0 +1,27 @@
+\begin{tabular}{lcccc}
+\toprule
+Metric & Ours & Baseline & Diff.\ [95\% CI] & $p_S$ \\
+\midrule
+\multicolumn{5}{l}{\emph{CAPE vs.\ avatarizer, body joints}} \\
+Chamfer (cm) & 1.359 & 1.376 & -0.018 [-0.032, -0.003]$^\dagger$ & 7e-02 \\
+Chamfer near joints (cm) & 1.410 & 1.452 & -0.041 [-0.057, -0.027] & 1e-05 \\
+Vtx pen. (\%) & 0.124 & 2.068 & -1.943 [-2.202, -1.708] & 4e-09 \\
+Stretch (\%) & 5.492 & 7.585 & -2.092 [-2.673, -1.477] & 5e-06 \\
+\midrule
+\multicolumn{5}{l}{\emph{4D-DRESS vs.\ avatarizer, body joints}} \\
+Chamfer (cm) & 1.464 & 1.572 & -0.107 [-0.132, -0.085] & 4e-10 \\
+Chamfer near joints (cm) & 1.121 & 1.319 & -0.198 [-0.239, -0.162] & 4e-10 \\
+Vtx pen. (\%) & 0.083 & 8.070 & -7.987 [-8.752, -7.290] & 4e-10 \\
+Stretch (\%) & 7.224 & 8.508 & -1.284 [-1.867, -0.576] & 6e-06 \\
+\midrule
+\multicolumn{5}{l}{\emph{4D-DRESS oracle vs.\ kNN + LBS}} \\
+Chamfer (cm) & 0.986 & 1.038 & -0.052 [-0.073, -0.029] & 2e-03 \\
+Chamfer near joints (cm) & 0.690 & 0.702 & -0.013 [-0.044, +0.023]$^\dagger$ & 3e-01 \\
+Stretch (\%) & 4.829 & 10.177 & -5.348 [-6.560, -4.298] & 3e-05 \\
+\midrule
+\multicolumn{5}{l}{\emph{In the wild vs.\ avatarizer, body joints}} \\
+Vtx pen. (\%) & 0.440 & 8.317 & -7.877 [-9.169, -6.610] & 1e-10 \\
+New pen. (\%) & 0.412 & 2.320 & -1.908 [-2.482, -1.400] & 3e-10 \\
+Stretch (\%) & 10.161 & 9.862 & +0.299 [-0.775, +1.589]$^\dagger$ & 4e-01 \\
+\bottomrule
+\end{tabular}

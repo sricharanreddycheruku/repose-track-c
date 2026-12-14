@@ -1,0 +1,8 @@
+{"item": "00175_Outer_Take20_f00011", "frame": 0, "n": 30963, "refine_max": 4.3321062963286305e-07, "fast_max": 0.0206211656332016, "fast_frac": 0.064141071601589, "noise_max": 0.0166824609041214, "noise_frac": 0.0407906210638504, "fast_p99": 0.0006447058916091926, "noise_p99": 0.0004934680461883578}
+{"item": "00175_Outer_Take20_f00011", "frame": 1, "n": 30963, "refine_max": 1.2070568739773468e-06, "fast_max": 0.00969076156616211, "fast_frac": 0.0453767399799761, "noise_max": 0.00010703504085540771, "noise_frac": 3.229661208539224e-05, "fast_p99": 0.0003714556992053987, "noise_p99": 3.498196601867706e-06}
+{"item": "00175_Outer_Take20_f00011", "frame": 2, "n": 30963, "refine_max": 3.1528104291744796e-06, "fast_max": 0.014036059379577637, "fast_frac": 0.02906695087685302, "noise_max": 0.0061644576489925385, "noise_frac": 0.03281335787875852, "fast_p99": 0.00022879868745803885, "noise_p99": 0.00021888419985771181}
+{"item": "00175_Outer_Take20_f00011", "frame": 3, "n": 30963, "refine_max": 1.1530891472905092e-06, "fast_max": 0.018296778202056885, "fast_frac": 0.06627264799922489, "noise_max": 2.9206275939941406e-05, "noise_frac": 0.0, "fast_p99": 0.0005869174003601085, "noise_p99": 8.209794759750404e-07}
+Traceback (most recent call last):
+  File "cmp.py", line 22, in <module>
+    json.dump(res, open(outp, "w"))
+FileNotFoundError: [Errno 2] No such file or directory: 'out/cmp_4dd_00175_Outer_Take20_f00011.json'

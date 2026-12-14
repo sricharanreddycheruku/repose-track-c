@@ -1,0 +1,20 @@
+\begin{tabular}{lcccccccc}
+\toprule
+Method & Chamfer (cm) & P2S (cm) & Chamfer near joints (cm) & Normal & New pen. (\%) & Stretch (\%) & Chamfer Inner & Chamfer Outer \\
+\midrule
+ECON avatarizer (released) & 2.92 $\pm$ 1.51 & 3.00 $\pm$ 1.59 & 2.45 $\pm$ 0.95 & 0.161 $\pm$ 0.050 & 12.73 $\pm$ 3.18 & 8.61 $\pm$ 2.42 & 2.28 & 3.56 \\
+ECON avatarizer, body joints & 1.56 $\pm$ 0.36 & 1.60 $\pm$ 0.46 & 1.31 $\pm$ 0.18 & 0.097 $\pm$ 0.021 & 0.69 $\pm$ 0.55 & 8.47 $\pm$ 2.31 & 1.33 & 1.80 \\
+kNN weights + LBS & 1.63 $\pm$ 0.43 & 1.64 $\pm$ 0.46 & 1.30 $\pm$ 0.21 & 0.104 $\pm$ 0.025 & 5.13 $\pm$ 2.70 & 13.57 $\pm$ 10.69 & 1.42 & 1.84 \\
+kNN weights + DQS & 1.94 $\pm$ 0.87 & 1.63 $\pm$ 0.44 & 1.34 $\pm$ 0.27 & 0.112 $\pm$ 0.036 & 3.31 $\pm$ 1.97 & 13.92 $\pm$ 13.22 & 1.70 & 2.18 \\
+nearest weights + LBS & 1.64 $\pm$ 0.44 & 1.64 $\pm$ 0.46 & 1.30 $\pm$ 0.21 & 0.104 $\pm$ 0.025 & 5.02 $\pm$ 2.55 & 12.54 $\pm$ 8.73 & 1.43 & 1.84 \\
+gated + inpainted weights, LBS & 1.60 $\pm$ 0.40 & 1.65 $\pm$ 0.47 & 1.28 $\pm$ 0.20 & 0.102 $\pm$ 0.024 & 5.17 $\pm$ 2.68 & 11.41 $\pm$ 8.12 & 1.37 & 1.82 \\
+gated + inpainted weights, DQS & 1.79 $\pm$ 0.68 & 1.64 $\pm$ 0.45 & 1.31 $\pm$ 0.24 & 0.110 $\pm$ 0.034 & 3.55 $\pm$ 2.04 & 12.09 $\pm$ 10.00 & 1.53 & 2.06 \\
++ body-anchored transport & 1.58 $\pm$ 0.40 & 1.62 $\pm$ 0.46 & 1.27 $\pm$ 0.20 & 0.101 $\pm$ 0.023 & 0.57 $\pm$ 1.16 & 11.97 $\pm$ 8.02 & 1.37 & 1.80 \\
++ penetration refinement & 1.58 $\pm$ 0.40 & 1.62 $\pm$ 0.46 & 1.26 $\pm$ 0.20 & 0.101 $\pm$ 0.023 & 0.41 $\pm$ 1.09 & 12.05 $\pm$ 8.04 & 1.37 & 1.80 \\
++ contact handling (full) & 1.57 $\pm$ 0.39 & 1.61 $\pm$ 0.47 & 1.28 $\pm$ 0.20 & 0.101 $\pm$ 0.023 & 0.48 $\pm$ 0.86 & 8.76 $\pm$ 3.43 & 1.36 & 1.77 \\
+full, source penetration also removed & 1.50 $\pm$ 0.38 & 1.54 $\pm$ 0.47 & 1.19 $\pm$ 0.19 & 0.098 $\pm$ 0.023 & 0.48 $\pm$ 0.86 & 9.76 $\pm$ 3.79 & 1.30 & 1.71 \\
+full, DQS away from the body & 1.66 $\pm$ 0.56 & 1.62 $\pm$ 0.46 & 1.29 $\pm$ 0.20 & 0.105 $\pm$ 0.029 & 0.38 $\pm$ 0.58 & 8.92 $\pm$ 3.82 & 1.45 & 1.87 \\
+full, source penetration removed except head & 1.50 $\pm$ 0.38 & 1.54 $\pm$ 0.47 & 1.19 $\pm$ 0.19 & 0.098 $\pm$ 0.023 & 0.49 $\pm$ 0.86 & 9.75 $\pm$ 3.79 & 1.30 & 1.71 \\
+Ours (full + cloth stage) & 1.46 $\pm$ 0.37 & 1.52 $\pm$ 0.48 & 1.09 $\pm$ 0.17 & 0.096 $\pm$ 0.022 & 0.09 $\pm$ 0.19 & 6.87 $\pm$ 2.47 & 1.25 & 1.68 \\
+\bottomrule
+\end{tabular}

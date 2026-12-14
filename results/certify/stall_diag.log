@@ -1,0 +1,41 @@
+3
+'dE': '-4.68e-06', 'dB': '-1.39e-08', 'dB_fresh': '0', 'pred': '-4.69e-06', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+    {'it': 19, 'al': '2.16e-10', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.67e-05'}
+    {'it': 19, 'al': '1.08e-10', 'why': 'ok', 'dE': '-2.34e-06', 'dB': '-6.95e-09', 'dB_fresh': '0', 'pred': '-2.35e-06', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+iter 20 {'infeas_cur': 1, 'ok': 31, 'infeas_new': 30}
+    {'it': 20, 'al': '0.116', 'why': 'infeas_cur', 'n': 33, 'dmin': '-0.000382'}
+    {'it': 20, 'al': '0.0581', 'why': 'ok', 'dE': '-694', 'dB': '-2', 'dB_fresh': '0', 'pred': '-1.26e+03', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35302, 'phi_cur_vs_stored': '0'}
+    {'it': 20, 'al': '0.0581', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.5e-05'}
+    {'it': 20, 'al': '1.08e-10', 'why': 'ok', 'dE': '-2.34e-06', 'dB': '-6.95e-09', 'dB_fresh': '0', 'pred': '-2.35e-06', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+    {'it': 20, 'al': '1.08e-10', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.67e-05'}
+    {'it': 20, 'al': '5.41e-11', 'why': 'ok', 'dE': '-1.17e-06', 'dB': '-3.48e-09', 'dB_fresh': '0', 'pred': '-1.17e-06', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+iter 21 {'infeas_cur': 1, 'ok': 32, 'infeas_new': 31}
+    {'it': 21, 'al': '0.116', 'why': 'infeas_cur', 'n': 33, 'dmin': '-0.000382'}
+    {'it': 21, 'al': '0.0581', 'why': 'ok', 'dE': '-694', 'dB': '-2', 'dB_fresh': '0', 'pred': '-1.26e+03', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35302, 'phi_cur_vs_stored': '0'}
+    {'it': 21, 'al': '0.0581', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.5e-05'}
+    {'it': 21, 'al': '5.41e-11', 'why': 'ok', 'dE': '-1.17e-06', 'dB': '-3.48e-09', 'dB_fresh': '0', 'pred': '-1.17e-06', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+    {'it': 21, 'al': '5.41e-11', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.67e-05'}
+    {'it': 21, 'al': '2.71e-11', 'why': 'ok', 'dE': '-5.85e-07', 'dB': '-1.74e-09', 'dB_fresh': '0', 'pred': '-5.87e-07', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+iter 22 {'infeas_cur': 1, 'ok': 34, 'infeas_new': 33}
+    {'it': 22, 'al': '0.116', 'why': 'infeas_cur', 'n': 33, 'dmin': '-0.000382'}
+    {'it': 22, 'al': '0.0581', 'why': 'ok', 'dE': '-694', 'dB': '-2', 'dB_fresh': '0', 'pred': '-1.26e+03', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35302, 'phi_cur_vs_stored': '0'}
+    {'it': 22, 'al': '0.0581', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.5e-05'}
+    {'it': 22, 'al': '1.35e-11', 'why': 'ok', 'dE': '-2.92e-07', 'dB': '-8.64e-10', 'dB_fresh': '0', 'pred': '-2.93e-07', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+    {'it': 22, 'al': '1.35e-11', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.67e-05'}
+    {'it': 22, 'al': '6.76e-12', 'why': 'ok', 'dE': '-1.46e-07', 'dB': '-4.34e-10', 'dB_fresh': '0', 'pred': '-1.47e-07', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+iter 23 {'infeas_cur': 1, 'ok': 35, 'infeas_new': 34}
+    {'it': 23, 'al': '0.116', 'why': 'infeas_cur', 'n': 33, 'dmin': '-0.000382'}
+    {'it': 23, 'al': '0.0581', 'why': 'ok', 'dE': '-694', 'dB': '-2', 'dB_fresh': '0', 'pred': '-1.26e+03', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35302, 'phi_cur_vs_stored': '0'}
+    {'it': 23, 'al': '0.0581', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.5e-05'}
+    {'it': 23, 'al': '6.76e-12', 'why': 'ok', 'dE': '-1.46e-07', 'dB': '-4.33e-10', 'dB_fresh': '0', 'pred': '-1.47e-07', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+    {'it': 23, 'al': '6.76e-12', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.67e-05'}
+    {'it': 23, 'al': '3.38e-12', 'why': 'ok', 'dE': '-7.31e-08', 'dB': '-2.16e-10', 'dB_fresh': '0', 'pred': '-7.33e-08', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+iter 24 {'infeas_cur': 1, 'ok': 36, 'infeas_new': 35}
+    {'it': 24, 'al': '0.116', 'why': 'infeas_cur', 'n': 33, 'dmin': '-0.000382'}
+    {'it': 24, 'al': '0.0581', 'why': 'ok', 'dE': '-694', 'dB': '-2', 'dB_fresh': '0', 'pred': '-1.26e+03', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35302, 'phi_cur_vs_stored': '0'}
+    {'it': 24, 'al': '0.0581', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.5e-05'}
+    {'it': 24, 'al': '3.38e-12', 'why': 'ok', 'dE': '-7.31e-08', 'dB': '-2.15e-10', 'dB_fresh': '0', 'pred': '-7.33e-08', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+    {'it': 24, 'al': '3.38e-12', 'why': 'infeas_new', 'n': 1, 'nvert': 0, 'ngrid': 1, 'gnewface': 1, 'dmin': '-2.67e-05'}
+    {'it': 24, 'al': '1.69e-12', 'why': 'ok', 'dE': '-3.66e-08', 'dB': '-1.06e-10', 'dB_fresh': '0', 'pred': '-3.67e-08', 'slopeE': '-2.16e+04', 'slopeB': '-64.2', 'rows0': 35655, 'rows_fresh': 35655, 'rows': 35655, 'phi_cur_vs_stored': '0'}
+
+[exited with code 0]

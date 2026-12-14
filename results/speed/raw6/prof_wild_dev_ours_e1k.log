@@ -1,0 +1,19 @@
+item 02986d0998ce01aa0aa67a99fbd1e09a frames 16 preset ours_e1k verts 24981
+frame 0 total 6.523 {'Cloth': 0.051, 'anchor_blend': 0.022, 'anchor_frame': 0.032, 'head_mask': 0.028, 'humphrey_smooth': 0.018, 'lbs': 0.009, 'replace_hands': 0.074, 'resolve_penetration': 2.505, 'signed_distance': 0.029, 'skin': 0.497, 'solve': 3.177, 'subdivide': 0.064} nverts 30304
+frame 1 total 6.219 {'Cloth': 0.052, 'anchor_blend': 0.021, 'anchor_frame': 0.033, 'lbs': 0.007, 'resolve_penetration': 2.889, 'solve': 3.201} nverts 30304
+frame 2 total 6.315 {'Cloth': 0.048, 'anchor_blend': 0.021, 'anchor_frame': 0.034, 'lbs': 0.008, 'resolve_penetration': 3.185, 'solve': 3.002} nverts 30304
+frame 3 total 5.981 {'Cloth': 0.054, 'anchor_blend': 0.021, 'anchor_frame': 0.031, 'lbs': 0.007, 'resolve_penetration': 2.681, 'solve': 3.172} nverts 30304
+frame 4 total 6.240 {'Cloth': 0.054, 'anchor_blend': 0.022, 'anchor_frame': 0.032, 'lbs': 0.009, 'resolve_penetration': 2.821, 'solve': 3.287} nverts 30304
+frame 5 total 6.533 {'Cloth': 0.063, 'anchor_blend': 0.022, 'anchor_frame': 0.032, 'lbs': 0.007, 'resolve_penetration': 2.675, 'solve': 3.717} nverts 30304
+frame 6 total 7.024 {'Cloth': 0.056, 'anchor_blend': 0.021, 'anchor_frame': 0.034, 'lbs': 0.007, 'resolve_penetration': 3.059, 'solve': 3.831} nverts 30304
+frame 7 total 6.848 {'Cloth': 0.054, 'anchor_blend': 0.022, 'anchor_frame': 0.034, 'lbs': 0.007, 'resolve_penetration': 2.942, 'solve': 3.771} nverts 30304
+frame 8 total 7.071 {'Cloth': 0.053, 'anchor_blend': 0.024, 'anchor_frame': 0.035, 'lbs': 0.009, 'resolve_penetration': 2.934, 'solve': 3.999} nverts 30304
+frame 9 total 6.690 {'Cloth': 0.057, 'anchor_blend': 0.023, 'anchor_frame': 0.034, 'lbs': 0.007, 'resolve_penetration': 2.866, 'solve': 3.688} nverts 30304
+frame 10 total 7.234 {'Cloth': 0.061, 'anchor_blend': 0.025, 'anchor_frame': 0.041, 'lbs': 0.011, 'resolve_penetration': 3.274, 'solve': 3.804} nverts 30304
+frame 11 total 7.214 {'Cloth': 0.07, 'anchor_blend': 0.022, 'anchor_frame': 0.033, 'lbs': 0.007, 'resolve_penetration': 3.166, 'solve': 3.898} nverts 30304
+frame 12 total 7.388 {'Cloth': 0.054, 'anchor_blend': 0.023, 'anchor_frame': 0.035, 'lbs': 0.007, 'resolve_penetration': 3.134, 'solve': 4.119} nverts 30304
+frame 13 total 7.357 {'Cloth': 0.061, 'anchor_blend': 0.025, 'anchor_frame': 0.035, 'lbs': 0.008, 'resolve_penetration': 3.289, 'solve': 3.923} nverts 30304
+frame 14 total 7.217 {'Cloth': 0.056, 'anchor_blend': 0.024, 'anchor_frame': 0.037, 'lbs': 0.009, 'resolve_penetration': 2.955, 'solve': 4.121} nverts 30304
+frame 15 total 7.299 {'Cloth': 0.064, 'anchor_blend': 0.022, 'anchor_frame': 0.041, 'lbs': 0.007, 'resolve_penetration': 3.37, 'solve': 3.779} nverts 30304
+FIRST 6.523 WARM_MEDIAN 7.024
+WARM_STAGES {'Cloth': 0.056, 'anchor_blend': 0.022, 'anchor_frame': 0.034, 'lbs': 0.007, 'resolve_penetration': 2.955, 'solve': 3.779}

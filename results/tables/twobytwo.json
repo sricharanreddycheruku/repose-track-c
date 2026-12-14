@@ -1,0 +1,44 @@
+{
+ "4D-DRESS": {
+  "units": 52,
+  "chamfer": {
+   "econ_avatar_bodyJ": 1.5717476354056852,
+   "econ_avatar_bodyJ_clear": 1.4807049876431033,
+   "loo_clear": 1.5260248913080685,
+   "ours": 1.4645567551714704
+  },
+  "penetration_cloth": {
+   "econ_avatar_bodyJ": 11.36041990760957,
+   "econ_avatar_bodyJ_clear": 1.5949567525985193,
+   "loo_clear": 7.970193745262109,
+   "ours": 0.22765645951242788
+  },
+  "stretch": {
+   "econ_avatar_bodyJ": 8.508390062383997,
+   "econ_avatar_bodyJ_clear": 9.524358814164668,
+   "loo_clear": 6.2296391437570255,
+   "ours": 7.224514530197681
+  }
+ },
+ "CAPE": {
+  "units": 29,
+  "chamfer": {
+   "econ_avatar_bodyJ": 1.3760103479657673,
+   "econ_avatar_bodyJ_clear": 1.3455607389944921,
+   "loo_clear": 1.3662479479118586,
+   "ours": 1.3586398671181068
+  },
+  "penetration_cloth": {
+   "econ_avatar_bodyJ": 3.799565605274622,
+   "econ_avatar_bodyJ_clear": 1.238444558936319,
+   "loo_clear": 1.0934485476856848,
+   "ours": 0.2501587515935078
+  },
+  "stretch": {
+   "econ_avatar_bodyJ": 7.5845640897876105,
+   "econ_avatar_bodyJ_clear": 8.019114522288172,
+   "loo_clear": 4.705263692105755,
+   "ours": 5.491503112118838
+  }
+ }
+}
