@@ -1,0 +1,30 @@
+ours_e1k: PASS
+ours_e1kh: PASS
+
+mean (candidate | ours_c1; CI of diff candidate - ours_c1):
+r14_wild ours_e1k: penetration 1.018|1.202 d-0.1842 [-0.3424,-0.0358], penetration_cloth 0.523|0.677 d-0.1534 [-0.3159,+0.0032], penetration_vtx 0.440|0.415 d+0.0250 [+0.0152,+0.0364], penetration_new 0.412|0.497 d-0.0851 [-0.1787,-0.0022], stretch 10.161|9.852 d+0.3096 [-0.6017,+1.3961], volume 4.281|3.941 d+0.3403 [-0.1459,+0.9494]
+r14_wild ours_e1kh: penetration 1.180|1.202 d-0.0221 [-0.1021,+0.0695], penetration_cloth 0.650|0.677 d-0.0267 [-0.1160,+0.0732], penetration_vtx 0.456|0.415 d+0.0409 [+0.0274,+0.0563], penetration_new 0.478|0.497 d-0.0190 [-0.0629,+0.0299], stretch 9.325|9.852 d-0.5270 [-0.9743,-0.1379], volume 3.886|3.941 d-0.0549 [-0.1854,+0.0533]
+r14_wild40 ours_e1k: penetration 1.069|1.241 d-0.1723 [-0.3190,-0.0440], penetration_cloth 0.495|0.633 d-0.1380 [-0.2832,-0.0088], penetration_vtx 0.483|0.456 d+0.0266 [+0.0170,+0.0380], stretch 10.720|10.429 d+0.2908 [-0.7109,+1.5057], volume 4.492|4.086 d+0.4063 [-0.0283,+0.9508]
+r14_wild40 ours_e1kh: penetration 1.213|1.241 d-0.0289 [-0.0940,+0.0349], penetration_cloth 0.601|0.633 d-0.0320 [-0.1015,+0.0364], penetration_vtx 0.497|0.456 d+0.0414 [+0.0282,+0.0564], stretch 9.846|10.429 d-0.5831 [-1.0795,-0.1550], volume 4.040|4.086 d-0.0457 [-0.2051,+0.1034]
+r14_cape ours_e1k: chamfer 1.359|1.380 d-0.0215 [-0.0430,-0.0083], p2s 1.303|1.296 d+0.0073 [+0.0050,+0.0099], normal 0.074|0.077 d-0.0024 [-0.0036,-0.0016], penetration 0.508|0.521 d-0.0122 [-0.0526,+0.0187], penetration_cloth 0.250|0.258 d-0.0086 [-0.0376,+0.0141], penetration_vtx 0.124|0.111 d+0.0130 [+0.0045,+0.0235], stretch 5.492|5.537 d-0.0449 [-0.7183,+0.6080], volume 1.106|1.077 d+0.0295 [-0.0309,+0.1047]
+r14_cape ours_e1kh: chamfer 1.378|1.380 d-0.0019 [-0.0037,-0.0000], p2s 1.298|1.296 d+0.0027 [+0.0016,+0.0040], normal 0.076|0.077 d-0.0011 [-0.0012,-0.0010], penetration 0.505|0.521 d-0.0152 [-0.0534,+0.0123], penetration_cloth 0.251|0.258 d-0.0070 [-0.0339,+0.0133], penetration_vtx 0.118|0.111 d+0.0070 [+0.0019,+0.0130], stretch 5.492|5.537 d-0.0447 [-0.7013,+0.5971], volume 1.072|1.077 d-0.0051 [-0.0507,+0.0444]
+r14_4dd52 ours_e1k: chamfer 1.464|1.485 d-0.0211 [-0.0299,-0.0131], p2s 1.525|1.537 d-0.0122 [-0.0295,+0.0022], normal 0.095|0.096 d-0.0014 [-0.0021,-0.0007], penetration 0.340|0.376 d-0.0364 [-0.0679,-0.0087], penetration_cloth 0.229|0.248 d-0.0185 [-0.0506,+0.0078], penetration_vtx 0.083|0.079 d+0.0040 [+0.0011,+0.0077], stretch 7.224|7.680 d-0.4561 [-0.9208,+0.0731], volume 3.935|4.060 d-0.1248 [-0.2371,+0.0083]
+r14_4dd52 ours_e1kh: chamfer 1.487|1.485 d+0.0011 [-0.0015,+0.0039], p2s 1.542|1.537 d+0.0050 [+0.0035,+0.0065], normal 0.095|0.096 d-0.0010 [-0.0012,-0.0008], penetration 0.369|0.376 d-0.0076 [-0.0383,+0.0201], penetration_cloth 0.231|0.248 d-0.0165 [-0.0485,+0.0115], penetration_vtx 0.085|0.079 d+0.0058 [+0.0023,+0.0106], stretch 7.142|7.680 d-0.5382 [-0.9115,-0.2178], volume 3.960|4.060 d-0.1004 [-0.1527,-0.0460]
+r14_identity ours_e1k: face_sim 0.861|0.864 d-0.0027 [-0.0077,+0.0004]
+r14_identity ours_e1kh: face_sim 0.857|0.859 d-0.0027 [-0.0072,+0.0000]
+
+PICK: ours_e1k (lowest wild M1 among ['ours_e1k', 'ours_e1kh']; tie -> earlier in ours_e1k, ours_e1kh)
+
+reported, not gating: share of frames with M1 / M2 < 1%, seconds per frame (mean); ours_c1 from r13_*, candidates from r14_*
+wild ours_c1: frames 544, M1<1% 44.9%, M2<1% 75.0%, time 7.4 s
+wild ours_e1k: frames 544, M1<1% 54.0%, M2<1% 85.1%, time 46.2 s
+wild ours_e1kh: frames 544, M1<1% 46.1%, M2<1% 77.9%, time 46.9 s
+wild40 ours_c1: frames 1360, M1<1% 46.5%, M2<1% 78.2%, time 11.9 s
+wild40 ours_e1k: frames 1360, M1<1% 54.3%, M2<1% 88.0%, time 48.5 s
+wild40 ours_e1kh: frames 1360, M1<1% 47.6%, M2<1% 81.3%, time 48.8 s
+cape ours_c1: frames 116, M1<1% 86.2%, M2<1% 97.4%, time 7.5 s
+cape ours_e1k: frames 116, M1<1% 87.9%, M2<1% 98.3%, time 32.6 s
+cape ours_e1kh: frames 116, M1<1% 87.1%, M2<1% 98.3%, time 32.6 s
+4dd52 ours_c1: frames 208, M1<1% 91.3%, M2<1% 95.7%, time 7.9 s
+4dd52 ours_e1k: frames 208, M1<1% 93.8%, M2<1% 96.6%, time 34.3 s
+4dd52 ours_e1kh: frames 208, M1<1% 93.3%, M2<1% 96.6%, time 33.4 s
