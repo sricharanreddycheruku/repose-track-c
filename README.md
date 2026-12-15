@@ -1,10 +1,33 @@
 # repose: animation-ready clothed humans from a single image
 
-Problem Statement 1, Track C (animation-ready re-posing), on top of ECON (Stage 1, the baseline). The 5-page report is [report/main.pdf](report/main.pdf) (supplementary tables: [report/supplement.pdf](report/supplement.pdf)).
+Course project, Problem Statement 1, Track C. Report: [report/main.pdf](report/main.pdf) (5 pages). Supplement: [report/supplement.pdf](report/supplement.pdf).
 
-| Track | What it adds to ECON | Code | Main result |
-|---|---|---|---|
-| **C, re-posing** | replaces ECON's avatarizer: gated skinning weights, contact cuts, body-anchored transport, penetration refinement, cloth stage | `repose/`, `scripts/` | surface vertices inside the body 22.4 % -> 0.44 % (by area 22.2 % -> 1.02 %) on 34 in-the-wild images, CAPE Chamfer 2.14 -> 1.36 cm against the released avatarizer; a tie in Chamfer against its stronger body-joint variant on CAPE, a win on 4D-DRESS |
+**The problem.** ECON reconstructs a clothed person from one photo, but the mesh is frozen in the photo's pose. ECON's own
+"avatarizer" makes it movable by copying each vertex's skinning weights from the nearest body vertex. In new poses this
+tears loose clothing between the legs, stretches the surface where a hand touched the hip in the photo, and lets tight
+clothing sink into the body at bent joints.
+
+**What we do.** `repose` replaces the avatarizer and needs no training. It copies body weights only where the cloth is
+close to the body and faces the same way, and fills in the rest smoothly. It cuts contacts that exist only in the photo's
+pose, moves cloth near the body together with its anchor point on the body, pushes the remaining cloth out of the body,
+and ends with a short cloth simulation.
+
+**What we found.**
+- In-the-wild photos (34 images, 16 poses each): cloth vertices inside the body drop from 22.7% with ECON's avatarizer
+  to 0.02%. Every frame of every test set is under the brief's 1% target.
+- CAPE: Chamfer distance to the scan drops from 2.14 to 1.36 cm against the avatarizer. Against the stronger variant,
+  the avatarizer driven by the fitted body's joints, it is a tie (1.36 vs 1.38 cm, p = 0.07).
+- 4D-DRESS: 1.46 vs 1.57 cm against that variant on 52 takes of 4 people, and 1.60 vs 1.68 cm on 28 further people
+  scored once (lower for 26 of 28).
+- Where the gain comes from: removing one part at a time credits most of it to pushing out cloth that ECON had already
+  placed inside the body (57%), the fitted hands (20%) and the cloth stage (16%). That first step alone, added to the
+  body-joint variant, ties our Chamfer on 4D-DRESS and is slightly better on CAPE; what we keep over it is lower cloth
+  penetration and stretch.
+- What is not solved: against the true scanned body, rather than the fitted one, 4.2% of the cloth area is still inside
+  the body on 4D-DRESS and 11.7% on CAPE.
+
+**How to check it.** Without a GPU, `bash scripts/reproduce_tables.sh` rebuilds every table from `results/` (quick start
+below). The Kaggle notebook runs the whole pipeline on one image in 0.93 GPU-hours on one T4, with a peak of 12.0 GiB.
 
 ### Quick start: check the results without a GPU or licensed data
 
