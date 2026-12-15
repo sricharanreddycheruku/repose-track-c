@@ -119,7 +119,7 @@ def test_source_stage_is_reused_across_frames():
 
 @needs_model
 def test_default_preset_output_unchanged():
-    """Re-posed fixture of the default preset against the output of the plain implementation (max error < 1e-6 m)."""
+    """Re-posed fixture of the default preset against the output of the plain implementation (max error < 5e-5 m)."""
     model = B.load_model(MODEL_DIR)
     src = B.forward(model, torch.zeros(10), a_pose(), transl=[0.1, 0.2, 0.3])
     tgt = B.forward(model, torch.zeros(10), target_pose(), transl=[0.0, 0.25, 0.3])
