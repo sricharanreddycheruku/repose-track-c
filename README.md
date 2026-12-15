@@ -26,6 +26,26 @@ SMPLX_DIR=<folder with smplx/> python -m pytest -q tests           # 179 tests (
 No model weights, meshes of people, or licensed scans are in this repository. SMPL-X, ECON, PIXIE, CAPE and 4D-DRESS need their own (free, non-commercial)
 registration; 4D-DRESS may not be redistributed and is never used with a face recogniser here.
 
+The code in this repository (`repose/`, `scripts/`, `tests/`, `env/`, `notebooks/`) is under the MIT licence ([LICENSE](LICENSE)).
+The licence covers our code only, not the third-party code, models and data below.
+
+### Third-party code, models and data
+
+None of these are redistributed here; each is downloaded from its source under its own licence.
+
+| Component | Used for | Licence |
+|---|---|---|
+| ECON (code and model files) | Stage 1 reconstruction, the baseline avatarizer; `configs/*.yaml` are adapted ECON configs | MPI licence, non-commercial research only |
+| SMPL-X | body model | MPI licence, non-commercial research only |
+| PIXIE | ECON's own body fit (ablation) | MPI licence, non-commercial research only |
+| Multi-HMR (code and checkpoint) | body estimate for Stage 1 | CC BY-NC-SA 4.0, non-commercial |
+| LHM | comparison method | Apache-2.0 |
+| AuraFace (`fal/AuraFace-v1`) | face similarity in the identity evaluation | Apache-2.0 |
+| CAPE | benchmark scans | MPI dataset licence, non-commercial research only |
+| 4D-DRESS | benchmark scans | ETH dataset licence, non-commercial research only, no redistribution |
+
+`tests/data/ours_fixture.npz` is our method's output on the zero-shape SMPL-X body used in the tests, not a scan of a person.
+
 ---
 
 # Track C: re-posing
