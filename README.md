@@ -6,12 +6,27 @@ Problem Statement 1, Track C (animation-ready re-posing), on top of ECON (Stage 
 |---|---|---|---|
 | **C, re-posing** | replaces ECON's avatarizer: gated skinning weights, contact cuts, body-anchored transport, penetration refinement, cloth stage | `repose/`, `scripts/` | surface vertices inside the body 22.4 % -> 0.44 % (by area 22.2 % -> 1.02 %) on 34 in-the-wild images, CAPE Chamfer 2.14 -> 1.36 cm against the released avatarizer; a tie in Chamfer against its stronger body-joint variant on CAPE, a win on 4D-DRESS |
 
-### Check it without a GPU or licensed data
+### Quick start: check the results without a GPU or licensed data
 
+On Linux, macOS or WSL, Python 3.10 (versions pinned as in `env/constraints.txt`):
 ```bash
-bash scripts/reproduce_tables.sh                                   # every Track C table and test from results/
-SMPLX_DIR=<folder with smplx/> python -m pytest -q tests           # 179 tests (without SMPLX_DIR most are skipped)
+git clone https://github.com/sricharanreddycheruku/repose-track-c && cd repose-track-c
+python3 -m venv .venv && . .venv/bin/activate
+pip install numpy==1.23.5 scipy==1.10.1 matplotlib==3.7.5
+bash scripts/reproduce_tables.sh      # rebuilds every table, statistical test and JSON-based figure from results/ (about 4 min)
+git status --short                    # only float-level differences are expected
 ```
+Newer scipy releases change some side-study p values in `results/tables/stats.json` and `stats_extra.md`; use the pinned versions to reproduce the committed files.
+
+Unit tests (CPU; they need PyTorch and the packages below, not mediapipe):
+```bash
+pip install torch==1.13.0 --index-url https://download.pytorch.org/whl/cpu
+pip install smplx==0.1.28 trimesh==4.12.2 rtree==1.3.0 libigl==2.5.1 robust_laplacian==1.0.0 potpourri3d==1.3 scikit-image==0.21.0 pytest==8.3.5
+python -m pytest -q tests                                  # without SMPL-X: 63 passed, 116 skipped (about 5 min)
+SMPLX_DIR=<folder with smplx/> python -m pytest -q tests   # with the SMPL-X model files: all 179 tests run
+```
+
+Full pipeline on a GPU: [Setup](#setup) below, or the Kaggle notebook [notebooks/repose_kaggle.ipynb](notebooks/repose_kaggle.ipynb) (one image end to end, see [Kaggle notebook](#kaggle-notebook)).
 
 ### Compute (brief: at most 16 GB)
 
