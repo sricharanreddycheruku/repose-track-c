@@ -305,7 +305,7 @@ with linear blend skinning (the model the SMPL-X weights are trained for), near-
 any penetration into the target body that re-posing introduced. A cloth stage relaxes
 the result with a quasi-static projective-dynamics solve (stretch, bending, a gated attachment to
 the posed result and body collision), which removes most of the stretch that skinning leaves in
-loose cloth. The default also smooths the input body part with 3 Humphrey iterations (the head is kept as reconstructed) and replaces ECON's hands by the fitted SMPL-X hands; its cloth stage uses edge-midpoint contacts and 30 iterations, while the motion preset and the side studies keep 20 refinement iterations. Over a motion, a temporal term pulls each frame towards a prediction from the previous
+loose cloth. The default also smooths the input body part with 3 Humphrey iterations (the head is kept as reconstructed) and replaces ECON's hands by the fitted SMPL-X hands; its cloth stage uses edge-midpoint contacts and 30 iterations. The side studies keep 20 refinement iterations, and the motion preset `ours_ab3_f5` is built on the earlier base `ours_i20`, not on the default: 20 refinement and 15 cloth iterations, vertex contacts, reconstructed hands, no smoothing. Over a motion, a temporal term pulls each frame towards a prediction from the previous
 frame: its cloth carried in the body-anchored frame near the body, blended with its skinned offset
 (rotated with the skinning) further away (the motion preset). The report (`report/`) gives the full formulation.
 
@@ -372,7 +372,7 @@ python scripts/animate.py --econ <work_dir>/econ --name <image name> \
 `multiHMR_896_L.pt` checkpoint), refines the body (`scripts/refine_body.py`) and runs ECON on it
 (`configs/econ_refined.yaml`) plus ECON's avatarizer; without `MHMR_DIR` it runs plain ECON with
 its PIXIE fit. `animate.py` writes one OBJ per frame (and the posed body next to it). Sequences
-use the motion preset `ours_ab3_f5` (the temporal term with 20 refinement iterations; single frames use the default `ours`); `--method`
+use the motion preset `ours_ab3_f5` (the temporal term added to the earlier base `ours_i20`: 20 refinement and 15 cloth iterations, vertex contacts, reconstructed hands, no smoothing; single frames use the default `ours`); `--method`
 selects any row of the ablation (`lbs_knn`, `dqs_knn`, `lbs_nearest`, `lbs_inpaint`, `dqs_inpaint`,
 `anchor`, `anchor_ref`, `full`, `full_clear`, `full_dqs`, `full_phys`, `full_phys_clear`, `ours`). `full_phys` adds the
 cloth stage (GPU if available; about 1 s per frame at 15 iterations, the default's 30 iterations are part of its 4.7 s per frame); over a motion it starts each frame from the
