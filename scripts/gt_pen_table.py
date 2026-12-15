@@ -48,11 +48,11 @@ def main():
             "vertices for the vertex column) more than 2 mm inside it. Units: CAPE sequences, 4D-DRESS takes; "
             "the reference row is the ground-truth clothed mesh against its own body (no cloth column: no skin weights). "
             "Diff = ours - method per unit; CI: people resampled, then units within them (10000 draws); p: two-sided Wilcoxon over units.")
-    open(osp.join(a.out, "gt_pen.md"), "w").write(md(head, rows) + "\n\n" + note + "\n")
-    open(osp.join(a.out, "gt_pen.tex"), "w").write(
+    open(osp.join(a.out, "gt_pen.md"), "w", encoding="utf-8", newline="\n").write(md(head, rows) + "\n\n" + note + "\n")
+    open(osp.join(a.out, "gt_pen.tex"), "w", encoding="utf-8", newline="\n").write(
         tex(["Set", "Method", "Units", "Area", "Cloth", "Vtx", "$\\Delta$ area [95\\% CI]", "$p$", "$\\Delta$ cloth [95\\% CI]", "$p$"],
             rows, "llrrrrrrrr"))
-    print(open(osp.join(a.out, "gt_pen.md")).read())
+    print(open(osp.join(a.out, "gt_pen.md"), encoding="utf-8").read())
 
 
 if __name__ == "__main__":

@@ -69,7 +69,7 @@ def main():
     prim = res[f"chamfer ours - {BODYJ}"]
     res["confirmed"] = bool(prim["p"] < 0.05 and prim["hi"] < 0)
     print("dropped:", dropped, "\nprimary confirmed:", res["confirmed"])
-    json.dump(res, open(a.out, "w"), indent=1)
+    json.dump(res, open(a.out, "w", encoding="utf-8", newline="\n"), indent=1)
 
 
 if __name__ == "__main__":

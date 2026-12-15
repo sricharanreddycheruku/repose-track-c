@@ -132,11 +132,11 @@ def main():
             f"p: two-sided Wilcoxon over {unit}s.")
     loo_txt = "; ".join(f"without {s}: {g:+.3f}" for s, g in loo)
     text = md(head, rows) + f"\n\n{note}\n\nMean Chamfer gain over all {unit}s {allg:+.3f} cm; leave-one-person-out gain: {loo_txt} cm.\n"
-    open(osp.join(a.out, a.prefix + ".md"), "w").write(text)
+    open(osp.join(a.out, a.prefix + ".md"), "w", encoding="utf-8", newline="\n").write(text)
     keep = [0, 1, 2, 3, 11, 12, 13]           # compact version for the report
     short = [[r[i].replace("[", "{[}").replace("]", "{]}") for i in keep] for r in rows]
     names = ["Person", head[1], "Chamfer bodyJ", "Chamfer ours", "Gain [95\\% CI]", "$p$", "Better/tie/worse"]
-    open(osp.join(a.out, a.prefix + ".tex"), "w").write(tex(names, short))
+    open(osp.join(a.out, a.prefix + ".tex"), "w", encoding="utf-8", newline="\n").write(tex(names, short))
     print(text)
 
 

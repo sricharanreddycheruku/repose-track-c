@@ -42,8 +42,8 @@ def main():
     head = ["\\begin{tabular}{llrrrrrr}", "\\toprule",
             " & & " + " & ".join(f"\\multicolumn{{2}}{{c}}{{{lab}}}" for _, lab, _ in METRICS) + " \\\\",
             " & ".join(["Set", "Re-posing"] + ["kept", "step"] * len(METRICS)) + " \\\\", "\\midrule"]
-    open(osp.join(a.out, "twobytwo.tex"), "w").write("\n".join(head + lines + ["\\bottomrule", "\\end{tabular}", ""]))
-    json.dump(out, open(osp.join(a.out, "twobytwo.json"), "w"), indent=1)
+    open(osp.join(a.out, "twobytwo.tex"), "w", encoding="utf-8", newline="\n").write("\n".join(head + lines + ["\\bottomrule", "\\end{tabular}", ""]))
+    json.dump(out, open(osp.join(a.out, "twobytwo.json"), "w", encoding="utf-8", newline="\n"), indent=1)
     print(json.dumps(out, indent=1))
 
 

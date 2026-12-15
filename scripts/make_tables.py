@@ -61,9 +61,9 @@ def write(out, name, header, rows):
            " & ".join(header).replace("%", "\\%").replace("Δ", "$\\Delta$").replace("°", "$^\\circ$").replace("±", "$\\pm$").replace("<", "$<$") + " \\\\", "\\midrule"]
     tex += [" & ".join(r).replace("%", "\\%").replace("±", "$\\pm$") + " \\\\" for r in rows]
     tex += ["\\bottomrule", "\\end{tabular}"]
-    with open(osp.join(out, name + ".md"), "w") as f:
+    with open(osp.join(out, name + ".md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(md) + "\n")
-    with open(osp.join(out, name + ".tex"), "w") as f:
+    with open(osp.join(out, name + ".tex"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(tex) + "\n")
     print("\n".join(md), "\n")
 
@@ -100,7 +100,7 @@ def wild_table(folder, out, name="wild", time_folder=None):
                            f"{np.median(vtx):.2f}", f"{100 * np.mean(vtx < 1):.1f}",
                            f"{np.median(new):.2f}", f"{100 * np.mean(new < 1):.1f}"])
     write(out, name + "_pen_target", ["Method", "Pen. median", "Frames < 1% (%)", "Vtx pen. median", "Frames < 1% (%)", "New pen. median", "Frames < 1% (%)"], target)
-    with open(osp.join(out, name + "_meta.json"), "w") as f:
+    with open(osp.join(out, name + "_meta.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"subjects": n_sub, "frames": n_frames,
                    "source_penetration_mean": float(np.mean(src)), "pairs_per_method": n_sub * n_frames}, f, indent=1)
 
@@ -195,7 +195,7 @@ def dress_tables(folder, out, prefix="4ddress", outfits=("Inner", "Outer"), clea
     base = by["econ_avatar_bodyJ"]
     wins = {m: {k: float(100 * np.mean([f[k] < r[k] for f, r in zip(by[m], base)])) for k, _ in COMPACT_COLS}
             for m in ("full", "ours") if by[m] and len(by[m]) == len(base)}
-    with open(osp.join(out, f"{prefix}_meta.json"), "w") as f:
+    with open(osp.join(out, f"{prefix}_meta.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"takes": len(takes), "pairs_per_method": len(rows) // max(len({r["method"] for r in rows}), 1),
                    "pose_deg_mean": float(np.mean([r["pose_deg"] for r in rows])) if rows else None,
                    "align_body_cm_mean": float(np.mean([r["align_body_cm"] for r in rows])) if rows else None,
@@ -241,7 +241,7 @@ def cape_compact(folder, out, fit_cm=15.0, lhm=None, clear=None):
             "per_subject": {s: {m: {k: float(np.mean([r[k] for t in takes if t["subject"] == s for r in t["rows"]
                                                       if r["method"] == m])) for k, _ in COMPACT_COLS}
                                 for m in by if by[m]} for s in sorted({t["subject"] for t in takes})}}
-    with open(osp.join(out, "cape_stats.json"), "w") as f:
+    with open(osp.join(out, "cape_stats.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(meta, f, indent=1)
 
 
@@ -277,7 +277,7 @@ def phys_ablation(cape, wild, out):
                     k: {"mean_diff": float(np.mean([by[a_][q][k] - by[b_][q][k] for q in keys])),
                         "pct_better": float(100 * np.mean([by[a_][q][k] < by[b_][q][k] for q in keys]))}
                     for k, _ in cols + extra}
-    with open(osp.join(out, "phys_ablation.json"), "w") as f:
+    with open(osp.join(out, "phys_ablation.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(res, f, indent=1)
 
 
@@ -311,7 +311,7 @@ def bodyfit_table(body, folders, diag, out):
                         ("source_chamfer", "repose_chamfer", "repose_vtx_pen", "cloth_inside_pct")])
     write(out, "bodyfit_cape", ["Body fit", "PA-PVE (cm)", "PA-MPJPE (cm)", "Fits > 15 cm", "Source Chamfer (cm)",
                                 "Re-posed Chamfer (cm)", "Re-posed vtx pen. (%)", "Cloth inside body (%)"], table)
-    with open(osp.join(out, "bodyfit_cape.json"), "w") as f:
+    with open(osp.join(out, "bodyfit_cape.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(res, f, indent=1)
 
 
@@ -334,7 +334,7 @@ def oracle_table(folder, out):
                 for k in ("chamfer", "chamfer_joint")}
             for m in ORACLE_ROWS[1:] if len(by[m]) == len(base)}
     pose = {q: r["pose_deg"] for q, r in base.items()}
-    with open(osp.join(out, "4ddress_oracle_meta.json"), "w") as f:
+    with open(osp.join(out, "4ddress_oracle_meta.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"takes": len(runs), "pairs": len(base), "pose_deg_mean": float(np.mean(list(pose.values()))),
                    "lower_than_lbs_knn_pct": wins}, f, indent=1)
 
@@ -367,7 +367,7 @@ def cmp_table(name, out, folders, cols, rows_=CMP_ROWS):
             cells.append("-" if len(v) < len(sel) else f"{np.mean(v):.3f}" if k == "normal" else f"{np.mean(v):.2f}")
         table.append(cells)
     write(out, name, ["Method"] + [c for _, c in cols], table)
-    with open(osp.join(out, name + "_meta.json"), "w") as f:
+    with open(osp.join(out, name + "_meta.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"pairs_per_method": n}, f, indent=1)
 
 
@@ -422,7 +422,7 @@ def compute_table(path, out):
              f"{max(r['max_rss_mib'] for r in ok) / 1024:.1f}"],
             ["ECON avatarizer (per image)", f"{avatar.mean():.0f} ± {avatar.std():.0f}", "-", "-", "-"]]
     write(out, "compute", ["Stage", "Time (s)", "Peak torch (GiB)", "Peak GPU (GiB)", "Peak RAM (GiB)"], rows)
-    with open(osp.join(out, "compute_meta.json"), "w") as f:
+    with open(osp.join(out, "compute_meta.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"images": len(runs), "succeeded": len(ok), "avatar_succeeded": int(len(avatar)),
                    "gpu_hours": float((infer.sum() + avatar.sum()) / 3600)}, f, indent=1)
 
@@ -464,7 +464,7 @@ def motion_summary(inp, out, methods):
                                for r in runs}
         res["methods"][k] = ent
     os.makedirs(out, exist_ok=True)
-    with open(osp.join(out, "motion_summary.json"), "w") as f:
+    with open(osp.join(out, "motion_summary.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(res, f, indent=1)
     tdir = osp.join(out, "tables")
     os.makedirs(tdir, exist_ok=True)
@@ -495,7 +495,7 @@ def jitter_diag(inp, out):
         fc = sum(sum(a["flip_col"]) for a in A) / tot
         jit = np.concatenate([d["jitter"][k] for d in D]).mean()
         lines.append(f"| {k} | {jit:.4f} | {fr:.2f} | {fc:.2f} | {1 - fr - fc:.2f} |")
-    open(osp.join(out, "jitter_diag.md"), "w").write("\n".join(lines) + "\n")
+    open(osp.join(out, "jitter_diag.md"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
 
 
 def main():

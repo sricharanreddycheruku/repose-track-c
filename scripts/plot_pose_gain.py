@@ -61,7 +61,7 @@ def main():
                                                 "pairs": int(len(pose))}
     axes[0].set_ylabel("error change of ours (%)")
     fig.savefig(a.out, dpi=200)
-    with open(osp.splitext(a.out)[0] + ".json", "w") as f:
+    with open(osp.splitext(a.out)[0] + ".json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(summary, f, indent=1)
     print(json.dumps(summary, indent=1))
 

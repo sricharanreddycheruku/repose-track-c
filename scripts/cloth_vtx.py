@@ -49,13 +49,13 @@ def main():
             stats[name][m] = r
             rows.append([name, lab, f"{r['b']:.2f}", f"{r['a']:.3f}", fmt(r, 2), f"{r['p']:.1e}", f"{below:.1f}"])
     head = ["Set", "Method", "Baseline cloth-vertex pen. (%)", "Ours (%)", "Diff [95% CI]", "p", "Ours frames < 1% (%)"]
-    open(osp.join(a.out, "cloth_vtx.md"), "w").write(
+    open(osp.join(a.out, "cloth_vtx.md"), "w", encoding="utf-8", newline="\n").write(
         md(head, rows) + "\n\nCloth-vertex penetration: share of cloth vertices (not skinned to head, neck or hands) more than "
         "2 mm inside the target body, no exclusions; per-source means, diff = ours - baseline, two-level bootstrap, Wilcoxon.\n")
-    open(osp.join(a.out, "cloth_vtx.tex"), "w").write(
+    open(osp.join(a.out, "cloth_vtx.tex"), "w", encoding="utf-8", newline="\n").write(
         tex(["Set", "Method", "Base", "Ours", "$\\Delta$ [95\\% CI]", "$p$", "$<1\\%$"], rows, "llrrrrr"))
-    json.dump(stats, open(a.json, "w"), indent=1)
-    print(open(osp.join(a.out, "cloth_vtx.md")).read())
+    json.dump(stats, open(a.json, "w", encoding="utf-8", newline="\n"), indent=1)
+    print(open(osp.join(a.out, "cloth_vtx.md"), encoding="utf-8").read())
     print(json.dumps({k: {kk: v[kk] for kk in ("units", "people", "frames", "ours_mean", "ours_penetration_vtx")} for k, v in stats.items()}, indent=1))
 
 

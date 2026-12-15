@@ -50,7 +50,7 @@ def main():
         if r:
             print(f"{k:42s} n={r['n']:3d} {r['a']:.3f} {r['b']:.3f} d={r['diff']:+.4f} [{r['lo']:+.4f}, {r['hi']:+.4f}]"
                   f" p={r['p']:.1e}" + (f" pHolm={r['p_holm']:.1e}" if "p_holm" in r else ""))
-    json.dump(out, open(a.out, "w"), indent=1)
+    json.dump(out, open(a.out, "w", encoding="utf-8", newline="\n"), indent=1)
 
 
 if __name__ == "__main__":

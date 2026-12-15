@@ -149,12 +149,12 @@ def main():
             f"4D-DRESS {len(dd)} takes x 4 targets, CAPE {len(cape)} sequences x 4, wild {len(wild4)} subjects x 4 frames. "
             f"95% CI: people resampled, then units within them. Share of gain: diff / (body-joint avatarizer - ours) on "
             f"4D-DRESS Chamfer ({gain['diff']:+.3f} cm). Holm over the ten 4D-DRESS Chamfer rows.")
-    open(osp.join(a.out, "ablation_loo.md"), "w").write(md(head, top + rows) + "\n\n" + note + "\n")
+    open(osp.join(a.out, "ablation_loo.md"), "w", encoding="utf-8", newline="\n").write(md(head, top + rows) + "\n\n" + note + "\n")
     # two tables so each fits the page width: 4D-DRESS Chamfer, then penetration and the other sets
-    open(osp.join(a.out, "ablation_loo.tex"), "w").write(
+    open(osp.join(a.out, "ablation_loo.tex"), "w", encoding="utf-8", newline="\n").write(
         tex(["Removed", "4DD Chamfer", "$\\Delta$ [95\\% CI]", "$p_{\\mathrm{Holm}}$", "Share", "$\\Delta$ near-joint"],
             [r[:6] for r in top + rows], "lrrrrr"))
-    open(osp.join(a.out, "ablation_loo_pen.tex"), "w").write(
+    open(osp.join(a.out, "ablation_loo_pen.tex"), "w", encoding="utf-8", newline="\n").write(
         tex(["Removed", "$\\Delta$ 4DD cloth pen.", "$\\Delta$ CAPE Chamfer", "$\\Delta$ wild cloth pen."],
             [r[:1] + r[6:] for r in rows], "lrrr"))
 
@@ -168,9 +168,9 @@ def main():
                      f"{np.mean(list(pc.values())):.2f}" if pc else "-"])
         stats.setdefault("chain", {})[m] = step
     head = ["Method", "Chamfer", "Step diff [95% CI]", "Near-joint", "Cloth pen. (%)"]
-    open(osp.join(a.out, "ablation_chain.md"), "w").write(
+    open(osp.join(a.out, "ablation_chain.md"), "w", encoding="utf-8", newline="\n").write(
         md(head, rows) + f"\n\n4D-DRESS, {len(dd)} takes; step diff = row - previous row (cm).\n")
-    open(osp.join(a.out, "ablation_chain.tex"), "w").write(tex(["Method", "Chamfer", "Step $\\Delta$ [95\\% CI]", "Near-joint", "Cloth pen."], rows, "lrrrr"))
+    open(osp.join(a.out, "ablation_chain.tex"), "w", encoding="utf-8", newline="\n").write(tex(["Method", "Chamfer", "Step $\\Delta$ [95\\% CI]", "Near-joint", "Cloth pen."], rows, "lrrrr"))
 
     # cloth penetration against ECON's avatarizer
     clear = lambda units, *d: add_method(units, R(*d), "econ_avatar_bodyJ_clear")
@@ -190,13 +190,13 @@ def main():
             stats.setdefault("cloth_pen", {})[f"{name}|{m}"] = r
         stats.setdefault("cloth_pen_ours_units", {})[name] = len(po)
     head = ["Set", "Method", "Baseline cloth pen. (%)", "Ours (%)", "Diff [95% CI]", "p", "Ours frames < 1% (%)"]
-    open(osp.join(a.out, "cloth_pen_vs_econ.md"), "w").write(
+    open(osp.join(a.out, "cloth_pen_vs_econ.md"), "w", encoding="utf-8", newline="\n").write(
         md(head, rows) + "\n\nCloth penetration: share of cloth area more than 2 mm inside the target body; diff = ours - baseline.\n")
-    open(osp.join(a.out, "cloth_pen_vs_econ.tex"), "w").write(
+    open(osp.join(a.out, "cloth_pen_vs_econ.tex"), "w", encoding="utf-8", newline="\n").write(
         tex(["Set", "Method", "Base", "Ours", "$\\Delta$ [95\\% CI]", "$p$", "$<1\\%$"], rows, "llrrrrr"))
-    json.dump(stats, open(osp.join(a.out, "ablation.json"), "w"), indent=1)
+    json.dump(stats, open(osp.join(a.out, "ablation.json"), "w", encoding="utf-8", newline="\n"), indent=1)
     for f in ("ablation_loo.md", "ablation_chain.md", "cloth_pen_vs_econ.md"):
-        print(open(osp.join(a.out, f)).read())
+        print(open(osp.join(a.out, f), encoding="utf-8").read())
 
 
 if __name__ == "__main__":

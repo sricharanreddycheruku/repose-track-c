@@ -223,7 +223,7 @@ def write_tex(out, path):
             lines.append(f"{METRIC_TEX[m]} & {c['ours']:.3f} & {c['base']:.3f} & "
                          f"{c['diff']:+.3f} [{c['ci'][0]:+.3f}, {c['ci'][1]:+.3f}]{mark} & {c['p_src']:.0e} \\\\")
     lines += ["\\bottomrule", "\\end{tabular}"]
-    with open(path, "w") as f:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
 
 
@@ -366,17 +366,17 @@ def main():
     for k, where in (("main", "stats.md"), ("extra", "this file")):
         xlines.append(f"\nHolm correction over the {hm[k]['tests']} tests of {where}: "
                       f"{hm[k]['survive']} of {hm[k]['significant']} significant verdicts survive.")
-    with open(osp.join(a.out, "stats.json"), "w") as f:
+    with open(osp.join(a.out, "stats.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"ours": a.ours, "sets": out, "extra": extra, "holm": hm}, f, indent=1)
     xhead = ["| Set (targets) | Method | Baseline | Metric | Method | Baseline | Diff [95% CI] | Lower (% pairs) | Sources | p (sources) | Verdict |",
              "|---|---|---|---|---|---|---|---|---|---|---|"]
-    with open(osp.join(a.out, "stats_extra.md"), "w") as f:
+    with open(osp.join(a.out, "stats_extra.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(xhead + xlines) + "\n")
     write_tex(out, osp.join(a.out, "stats.tex"))
     head = ["Sets: `4ddress` = the first 16 4D-DRESS takes (the set fixed first), `4ddress_all` = all 52 takes (16 + 36 added later); the report quotes `4ddress_all`.", "",
             "| Set | Baseline | Metric | Ours | Baseline | Diff [95% CI] | Lower (% pairs) | p (sources) | p (pairs) | Verdict |",
             "|---|---|---|---|---|---|---|---|---|---|"]
-    with open(osp.join(a.out, "stats.md"), "w") as f:
+    with open(osp.join(a.out, "stats.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(head + lines) + "\n")
     print("\n".join(head + lines))
 
