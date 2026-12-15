@@ -9,7 +9,7 @@ more than 15\,cm in Procrustes-aligned per-vertex error (PA-PVE) on 10 of our 29
 lowers PA-PVE from 14.0 to 4.0\,cm but cuts through ECON's surface (re-posed Chamfer 2.18\,cm). Refined to ECON's silhouette, 2D joints and normals (our Stage 1), it leaves 0.9\% of the
 cloth inside (PIXIE 3.1\%) and re-posed Chamfer falls from 1.73 to 1.39\,cm (\textsc{Full}; 1.36 for ours), at a cost in body accuracy: PA-PVE rises from 4.0 to 8.4\,cm (still below PIXIE's 14.0), since the fit follows the clothed surface. ECON's fit was used when Multi-HMR missed a person. The reconstructions match the image: silhouette IoU $0.94\pm0.02$, 2D landmark error $11.3\pm4.1$\,px ($2.4\pm0.9$\% of body height).
 
-\paragraph{Compute.} \Cref{tab:compute} lists time and peak memory; every step fits in 16\,GB. Multi-HMR takes 0.9\,s per image and body refinement 29\,s (136\,s with the exact rasteriser all scored runs used).
+\paragraph{Compute.} \Cref{tab:compute} lists time and peak memory; every step fits in 16\,GB. Multi-HMR takes 0.9\,s per image and body refinement 29\,s (135\,s with the exact rasteriser all scored runs used).
 ECON's avatarizer spends 66\,s once per image on its canonical mesh, then 0.17\,s per frame; ours takes 4.7\,s per frame (one worker, setup cached).
 The notebook (\texttt{notebooks/repose\_kaggle.ipynb}) runs Stage 1 and Stage 2 end to end on one image; on Kaggle it took 0.93\,h on one T4 (\texttt{results/kaggle/RUNS.md}). Our results were computed in Python 3.8, the notebook uses Python 3.10; on Kaggle 178 unit tests pass in both and one golden-output test fails: one point of 18,920 can differ by 0.44\,mm depending on the CPU and thread count.
 

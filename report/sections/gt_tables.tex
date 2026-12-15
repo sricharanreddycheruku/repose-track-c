@@ -1,16 +1,17 @@
+% cloth-vertex columns (Cl.): results/tables/cloth_vtx.md
 % results/tables/cape_compact.md and 4ddress_all_compact.md (normal error, new penetration and the CAPE
 % "+ contact handling (full)" row left out; all are in those files)
-\begin{tabular}{@{}lcccc@{\hspace{6pt}}cccc@{}}
+\begin{tabular}{@{}lccccc@{\hspace{6pt}}ccccc@{}}
 \toprule
- & \multicolumn{4}{c}{CAPE (116 pairs)} & \multicolumn{4}{c}{4D-DRESS (208 pairs)}\\
-\cmidrule(lr){2-5}\cmidrule(l){6-9}
- & Ch. & P2S & Ch.\,jt. & Vtx & Ch. & P2S & Ch.\,jt. & Vtx\\
+ & \multicolumn{5}{c}{CAPE (116 pairs)} & \multicolumn{5}{c}{4D-DRESS (208 pairs)}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+ & Ch. & P2S & Ch.\,jt. & Cl. & Vtx & Ch. & P2S & Ch.\,jt. & Cl. & Vtx\\
 \midrule
-Avatarizer (released) & 2.14 & 1.96 & 1.83 & 21.19 & 3.34 & 3.40 & 2.71 & 25.62\\
-Body-joint variant & 1.38 & 1.30 & 1.45 & 2.07 & 1.57 & 1.61 & 1.32 & 8.07\\
-ECON + our step & \textbf{1.35} & \textbf{1.28} & 1.42 & 0.51 & 1.48 & 1.54 & 1.18 & 0.47\\
-LHM & 2.20 & 2.25 & 1.82 & 67.49 & 1.58 & 1.61 & 1.28 & 37.52\\
-kNN weights + LBS & 1.39 & 1.33 & 1.44 & 2.57 & 1.62 & 1.63 & 1.30 & 10.94\\
-Ours & 1.36 & 1.30 & \textbf{1.41} & \textbf{0.12} & \textbf{1.46} & \textbf{1.53} & \textbf{1.12} & \textbf{0.08}\\
+Avatarizer (released) & 2.14 & 1.96 & 1.83 & 21.16 & 21.19 & 3.34 & 3.40 & 2.71 & 26.59 & 25.62\\
+Body-joint variant & 1.38 & 1.30 & 1.45 & 2.15 & 2.07 & 1.57 & 1.61 & 1.32 & 8.91 & 8.07\\
+ECON + our step & \textbf{1.35} & \textbf{1.28} & 1.42 & 0.35 & 0.51 & 1.48 & 1.54 & 1.18 & 0.38 & 0.47\\
+LHM & 2.20 & 2.25 & 1.82 & -- & 67.49 & 1.58 & 1.61 & 1.28 & -- & 37.52\\
+kNN weights + LBS & 1.39 & 1.33 & 1.44 & -- & 2.57 & 1.62 & 1.63 & 1.30 & -- & 10.94\\
+Ours & 1.36 & 1.30 & \textbf{1.41} & \textbf{0.03} & \textbf{0.12} & \textbf{1.46} & \textbf{1.53} & \textbf{1.12} & \textbf{0.02} & \textbf{0.08}\\
 \bottomrule
 \end{tabular}

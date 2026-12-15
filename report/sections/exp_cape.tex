@@ -1,26 +1,25 @@
 \subsection{Ground truth: CAPE and 4D-DRESS}
 \label{sec:cape}
-\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{1.8pt}\renewcommand{\arraystretch}{0.85}
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{1.3pt}\renewcommand{\arraystretch}{0.85}
 \input{sections/gt_tables}
-\caption{Re-posing against ground-truth scans (means; 4D-DRESS: 52 takes of 4 subjects). Chamfer (Ch.), P2S and Chamfer within 10\,cm of a joint (Ch.\,jt.) in cm; Vtx: vertices inside the body, \%. ECON + our step: body-joint variant with our source-penetration step.}
+\caption{Re-posing against ground-truth scans (means; 4D-DRESS: 52 takes of 4 subjects). Chamfer (Ch.), P2S and Chamfer within 10\,cm of a joint (Ch.\,jt.) in cm; Cl./Vtx: cloth/all vertices inside the fitted body, \% (--: not computed). ECON + our step: body-joint variant with our source-penetration step.}
 \label{tab:cape}
 \end{table}
 On CAPE~\cite{ma2020cape} (29 sequences, 4 subjects) ECON reconstructs the first frame from a
 front-view render, re-posed to four later ground-truth poses (116 pairs, mean joint rotation
 $27^\circ$), aligned by the fitted-to-true body similarity.
 
-\paragraph{CAPE.} Against ECON's released avatarizer ours lowers Chamfer from 2.14 to 1.36\,cm,
-near-joint Chamfer from 1.83 to 1.41\,cm and new penetration from 10.8\% to 0.3\% ($p_S<10^{-8}$;
+\paragraph{CAPE.} Against ECON's released avatarizer ours lowers Chamfer, near-joint Chamfer and new penetration (10.8\% to 0.3\%; $p_S<10^{-8}$,
 \cref{tab:cape}). Against the body-joint variant Chamfer ties (1.36 vs 1.38\,cm, $p_S=0.07$); ours
-is lower near joints (1.41 vs 1.45\,cm), in vertex penetration (0.12 vs 2.07\%), new penetration and stretch, P2S ties and normal error is higher by 0.0007 ($p_S=0.013$, not after Holm).
+is lower near joints and in vertex penetration, new penetration and stretch, P2S ties and normal error is higher by 0.0007 ($p_S=0.013$, not after Holm).
 ECON + our step beats ours (1.346 vs 1.359\,cm, $p_S=10^{-5}$) but keeps more cloth inside the body (1.24 vs 0.25\%).
 On six more CAPE people (46 sequences) ours beats the body-joint variant (1.543 vs 1.559\,cm, $p=0.02$), and over all ten people by 0.016\,cm (interval above zero, Table~\ref{tab:cape10}); ECON + our step keeps the lowest
 Chamfer (1.454 vs 1.472\,cm) at five times our cloth penetration.
-LHM~\cite{qiu2025lhm} reaches 2.20\,cm, and 1.58 on 4D-DRESS (ours lower, $p_S<10^{-6}$; $0.02$, not after Holm).
+LHM~\cite{qiu2025lhm} is worse on CAPE ($p_S<10^{-6}$) and 4D-DRESS ($0.02$, not after Holm).
 
 \paragraph{4D-DRESS.} On 52 takes of 4 subjects of 4D-DRESS~\cite{wang20244ddress} ours beats the body-joint
-variant: Chamfer 1.46 vs 1.57\,cm ($p_S=4\cdot10^{-10}$; lower in all 52 takes and for each person with an interval above zero, \cref{tab:byperson_main}), near joints 1.12 vs 1.32\,cm, vertex penetration 0.08\% vs 8.1\%,
+variant: Chamfer 1.46 vs 1.57\,cm ($p_S=4\cdot10^{-10}$; lower in all 52 takes, every person's interval above zero, \cref{tab:byperson_main}), near-joint Chamfer, vertex penetration,
 stretch 7.2 vs 8.5\% ($p_S=6\cdot10^{-6}$) and normal error (0.002 lower, $p_S=4\cdot10^{-5}$); all pass Holm. The leave-one-out study attributes this gain mainly to the source-penetration step (57\%), fitted hands (20\%) and the cloth stage (16\%; \cref{tab:loo_main}). ECON + our step reaches 1.48\,cm, so ours is lower by only 0.016\,cm ($p_S=0.006$, interval $[-0.034,+0.001]$ touches zero: not a clear win), but ECON + our step has seven times more cloth inside the body (1.59 vs 0.23\%) and more edge stretch (9.5 vs 7.2\%; Table~\ref{tab:twobytwo}).
-On 28 further subjects (111 takes, run once; never used to develop or select ours, Appendix~\ref{sec:selection}) ours beats the body-joint variant (1.60 vs 1.68\,cm, 26 of 28 people, $p=10^{-6}$) and ties ECON + our step (1.64, $p=0.14$). One person (00185) gains 0.96\,cm and pulls the mean gain; the median is 0.054\,cm. P2S ties the body-joint variant (16 of 28 lower, $p=0.54$); against ECON + our step it is higher for 21 of 28 people ($p=0.017$) but lower in the mean (1.79 vs 1.83\,cm, $[-0.18,+0.02]$): no clear difference.
+On 28 further subjects (111 takes, run once; unseen when our default was fixed, Appendix~\ref{sec:selection}) ours beats the body-joint variant (1.60 vs 1.68\,cm, $-0.08$ $[-0.18,-0.04]$, 26 of 28 people, $p=10^{-6}$) and ties ECON + our step (1.64, $p=0.14$). One person (00185) gains 0.96\,cm; the median gain is 0.054\,cm. P2S ties the body-joint variant (16 of 28 lower, $p=0.54$); against ECON + our step it is higher for 21 of 28 people ($p=0.017$) but not in the mean (1.79 vs 1.83\,cm, $[-0.18,+0.02]$).
 
-\paragraph{Outside baseline and pose.} Make-It-Animatable~\cite{guo2025mia} (plain/with body joints) has 20.7/12.4\% wild vertex penetration against 0.44\% and higher Chamfer on CAPE (1.71/1.41\,cm against 1.36) and 4D-DRESS (2.12/1.76 against 1.46). The gain grows with joint rotation (Appendix~\ref{sec:pose}).
+\paragraph{Outside baseline and pose.} Make-It-Animatable~\cite{guo2025mia} (plain/with body joints) has 20.7/12.4\% wild vertex penetration (ours 0.44\%) and higher Chamfer on CAPE (1.71/1.41\,cm) and 4D-DRESS (2.12/1.76\,cm). The gain grows with joint rotation (Appendix~\ref{sec:pose}).

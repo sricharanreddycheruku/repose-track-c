@@ -4,4 +4,4 @@ We texture each re-posed mesh from the input image, render the head at $0^\circ$
 with the input face by cosine similarity (input pose 0.90, other people 0.12). ECON's released avatarizer drops to
 0.79 (face lost in 21\% of renders); with body joints it reaches 0.87. Ours reaches 0.855
 frontally and 0.65 at $\pm30^\circ$ (ECON 0.58 released, 0.66 body joints; face found in 368 of 408 renders): higher than the released avatarizer
-($p_S=4\cdot10^{-3}$, not after Holm), a tie with the body-joint variant ($p_S=0.07$), slightly below \textsc{Full} ($p_S=0.018$, not after Holm).
+($p_S=4\cdot10^{-3}$), a tie with the body-joint variant ($p_S=0.07$), slightly below \textsc{Full} ($p_S=0.018$); none passes Holm.

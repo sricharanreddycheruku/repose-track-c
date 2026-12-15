@@ -20,8 +20,8 @@ fitted body; our refinement pushes it out (except on the head), which gives most
 ECON's body-joint avatarizer, it lowers 4D-DRESS Chamfer from 1.57 to 1.48\,cm, so
 \emph{ECON + our step} is our strongest baseline and isolates what the rest adds. (2) Over it, \textbf{gated, harmonically inpainted weights} (after~\cite{abdrashitov2023robust}),
 \textbf{rest-pose contact reasoning} that cuts and caps fused surfaces, \textbf{body-anchored transport} (\cref{prop:transport} bounds the clearance each path alone loses)
-and a \textbf{projective-dynamics cloth stage} match Chamfer (4D-DRESS 1.46 vs 1.48\,cm; 28 further subjects 1.60 vs 1.64, no significant difference; CAPE 0.013\,cm worse) and lower cloth penetration
+and a \textbf{projective-dynamics cloth stage} keep Chamfer close (4D-DRESS 1.46 vs 1.48\,cm; 28 further subjects 1.60 vs 1.64, no significant difference; CAPE 0.013\,cm worse) and lower cloth penetration
 (28 subjects: 0.30 vs 1.57\%, lower for every one) and stretch (4D-DRESS 7.2 vs 9.5\%, CAPE 5.5 vs 8.0\%; Table~\ref{tab:twobytwo}). Of these, the cloth stage gives most of the remaining penetration gain; gating and contact cuts mainly lower stretch.
 (3) \textbf{Evidence per person and per component}: bootstrap intervals for each of the four 4D-DRESS development subjects, a run on 28 further people,
 and leave-one-out ablations that attribute the gain (\cref{tab:byperson_main,tab:loo_main}). We chose the default on the CAPE and 4D-DRESS test sets (with selection rules fixed before each run), so those
-results are optimistic; the 28 further 4D-DRESS subjects, never used to develop or select the re-posing default and scored once with it, are the clean check. We evaluate on \textbf{in-the-wild images}, \textbf{CAPE}, \textbf{4D-DRESS} and long motions.
+results are optimistic; the 28 further 4D-DRESS subjects, unseen when the re-posing default was fixed, are the clean check. We evaluate on \textbf{in-the-wild images}, \textbf{CAPE}, \textbf{4D-DRESS} and long motions.

@@ -69,7 +69,7 @@ so the transition between the paths has no seam.
 \begin{proposition}\label{prop:transport}
 For $\mathbf{x}$ outside the source body at distance $d<r$ from smooth embedded bodies of reach $\ge r$, taking each path alone ($\alpha=1$ or $0$), with $s_t$ the signed distance to the target body, $\mathbf{n},\mathbf{n}'$ the source and target normals at the anchor, $\mathbf{R}_\star$ any rotation with $\mathbf{R}_\star\mathbf{n}=\mathbf{n}'$ and $\psi\le60^\circ$ the angle between $\mathbf{Q}\mathbf{n}$ and $\mathbf{n}'$ (0 at body vertices): $0\le d-s_t(\mathbf{y}^{\mathrm{an}})\le rd(1-\cos\psi)/(r-d)$, while, if skinning maps the anchor $\mathbf{p}^s$ to $\mathbf{p}^t$ and $\langle\mathbf{M}\mathbf{n},\mathbf{n}'\rangle\ge0$, skinning loses at least $d\langle(\mathbf{R}_\star-\mathbf{M})\mathbf{n},\mathbf{n}'\rangle-\tfrac{d^2}{2r}\|\mathbf{M}-\mathbf{R}_\star\|^2$ (spectral norm) (Appendix~\ref{sec:proofs}).
 \end{proposition}
-The bound motivates the anchored path near the body but does not certify the blended map, and $\psi$ is not constrained by construction; on 22 4D-DRESS development takes $\psi<0.19^\circ$ for 95\% of the cloth area and $\psi>60^\circ$ for 0.003\%.
+The bound motivates the anchored path near the body but does not certify the blended map, and $\psi$ is not constrained by construction; on 22 4D-DRESS development takes the 95th percentile of $\psi$ over the cloth area averages $0.19^\circ$, and $\psi>60^\circ$ for 0.003\%.
 
 \subsection{Penetration-aware refinement}
 With $s_t(\cdot)$ the signed

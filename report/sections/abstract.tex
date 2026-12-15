@@ -5,14 +5,14 @@ and lets tight clothing sink into bending joints.
 Our training-free re-posing stage (i) gates body weights by distance and normal agreement and inpaints the rest harmonically,
 (ii) cuts contacts found on the rest-pose body, (iii) moves near-body vertices with their anchor on the deforming body, and
 (iv) reduces remaining penetrations with a Laplacian-regularised field and a projective-dynamics cloth stage.
-On 34 in-the-wild images, vertices inside the body fall from 22.4\% with ECON's avatarizer (8.3\% when driven by the fitted
-body's joints) to 0.44\%; face-embedding similarity to the photo is 0.86 (avatarizer 0.79, body-joint variant 0.87).
+On 34 in-the-wild images, cloth vertices inside the body fall from 22.7\% with ECON's avatarizer (8.4\% when driven by the fitted
+body's joints) to 0.02\% (all vertices: 22.4 and 8.3 to 0.44\%); face-embedding similarity to the photo is 0.86 (avatarizer 0.79, body-joint variant 0.87).
 Chamfer distance to ground-truth scans falls from 2.14 to 1.36\,cm on CAPE and from 3.34 to 1.46\,cm on 4D-DRESS.
 Against the body-joint variant, 4D-DRESS Chamfer falls from 1.57 to 1.46\,cm in all 52 takes and for each of the 4 people, and from
-1.68 to 1.60\,cm on 28 further people never used to develop or select our method (lower for 26).
+1.68 to 1.60\,cm on 28 further people unseen when our default was fixed (lower for 26).
 Leave-one-out runs credit most of this gain to one modular step that pushes out cloth ECON reconstructs inside its own body (57\%),
-then fitted hands (20\%) and the cloth stage (16\%). Added to the body-joint variant, that step matches our Chamfer (4D-DRESS 1.48,
+then fitted hands (20\%) and the cloth stage (16\%). Added to the body-joint variant, that step comes close to our Chamfer (4D-DRESS 1.48,
 28 people 1.64, CAPE 0.013\,cm better than ours); our other components lower cloth penetration (28 people: 0.30 vs 1.57\%, lower for
-all) and edge stretch (4D-DRESS 7.2 vs 9.5\%). Against the fitted target body, cloth penetration meets the 1\% target on every set and
-in every frame (cloth vertices: at most 0.026\%); against the true body it is 4.2\% on 4D-DRESS and 11.7\% on CAPE.
+all) and edge stretch (4D-DRESS 7.2 vs 9.5\%). Against the fitted target body, cloth-vertex penetration meets the 1\% target in
+every frame (worst 0.63\%); against the true body, cloth-area penetration is 4.2\% on 4D-DRESS and 11.7\% on CAPE.
 \end{abstract}
