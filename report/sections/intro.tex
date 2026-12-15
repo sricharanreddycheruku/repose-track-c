@@ -9,16 +9,19 @@ canonical pose and copies nearest SMPL-X skinning weights, which fails in three 
 skinning stretches into a membrane. \textbf{Tight clothing} follows the bones but not the deforming body
 surface, so it penetrates the skin at bent joints.
 
-\paragraph{Relation to learned avatars.} Animatable avatars are learned from many poses
-(ARCH~\cite{huang2020arch}, ARCH++~\cite{he2021archpp}, SCANimate~\cite{saito2021scanimate}, SNARF~\cite{chen2021snarf}) or from priors that replace the reconstruction: Gaussians
-(LHM~\cite{qiu2025lhm}, Forwardrobe~\cite{jin2026forwardrobe}, AniGS~\cite{qiu2025anigs}, Disco4D~\cite{pang2025disco4d}), generated views or videos (AdaHuman~\cite{huang2025adahuman}, PERSONA~\cite{sim2025persona}), motion-dependent cloth (DynaAvatar~\cite{kwon2026dynaavatar}), or predicted weights without body-cloth interaction
-(FRESA~\cite{wang2025fresa}); garment models (SkiRT~\cite{ma2022skirt}, CloSET~\cite{zhang2023closet}) are fitted to scans; TERZI~\cite{bilgic2026terzi} generates garments with a trained, penetration-penalised generator. Ours needs no training, keeps ECON's surface apart from light body smoothing and the hands, and enforces clearance explicitly; LHM (public single-image code) is our learned baseline.
-\textbf{Contributions.} (1) A modular \textbf{source-penetration step}: our refinement also removes the cloth ECON already placed
-inside its own body (except on the head). It improves ECON's own body-joint avatarizer (4D-DRESS Chamfer 1.57 to 1.48\,cm), so
-\emph{ECON + our step} is our strongest baseline and isolates what the rest adds. (2) Over it, \textbf{confidence-gated weights with harmonic inpainting},
-\textbf{rest-pose contact reasoning} that cuts and caps fused surfaces, \textbf{body-anchored transport} (clearance loss zero at body vertices, $\le d(1-\cos\psi)/(1-Kd)$ in faces, \cref{prop:transport})
-and a \textbf{projective-dynamics cloth stage} keep Chamfer close (4D-DRESS 1.46 against 1.48; CAPE 0.013\,cm worse) and lower cloth penetration
-(28 unseen people: 0.30 against 1.57\%, lower for every one) and stretch (4D-DRESS 7.2 against 9.5\%, CAPE 5.5 against 8.0\%; Table~\ref{tab:twobytwo}).
-(3) \textbf{Evidence per person and per component}: bootstrap intervals for each of the four 4D-DRESS development subjects, a run on 28 unseen people,
-and leave-one-out ablations that attribute the gain (\cref{tab:byperson_main,tab:loo_main}). Selection rules were fixed before each test-set run, but the default was chosen on the same
-test sets; 28 unseen people are the clean check. We evaluate on \textbf{in-the-wild images}, \textbf{CAPE}, \textbf{4D-DRESS} and long motions.
+\paragraph{Related work.} Animatable avatars are learned from many poses
+(ARCH~\cite{huang2020arch}, ARCH++~\cite{he2021archpp}, SCANimate~\cite{saito2021scanimate}, SNARF~\cite{chen2021snarf}) or from priors that replace the reconstruction:
+Gaussians~\cite{qiu2025lhm,jin2026forwardrobe,qiu2025anigs,pang2025disco4d}, generated views or videos~\cite{huang2025adahuman,sim2025persona}, motion-dependent cloth~\cite{kwon2026dynaavatar} or predicted weights without body-cloth interaction~\cite{wang2025fresa};
+garment models~\cite{ma2022skirt,zhang2023closet} are fitted to scans, and TERZI~\cite{bilgic2026terzi} generates garments with a trained, penetration-penalised generator.
+Our stage needs no training, keeps ECON's surface (apart from light smoothing and the fitted SMPL-X hands) and enforces body clearance explicitly. LHM~\cite{qiu2025lhm}, the only learned method with public single-image code, is our learned baseline.
+
+\textbf{Contributions.} (1) A modular \textbf{source-penetration step}. ECON places part of the clothing inside its own
+fitted body; our refinement pushes it out (except on the head), which gives most of our Chamfer gain (57\% in a leave-one-out study). Added to
+ECON's body-joint avatarizer, it lowers 4D-DRESS Chamfer from 1.57 to 1.48\,cm, so
+\emph{ECON + our step} is our strongest baseline and isolates what the rest adds. (2) Over it, \textbf{gated, harmonically inpainted weights} (after~\cite{abdrashitov2023robust}),
+\textbf{rest-pose contact reasoning} that cuts and caps fused surfaces, \textbf{body-anchored transport} (\cref{prop:transport} bounds the clearance each path alone loses)
+and a \textbf{projective-dynamics cloth stage} match Chamfer (4D-DRESS 1.46 vs 1.48\,cm; 28 further subjects 1.60 vs 1.64, no significant difference; CAPE 0.013\,cm worse) and lower cloth penetration
+(28 subjects: 0.30 vs 1.57\%, lower for every one) and stretch (4D-DRESS 7.2 vs 9.5\%, CAPE 5.5 vs 8.0\%; Table~\ref{tab:twobytwo}). Of these, the cloth stage gives most of the remaining penetration gain; gating and contact cuts mainly lower stretch.
+(3) \textbf{Evidence per person and per component}: bootstrap intervals for each of the four 4D-DRESS development subjects, a run on 28 further people,
+and leave-one-out ablations that attribute the gain (\cref{tab:byperson_main,tab:loo_main}). We chose the default on the CAPE and 4D-DRESS test sets (with selection rules fixed before each run), so those
+results are optimistic; the 28 further 4D-DRESS subjects, never used to develop or select the re-posing default and scored once with it, are the clean check. We evaluate on \textbf{in-the-wild images}, \textbf{CAPE}, \textbf{4D-DRESS} and long motions.

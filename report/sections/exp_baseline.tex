@@ -1,12 +1,32 @@
-\subsection{Stage 1: ECON baseline and body fit}
+\subsection{Stage 1: ECON baseline, body fit and compute}
 \label{sec:baseline}
 We run ECON at the released commit with the paper's settings on one RTX 4060 Ti 16\,GB. On ECON's CAPE benchmark (100 scans $\times$ 3 views,
-ECON$_\mathrm{EX}$) we reach Chamfer/P2S 0.943/0.942\,cm and normal error 0.0373 against
-0.926/0.917\,cm and 0.0367 in the paper~\cite{xiu2023econ}, a gap of at most 2.7\%. The notebook ran end to end on a free Kaggle T4 (1.4\,h, before the final default).
+ECON$_\mathrm{EX}$) we reach Chamfer/P2S 0.943/0.942\,cm and normal error 0.0373, against
+0.926/0.917\,cm and 0.0367 in the paper~\cite{xiu2023econ}, a gap of at most 2.7\%.
 
 \paragraph{Body fit.} ECON's PIXIE fit is off by
-more than 15\,cm (PA-PVE) on 10 of our 29 CAPE sources. Multi-HMR~\cite{baradel2024multihmr}
-lowers PA-PVE from 14.0 to 4.0\,cm but pokes through ECON's surface (re-posed Chamfer 2.18\,cm). Refined to ECON's silhouette, 2D joints and normals (our Stage 1), it leaves 0.9\% of the
-cloth inside (PIXIE 3.1\%) and re-posed Chamfer falls from 1.73 to 1.39\,cm (\emph{full}; 1.36 for the default), at a cost in body accuracy: PA-PVE rises from 4.0 to 8.4\,cm (still below PIXIE's 14.0), since the fit follows the clothed surface. ECON's fit was used when Multi-HMR missed a person. Per image: 0.9\,s Multi-HMR, 29\,s refinement (136\,s with the exact rasteriser all scored runs used), $53\pm2$\,s ECON (11.3\,GiB peak);
-ECON's avatarizer spends 66\,s once per image on its canonical mesh, then 0.17\,s per frame;
-ours takes 4.7\,s per frame (one worker, setup cached across frames). The reconstructions match the image: silhouette IoU $0.94\pm0.02$, 2D landmark error $11.3\pm4.1$\,px ($2.4\pm0.9$\% of body height).
+more than 15\,cm in Procrustes-aligned per-vertex error (PA-PVE) on 10 of our 29 CAPE sources. Multi-HMR~\cite{baradel2024multihmr}
+lowers PA-PVE from 14.0 to 4.0\,cm but cuts through ECON's surface (re-posed Chamfer 2.18\,cm). Refined to ECON's silhouette, 2D joints and normals (our Stage 1), it leaves 0.9\% of the
+cloth inside (PIXIE 3.1\%) and re-posed Chamfer falls from 1.73 to 1.39\,cm (\textsc{Full}; 1.36 for ours), at a cost in body accuracy: PA-PVE rises from 4.0 to 8.4\,cm (still below PIXIE's 14.0), since the fit follows the clothed surface. ECON's fit was used when Multi-HMR missed a person. The reconstructions match the image: silhouette IoU $0.94\pm0.02$, 2D landmark error $11.3\pm4.1$\,px ($2.4\pm0.9$\% of body height).
+
+\paragraph{Compute.} \Cref{tab:compute} lists time and peak memory; every step fits in 16\,GB. Multi-HMR takes 0.9\,s per image and body refinement 29\,s (136\,s with the exact rasteriser all scored runs used).
+ECON's avatarizer spends 66\,s once per image on its canonical mesh, then 0.17\,s per frame; ours takes 4.7\,s per frame (one worker, setup cached).
+The notebook (\texttt{notebooks/repose\_kaggle.ipynb}) runs Stage 1 and Stage 2 end to end on one image; on Kaggle it took 0.93\,h on one T4 (\texttt{results/kaggle/RUNS.md}). Our results were computed in Python 3.8, which can no longer be built (PyPI no longer serves mediapipe 0.10.11); the notebook uses Python 3.10, where 178 unit tests pass and one golden-output test fails: one point of 18,920 can differ by 0.44\,mm depending on the CPU and thread count.
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Step & GPU & Peak memory & Time\\
+\midrule
+ECON reconstruction & 4060 Ti & 11.3 (12.4) GiB & 53\,s / image\\
+Body refinement & 4060 Ti & not logged & 29\,s / image\\
+Re-posing (ours) & CPU+GPU & 0.04 GiB$^\ast$ & 4.7\,s / frame\\
+ECON + avatarizer, 34 images & 4060 Ti & as above & 1.13 GPU-h\\
+Notebook: Stage 1 & T4 & 11.3 (12.0) GiB & 0.12\,h\\
+\quad animation, evaluation & T4 & not logged & 0.08, 0.22\,h\\
+\quad whole notebook & T4 & & 0.93 GPU-h\\
+\bottomrule
+\end{tabular}
+\caption{Compute. Memory: PyTorch peak (whole device, nvidia-smi). CAPE and 4D-DRESS runs were timed per image only. Notebook: one image, one Kaggle T4; the rest of its 0.93\,h is setup and tests. $^\ast$Cloth stage, earlier 15-iteration version; probe script not in the repository.}
+\label{tab:compute}
+\end{table}

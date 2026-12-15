@@ -1,22 +1,22 @@
 \subsection{Stage 2: re-posing and ablation}
 \label{sec:results}
-\begin{table*}[t]\centering\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.78}
-\input{\tabdir/wild}
-\caption{Re-posing 34 in-the-wild reconstructions to 16 motion frames (544 meshes per row), mean $\pm$ std over meshes. After ECON's avatarizer (first two rows) each row adds one component, except the last (the default): cloth stage (30 iterations, edge-midpoint contacts), fitted hands, smoothing with the head kept, 40 refinement iterations. Other rows: 20 iterations, no cloth stage. Time: s per frame (cloth stage on the GPU; rows above the last were run on loaded boxes, noise about 5\,s); the last row's 4.73\,s is a rerun of all 544 frames with the per-frame cache (one worker, \cref{sec:baseline}); the main run, on loaded boxes before the cache, took 46.16\,s. Self-int.\ was recorded only in the runs of the last two rows.}
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.9}
+\input{sections/wild_main}
+\caption{Ablation in the wild: 34 reconstructions, 16 frames each; means in \%: penetration by area, vertex and new depth; volume change; stretch. From kNN + LBS down each row adds one component; \textsc{Full} keeps ECON's source penetration. The last row adds the source-penetration step, cloth stage, fitted hands, smoothing and 40 refinement iterations at once (separated on ground truth in \cref{tab:loo_main}). All 14 rows: \texttt{results/tables/wild.md}.}
 \label{tab:wild}
-\end{table*}
+\end{table}
 \begin{figure*}[t]\centering
-\includegraphics[height=3.6cm]{\figdir/qualitative.png}\hfill
-\includegraphics[height=3.6cm]{\figdir/heatmaps.png}
+\includegraphics[height=3.25cm]{\figdir/qualitative.png}\hfill
+\includegraphics[height=3.25cm]{\figdir/heatmaps.png}
 \caption{Left: reconstructions re-posed and textured from the input; top ECON's avatarizer, bottom ours. Right: 4D-DRESS target scan, then its distance
-(blue 0 to yellow 5\,cm) to the avatarizer, body-joint variant and ours; mean over scan vertices 2.33, 1.90, 1.76\,cm (top, 00134) and 3.74, 1.54, 1.39\,cm (bottom, 00122).}
+(blue 0 to yellow 5\,cm) to the avatarizer, the body-joint variant and ours; mean over scan vertices 2.33, 1.90, 1.76\,cm (top, subject 00134) and 3.74, 1.54, 1.39\,cm (bottom, 00122).}
 \label{fig:qualitative}
 \end{figure*}
 
-\Cref{tab:wild} gives the ablation (each step against the row before it, 34 sources).
-Gating and inpainting lower the edge stretch of kNN
-weights from 25.2\% to 17.9\% ($p_S=10^{-10}$). \emph{Anchored transport} is the largest gain: new penetration
-drops from 7.9\% to 2.3\% ($p_S=10^{-10}$). The \emph{refinement} lowers new penetration to 1.8\% ($p_S=10^{-10}$) but dominates the run time.
-\emph{Contact handling} removes membranes between limbs that touch in the photograph
+In the wild (\cref{tab:wild}; each row against the one before, 34 sources),
+gating and inpainting lower the edge stretch of kNN weights from 25.2\% to 17.9\%; added next, \emph{anchored transport} cuts new penetration most (7.9\% to 2.3\%) and the
+\emph{refinement} lowers it to 1.8\% (all $p_S=10^{-10}$). \emph{Contact handling} removes membranes between limbs that touch in the photograph
 (Figure~\ref{fig:contact}), lowering stretch from 20.6\% to 13.4\% ($p_S<10^{-8}$) and volume change from 4.3\% to
-3.1\% ($p_S<10^{-3}$, not after Holm); area penetration rises by 0.9 points while vertex penetration falls. The cost of the default is volume: pushing ECON's buried surface out raises volume change from 3.1\% to 4.3\%, and the default changes volume more than the body-joint avatarizer (4.28 against 1.74\%, $p_S=3\cdot10^{-7}$), with stretch tied (10.2 against 9.9\%).
+3.1\% ($p_S<10^{-3}$, not after Holm); area penetration rises by 0.9 points while vertex penetration falls.
+Removed from ours on 4D-DRESS (\cref{tab:loo_main}), transport and the refinement change neither Chamfer nor cloth penetration measurably; the cloth stage, which runs after them, may take over their role (its own effect and an oracle test: Appendix~\ref{sec:oracle}). Replacing the gated, inpainted weights and the contact cuts by kNN weights raises CAPE Chamfer by 0.010\,cm, no more than removing contact handling alone (0.011\,cm), so gating shows no separate effect on ground truth; its effect is the lower stretch in the wild. Both slightly raise 4D-DRESS cloth penetration (by 0.05 points).
+The cost of ours is volume: pushing ECON's buried surface out raises volume change from 3.1\% to 4.2--4.3\% (head kept or not), and ours changes volume more than the body-joint variant (4.28 vs 1.74\%, $p_S=3\cdot10^{-7}$), with stretch tied (10.2 vs 9.9\%).

@@ -1,0 +1,16 @@
+% results/tables/wild.md, means only; rows kNN + DQS, nearest weights + LBS, gated + inpainted DQS and the three
+% "full, ..." variants left out (all in that file), as is the time column (rows timed under different loads)
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+In the wild (34 images) & Area & Vtx & New & Vol. & Stretch\\
+\midrule
+ECON avatarizer (released) & 22.21 & 22.43 & 12.48 & 4.49 & 9.91\\
+Body-joint variant & 10.93 & 8.32 & 2.32 & 1.74 & 9.86\\
+kNN weights + LBS & 11.37 & 12.30 & 7.99 & 4.42 & 25.23\\
++ gating, inpainting & 11.56 & 12.33 & 7.85 & 3.84 & 17.92\\
++ anchored transport & 8.33 & 8.18 & 2.28 & 4.21 & 20.39\\
++ refinement & 7.86 & 7.42 & 1.80 & 4.27 & 20.64\\
++ contact handling (\textsc{Full}) & 8.79 & 7.26 & 1.83 & 3.05 & 13.35\\
+Ours & \textbf{1.02} & \textbf{0.44} & \textbf{0.41} & 4.28 & 10.16\\
+\bottomrule
+\end{tabular}
