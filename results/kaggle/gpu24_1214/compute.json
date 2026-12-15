@@ -1,0 +1,13 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4060 Ti",
+ "cuda_visible_devices": "0",
+ "body": "mhmr",
+ "stage1_s": 237.2,
+ "body_refine_s": 29.33850932121277,
+ "econ_reconstruction_s": 67.1,
+ "econ_avatarizer_s": 65.55,
+ "peak_torch_gib": 11.337890625,
+ "peak_gpu_gib": 12.5751953125,
+ "animation_30_frames_s": 96.8,
+ "notebook_gpu_hours": 0.545
+}

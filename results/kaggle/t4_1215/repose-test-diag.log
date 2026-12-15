@@ -1,0 +1,604 @@
+[{"stream_name":"stderr","time":7.837160818,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.837205098,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.837211244,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.837215204,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.427409519,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.427455318,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.427460711,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.427464253,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.576979123,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":9.577006822,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.577012186,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":9.577016163,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":353.598386599,"data":"repository copied from /kaggle/input/datasets/<user>/repose-code-private\n"}
+,{"stream_name":"stdout","time":353.598425629,"data":"Cloning into '/tmp/ECON'...\n"}
+,{"stream_name":"stdout","time":364.03636957,"data":"d8f4e8b7171e30868acd94a1d1f6fcc1238e3e32\n"}
+,{"stream_name":"stdout","time":368.251031947,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
+,{"stream_name":"stdout","time":376.360235766,"data":"PREFIX=/tmp/miniforge\n"}
+,{"stream_name":"stdout","time":376.678586287,"data":"Unpacking bootstrapper...\n"}
+,{"stream_name":"stdout","time":376.678614032,"data":"Unpacking payload...\n"}
+,{"stream_name":"stdout","time":377.101086608,"data":"Extracting ca-certificates-2026.10.23-hbd8a1cb_0.conda\n"}
+,{"stream_name":"stdout","time":377.101115072,"data":"Extracting libgomp-16.2.0-he0feb66_7.conda\n"}
+,{"stream_name":"stdout","time":377.101125671,"data":"Extracting libzlib-1.3.2-h25fd6f3_3.conda\n"}
+,{"stream_name":"stdout","time":377.101128966,"data":"Extracting nlohmann_json-abi-3.12.0-h0f90c79_2.conda\n"}
+,{"stream_name":"stdout","time":377.101131847,"data":"Extracting pybind11-abi-11-hc364b38_1.conda\n"}
+,{"stream_name":"stdout","time":377.1011353,"data":"Extracting python_abi-3.14-9_cp314.conda\n"}
+,{"stream_name":"stdout","time":377.101152501,"data":"Extracting tzdata-2026e-h5d301ff_0.conda\n"}
+,{"stream_name":"stdout","time":377.101158075,"data":"Extracting _openmp_mutex-4.5-20_gnu.conda\n"}
+,{"stream_name":"stdout","time":377.101163061,"data":"Extracting zstd-1.5.7-hb78ec9c_7.conda\n"}
+,{"stream_name":"stdout","time":377.101167887,"data":"Extracting ld_impl_linux-64-2.46.1-default_hbd61a6d_103.conda\n"}
+,{"stream_name":"stdout","time":377.101172717,"data":"Extracting libgcc-16.2.0-ha9f2e26_7.conda\n"}
+,{"stream_name":"stdout","time":377.101176848,"data":"Extracting bzip2-1.0.8-hda65f42_10.conda\n"}
+,{"stream_name":"stdout","time":377.101180868,"data":"Extracting c-ares-1.34.9-hebe6cf0_0.conda\n"}
+,{"stream_name":"stdout","time":377.101184823,"data":"Extracting keyutils-1.6.3-h7cc23a3_1.conda\n"}
+,{"stream_name":"stdout","time":377.101188832,"data":"Extracting libev-4.33-h280c20c_3.conda\n"}
+,{"stream_name":"stdout","time":377.101209326,"data":"Extracting libexpat-2.9.0-hd2095e1_0.conda\n"}
+,{"stream_name":"stdout","time":377.101212193,"data":"Extracting libffi-3.7.0-h81df57d_1.conda\n"}
+,{"stream_name":"stdout","time":377.101214735,"data":"Extracting libiconv-1.18-h0cb94f2_3.conda\n"}
+,{"stream_name":"stdout","time":377.10121693,"data":"Extracting liblzma-5.8.3-hb03c661_1.conda\n"}
+,{"stream_name":"stdout","time":377.101219075,"data":"Extracting libmpdec-4.0.0-hb03c661_2.conda\n"}
+,{"stream_name":"stdout","time":377.101221255,"data":"Extracting libpython-3.14.10-hd51c5da_100_cp314.conda\n"}
+,{"stream_name":"stdout","time":377.378995404,"data":"Extracting libstdcxx-16.2.0-h934c35e_7.conda\n"}
+,{"stream_name":"stdout","time":377.379026016,"data":"Extracting libuuid-2.42.4-hcfc3c73_1.conda\n"}
+,{"stream_name":"stdout","time":377.379029841,"data":"Extracting lzo-2.10-hebe6cf0_1003.conda\n"}
+,{"stream_name":"stdout","time":377.3790324,"data":"Extracting ncurses-6.6-hdb14827_1.conda\n"}
+,{"stream_name":"stdout","time":377.634919845,"data":"Extracting openssl-3.6.5-h781a0a9_0.conda\n"}
+,{"stream_name":"stdout","time":377.634945557,"data":"Extracting reproc-14.2.8.post0-hee9eb32_0.conda\n"}
+,{"stream_name":"stdout","time":377.634950037,"data":"Extracting tk-8.6.13-noxft_h1df4ec4_4.conda\n"}
+,{"stream_name":"stdout","time":377.634953889,"data":"Extracting cpp-expected-1.3.1-h171cf75_1.conda\n"}
+,{"stream_name":"stdout","time":377.634957694,"data":"Extracting fmt-12.1.0-h76c4fd7_1.conda\n"}
+,{"stream_name":"stdout","time":377.634961671,"data":"Extracting icu-78.3-py310h44b86e0_2.conda\n"}
+,{"stream_name":"stdout","time":377.843468708,"data":"Extracting libedit-3.1.20260512-pl5321h373387f_0.conda\n"}
+,{"stream_name":"stdout","time":377.843495235,"data":"Extracting libmsgpack-c-6.1.0-h54a6638_7.conda\n"}
+,{"stream_name":"stdout","time":377.84349951,"data":"Extracting libnghttp2-1.71.0-hc5e5977_0.conda\n"}
+,{"stream_name":"stdout","time":377.843503401,"data":"Extracting libsolv-0.7.41-h72ddc62_0.conda\n"}
+,{"stream_name":"stdout","time":377.843507313,"data":"Extracting libssh2-1.11.1-h6154650_1.conda\n"}
+,{"stream_name":"stdout","time":377.843511933,"data":"Extracting lz4-c-1.10.0-hee9eb32_2.conda\n"}
+,{"stream_name":"stdout","time":377.843516077,"data":"Extracting readline-8.3-hd6e31c0_1.conda\n"}
+,{"stream_name":"stdout","time":377.843520125,"data":"Extracting reproc-cpp-14.2.8.post0-h1c70be6_0.conda\n"}
+,{"stream_name":"stdout","time":377.843523574,"data":"Extracting simdjson-5.0.6-h4dbf13b_0.conda\n"}
+,{"stream_name":"stdout","time":377.843527017,"data":"Extracting yaml-cpp-0.8.0-h54a6638_1.conda\n"}
+,{"stream_name":"stdout","time":377.843530291,"data":"Extracting krb5-1.22.2-hbc21106_2.conda\n"}
+,{"stream_name":"stdout","time":377.843533546,"data":"Extracting libpsl-0.23.1-hd9e3e90_1.conda\n"}
+,{"stream_name":"stdout","time":377.843536811,"data":"Extracting libsqlite-3.54.1-h13e7031_0.conda\n"}
+,{"stream_name":"stdout","time":377.843540031,"data":"Extracting libxml2-16-2.15.4-hf3af7cc_1.conda\n"}
+,{"stream_name":"stdout","time":377.843543712,"data":"Extracting spdlog-1.17.0-hb6aa676_2.conda\n"}
+,{"stream_name":"stdout","time":377.84355252,"data":"Extracting libcurl-8.23.0-ha042cf0_0.conda\n"}
+,{"stream_name":"stdout","time":377.843555028,"data":"Extracting libxml2-2.15.4-h7df9aa5_1.conda\n"}
+,{"stream_name":"stdout","time":377.843557209,"data":"Extracting python-3.14.10-hcd007b5_100_cp314.conda\n"}
+,{"stream_name":"stdout","time":378.36802066,"data":"Extracting libarchive-3.8.11-gpl_h3152399_100.conda\n"}
+,{"stream_name":"stdout","time":378.368049011,"data":"Extracting tomli-2.5.0-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.36806027,"data":"Extracting tomli-w-1.2.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.368062755,"data":"Extracting libmamba-2.9.0-py314h6ba947b_3.conda\n"}
+,{"stream_name":"stdout","time":378.368065049,"data":"Extracting menuinst-2.5.2-pyhba3e0a1_4.conda\n"}
+,{"stream_name":"stdout","time":378.368067263,"data":"Extracting archspec-0.2.6-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.36806942,"data":"Extracting backports.zstd-1.8.0-py314h723298c_1.conda\n"}
+,{"stream_name":"stdout","time":378.368071613,"data":"Extracting boltons-26.2.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.368074176,"data":"Extracting brotli-python-1.2.1-py314hcd2bdb6_0.conda\n"}
+,{"stream_name":"stdout","time":378.368090385,"data":"Extracting cached_property-2.0.1-pyhcf101f3_0.conda\n"}
+,{"stream_name":"stdout","time":378.368094573,"data":"Extracting certifi-2026.10.23-pyhd8ed1ab_3.conda\n"}
+,{"stream_name":"stdout","time":378.368098458,"data":"Extracting colorama-0.4.6-pyhd8ed1ab_1.conda\n"}
+,{"stream_name":"stdout","time":378.368102611,"data":"Extracting cpython-3.14.10-py314hd8ed1ab_100.conda\n"}
+,{"stream_name":"stdout","time":378.368105845,"data":"Extracting distro-1.9.0-pyhd8ed1ab_1.conda\n"}
+,{"stream_name":"stdout","time":378.368111862,"data":"Extracting frozendict-2.5.0-pyhb5810a6_0.conda\n"}
+,{"stream_name":"stdout","time":378.368115726,"data":"Extracting hpack-4.2.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.368119055,"data":"Extracting hyperframe-6.1.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.36812231,"data":"Extracting idna-3.20-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.368125532,"data":"Extracting libmamba-spdlog-2.9.0-h340cb06_3.conda\n"}
+,{"stream_name":"stdout","time":378.368128787,"data":"Extracting mamba-2.9.0-h323ee07_3.conda\n"}
+,{"stream_name":"stdout","time":378.368132071,"data":"Extracting markupsafe-3.0.4-py314h93e9acf_4.conda\n"}
+,{"stream_name":"stdout","time":378.368135272,"data":"Extracting msgpack-python-1.2.4-py314h5383ef5_0.conda\n"}
+,{"stream_name":"stdout","time":378.368138558,"data":"Extracting packaging-26.3-pyhc364b38_0.conda\n"}
+,{"stream_name":"stdout","time":378.368147225,"data":"Extracting pip-26.2.2-pyh145f28c_2.conda\n"}
+,{"stream_name":"stdout","time":378.570556159,"data":"Extracting platformdirs-4.14.5-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.570584507,"data":"Extracting pluggy-1.7.0-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.570588108,"data":"Extracting pycosat-0.6.6-py314h89acca1_6.conda\n"}
+,{"stream_name":"stdout","time":378.570620897,"data":"Extracting pyproject_hooks-1.3.3-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.570625534,"data":"Extracting pysocks-1.7.1-pyha55dd90_7.conda\n"}
+,{"stream_name":"stdout","time":378.570630233,"data":"Extracting python-installer-1.1.0-pyhe730653_0.conda\n"}
+,{"stream_name":"stdout","time":378.570634753,"data":"Extracting ruamel.yaml.clib-0.2.15-py314hfe1a184_5.conda\n"}
+,{"stream_name":"stdout","time":378.570639262,"data":"Extracting setuptools-84.2.1-pyhe730653_0.conda\n"}
+,{"stream_name":"stdout","time":378.570644213,"data":"Extracting tqdm-4.70.1-pyhfa0c392_0.conda\n"}
+,{"stream_name":"stdout","time":378.570648116,"data":"Extracting truststore-0.10.5-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.57065201,"data":"Extracting typing_extensions-4.16.0-pyhcf101f3_0.conda\n"}
+,{"stream_name":"stdout","time":378.570655751,"data":"Extracting zipp-4.1.2-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.570659587,"data":"Extracting anyio-4.16.0-pyh5ded981_1.conda\n"}
+,{"stream_name":"stdout","time":378.570672636,"data":"Extracting cached-property-2.0.1-pyhcf101f3_0.conda\n"}
+,{"stream_name":"stdout","time":378.570676777,"data":"Extracting conda-package-streaming-0.13.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.570680676,"data":"Extracting h11-0.16.0-pyhcf101f3_1.conda\n"}
+,{"stream_name":"stdout","time":378.570684513,"data":"Extracting h2-4.4.1-pyhcf101f3_0.conda\n"}
+,{"stream_name":"stdout","time":378.570688412,"data":"Extracting importlib-metadata-10.0.0-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.570699486,"data":"Extracting jinja2-3.1.6-pyhcf101f3_1.conda\n"}
+,{"stream_name":"stdout","time":378.570702527,"data":"Extracting libmambapy-2.9.0-py314h6226ee1_3.conda\n"}
+,{"stream_name":"stdout","time":378.570705174,"data":"Extracting python-gil-3.14.10-h4df99d1_100.conda\n"}
+,{"stream_name":"stdout","time":378.570707739,"data":"Extracting ruamel.yaml-0.19.1-pyhcf101f3_0.conda\n"}
+,{"stream_name":"stdout","time":378.570710285,"data":"Extracting typing-extensions-4.16.0-h69aa097_0.conda\n"}
+,{"stream_name":"stdout","time":378.57071287,"data":"Extracting typing-inspection-0.4.5-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.570715527,"data":"Extracting _python_abi3_support-1.0-hd8ed1ab_3.conda\n"}
+,{"stream_name":"stdout","time":378.570718095,"data":"Extracting annotated-types-0.8.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.570720649,"data":"Extracting conda-libmamba-solver-26.10.0-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.570723233,"data":"Extracting httpcore2-2.16.0-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.570725855,"data":"Extracting pydantic-core-2.50.4-py314h7e8cd81_0.conda\n"}
+,{"stream_name":"stdout","time":378.570728424,"data":"Extracting python-build-1.6.1-pyhc364b38_0.conda\n"}
+,{"stream_name":"stdout","time":378.570730976,"data":"Extracting urllib3-2.8.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.570733525,"data":"Extracting charset-normalizer-3.5.2-h1114479_0.conda\n"}
+,{"stream_name":"stdout","time":378.570736078,"data":"Extracting httpx2-2.16.0-pyh4fe4dc5_0.conda\n"}
+,{"stream_name":"stdout","time":378.570738959,"data":"Extracting py-rattler-0.28.1-py311hc91d8b8_0.conda\n"}
+,{"stream_name":"stdout","time":378.831173913,"data":"Extracting pydantic-2.14.3-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.83119912,"data":"Extracting requests-2.34.2-pyhcf101f3_0.conda\n"}
+,{"stream_name":"stdout","time":378.83120343,"data":"Extracting conda-package-handling-2.6.0-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.831206884,"data":"Extracting unearth-0.19.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.831210325,"data":"Extracting conda-index-0.13.0-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.831213645,"data":"Extracting conda-pypi-0.13.0-pyh5ded981_1.conda\n"}
+,{"stream_name":"stdout","time":378.831217028,"data":"Extracting conda-lockfiles-0.2.2-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.831224377,"data":"Extracting conda-rattler-solver-26.10.2-pyh5ded981_0.conda\n"}
+,{"stream_name":"stdout","time":378.831226895,"data":"Extracting conda-26.9.4-py314h9e666f3_0.conda\n"}
+,{"stream_name":"stdout","time":378.831229085,"data":"Extracting conda-self-0.3.0-pyhd8ed1ab_0.conda\n"}
+,{"stream_name":"stdout","time":378.83123138,"data":"\n"}
+,{"stream_name":"stdout","time":378.831233472,"data":"Installing base environment...\n"}
+,{"stream_name":"stdout","time":378.831235745,"data":"\n"}
+,{"stream_name":"stdout","time":378.831237814,"data":"Transaction\n"}
+,{"stream_name":"stdout","time":378.831247384,"data":"\n"}
+,{"stream_name":"stdout","time":378.831249635,"data":"  Prefix: /tmp/miniforge\n"}
+,{"stream_name":"stdout","time":378.831251796,"data":"\n"}
+,{"stream_name":"stdout","time":378.831253849,"data":"  Updating specs:\n"}
+,{"stream_name":"stdout","time":378.831256381,"data":"\n"}
+,{"stream_name":"stdout","time":378.831258446,"data":"   - ca-certificates==2026.10.23=hbd8a1cb_0\n"}
+,{"stream_name":"stdout","time":378.831260659,"data":"   - libgomp==16.2.0=he0feb66_7\n"}
+,{"stream_name":"stdout","time":378.83126284,"data":"   - libzlib==1.3.2=h25fd6f3_3\n"}
+,{"stream_name":"stdout","time":378.831265089,"data":"   - nlohmann_json-abi==3.12.0=h0f90c79_2\n"}
+,{"stream_name":"stdout","time":378.831267294,"data":"   - pybind11-abi==11=hc364b38_1\n"}
+,{"stream_name":"stdout","time":378.831269453,"data":"   - python_abi==3.14=9_cp314\n"}
+,{"stream_name":"stdout","time":378.831271592,"data":"   - tzdata==2026e=h5d301ff_0\n"}
+,{"stream_name":"stdout","time":378.831273807,"data":"   - _openmp_mutex==4.5=20_gnu\n"}
+,{"stream_name":"stdout","time":378.83127596,"data":"   - zstd==1.5.7=hb78ec9c_7\n"}
+,{"stream_name":"stdout","time":378.831278195,"data":"   - ld_impl_linux-64==2.46.1=default_hbd61a6d_103\n"}
+,{"stream_name":"stdout","time":378.831280409,"data":"   - libgcc==16.2.0=ha9f2e26_7\n"}
+,{"stream_name":"stdout","time":378.831282552,"data":"   - bzip2==1.0.8=hda65f42_10\n"}
+,{"stream_name":"stdout","time":378.831284702,"data":"   - c-ares==1.34.9=hebe6cf0_0\n"}
+,{"stream_name":"stdout","time":378.831286947,"data":"   - keyutils==1.6.3=h7cc23a3_1\n"}
+,{"stream_name":"stdout","time":378.8312891,"data":"   - libev==4.33=h280c20c_3\n"}
+,{"stream_name":"stdout","time":378.831291338,"data":"   - libexpat==2.9.0=hd2095e1_0\n"}
+,{"stream_name":"stdout","time":378.831293499,"data":"   - libffi==3.7.0=h81df57d_1\n"}
+,{"stream_name":"stdout","time":378.831295643,"data":"   - libiconv==1.18=h0cb94f2_3\n"}
+,{"stream_name":"stdout","time":378.831297783,"data":"   - liblzma==5.8.3=hb03c661_1\n"}
+,{"stream_name":"stdout","time":378.831299923,"data":"   - libmpdec==4.0.0=hb03c661_2\n"}
+,{"stream_name":"stdout","time":378.831302085,"data":"   - libpython==3.14.10=hd51c5da_100_cp314\n"}
+,{"stream_name":"stdout","time":378.831304282,"data":"   - libstdcxx==16.2.0=h934c35e_7\n"}
+,{"stream_name":"stdout","time":378.831306454,"data":"   - libuuid==2.42.4=hcfc3c73_1\n"}
+,{"stream_name":"stdout","time":378.831308594,"data":"   - lzo==2.10=hebe6cf0_1003\n"}
+,{"stream_name":"stdout","time":378.831310743,"data":"   - ncurses==6.6=hdb14827_1\n"}
+,{"stream_name":"stdout","time":378.831312903,"data":"   - openssl==3.6.5=h781a0a9_0\n"}
+,{"stream_name":"stdout","time":378.83131507,"data":"   - reproc==14.2.8.post0=hee9eb32_0\n"}
+,{"stream_name":"stdout","time":378.831317276,"data":"   - tk==8.6.13=noxft_h1df4ec4_4\n"}
+,{"stream_name":"stdout","time":378.83134835,"data":"   - cpp-expected==1.3.1=h171cf75_1\n"}
+,{"stream_name":"stdout","time":378.831352875,"data":"   - fmt==12.1.0=h76c4fd7_1\n"}
+,{"stream_name":"stdout","time":378.831356068,"data":"   - icu==78.3=py310h44b86e0_2\n"}
+,{"stream_name":"stdout","time":378.831359274,"data":"   - libedit==3.1.20260512=pl5321h373387f_0\n"}
+,{"stream_name":"stdout","time":378.831362627,"data":"   - libmsgpack-c==6.1.0=h54a6638_7\n"}
+,{"stream_name":"stdout","time":378.831365871,"data":"   - libnghttp2==1.71.0=hc5e5977_0\n"}
+,{"stream_name":"stdout","time":378.83136909,"data":"   - libsolv==0.7.41=h72ddc62_0\n"}
+,{"stream_name":"stdout","time":378.831372303,"data":"   - libssh2==1.11.1=h6154650_1\n"}
+,{"stream_name":"stdout","time":378.831379242,"data":"   - lz4-c==1.10.0=hee9eb32_2\n"}
+,{"stream_name":"stdout","time":378.831382509,"data":"   - readline==8.3=hd6e31c0_1\n"}
+,{"stream_name":"stdout","time":378.831385675,"data":"   - reproc-cpp==14.2.8.post0=h1c70be6_0\n"}
+,{"stream_name":"stdout","time":378.831388922,"data":"   - simdjson==5.0.6=h4dbf13b_0\n"}
+,{"stream_name":"stdout","time":378.831392132,"data":"   - yaml-cpp==0.8.0=h54a6638_1\n"}
+,{"stream_name":"stdout","time":378.8314013,"data":"   - krb5==1.22.2=hbc21106_2\n"}
+,{"stream_name":"stdout","time":378.831403856,"data":"   - libpsl==0.23.1=hd9e3e90_1\n"}
+,{"stream_name":"stdout","time":378.831407405,"data":"   - libsqlite==3.54.1=h13e7031_0\n"}
+,{"stream_name":"stdout","time":378.831409691,"data":"   - libxml2-16==2.15.4=hf3af7cc_1\n"}
+,{"stream_name":"stdout","time":378.831411879,"data":"   - spdlog==1.17.0=hb6aa676_2\n"}
+,{"stream_name":"stdout","time":378.83141414,"data":"   - libcurl==8.23.0=ha042cf0_0\n"}
+,{"stream_name":"stdout","time":378.8314163,"data":"   - libxml2==2.15.4=h7df9aa5_1\n"}
+,{"stream_name":"stdout","time":378.831418491,"data":"   - python==3.14.10=hcd007b5_100_cp314\n"}
+,{"stream_name":"stdout","time":378.83142068,"data":"   - libarchive==3.8.11=gpl_h3152399_100\n"}
+,{"stream_name":"stdout","time":378.83142295,"data":"   - tomli==2.5.0=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831425156,"data":"   - tomli-w==1.2.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831427514,"data":"   - libmamba==2.9.0=py314h6ba947b_3\n"}
+,{"stream_name":"stdout","time":378.831429777,"data":"   - menuinst==2.5.2=pyhba3e0a1_4\n"}
+,{"stream_name":"stdout","time":378.831432019,"data":"   - archspec==0.2.6=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831434197,"data":"   - backports.zstd==1.8.0=py314h723298c_1\n"}
+,{"stream_name":"stdout","time":378.831436387,"data":"   - boltons==26.2.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831438546,"data":"   - brotli-python==1.2.1=py314hcd2bdb6_0\n"}
+,{"stream_name":"stdout","time":378.831440758,"data":"   - cached_property==2.0.1=pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":378.831442932,"data":"   - certifi==2026.10.23=pyhd8ed1ab_3\n"}
+,{"stream_name":"stdout","time":378.831445113,"data":"   - colorama==0.4.6=pyhd8ed1ab_1\n"}
+,{"stream_name":"stdout","time":378.831447293,"data":"   - cpython==3.14.10=py314hd8ed1ab_100\n"}
+,{"stream_name":"stdout","time":378.831449507,"data":"   - distro==1.9.0=pyhd8ed1ab_1\n"}
+,{"stream_name":"stdout","time":378.831451683,"data":"   - frozendict==2.5.0=pyhb5810a6_0\n"}
+,{"stream_name":"stdout","time":378.83145388,"data":"   - hpack==4.2.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831456032,"data":"   - hyperframe==6.1.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831458232,"data":"   - idna==3.20=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831460378,"data":"   - libmamba-spdlog==2.9.0=h340cb06_3\n"}
+,{"stream_name":"stdout","time":378.831462581,"data":"   - mamba==2.9.0=h323ee07_3\n"}
+,{"stream_name":"stdout","time":378.831464763,"data":"   - markupsafe==3.0.4=py314h93e9acf_4\n"}
+,{"stream_name":"stdout","time":378.831466935,"data":"   - msgpack-python==1.2.4=py314h5383ef5_0\n"}
+,{"stream_name":"stdout","time":378.83146914,"data":"   - packaging==26.3=pyhc364b38_0\n"}
+,{"stream_name":"stdout","time":378.831471316,"data":"   - pip==26.2.2=pyh145f28c_2\n"}
+,{"stream_name":"stdout","time":378.831473473,"data":"   - platformdirs==4.14.5=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831475635,"data":"   - pluggy==1.7.0=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831480125,"data":"   - pycosat==0.6.6=py314h89acca1_6\n"}
+,{"stream_name":"stdout","time":378.831482357,"data":"   - pyproject_hooks==1.3.3=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.83148451,"data":"   - pysocks==1.7.1=pyha55dd90_7\n"}
+,{"stream_name":"stdout","time":378.831486642,"data":"   - python-installer==1.1.0=pyhe730653_0\n"}
+,{"stream_name":"stdout","time":378.83148882,"data":"   - ruamel.yaml.clib==0.2.15=py314hfe1a184_5\n"}
+,{"stream_name":"stdout","time":378.831491003,"data":"   - setuptools==84.2.1=pyhe730653_0\n"}
+,{"stream_name":"stdout","time":378.83149317,"data":"   - tqdm==4.70.1=pyhfa0c392_0\n"}
+,{"stream_name":"stdout","time":378.831495308,"data":"   - truststore==0.10.5=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831497453,"data":"   - typing_extensions==4.16.0=pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":378.83149963,"data":"   - zipp==4.1.2=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.83150186,"data":"   - anyio==4.16.0=pyh5ded981_1\n"}
+,{"stream_name":"stdout","time":378.831504019,"data":"   - cached-property==2.0.1=pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":378.831506168,"data":"   - conda-package-streaming==0.13.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831508374,"data":"   - h11==0.16.0=pyhcf101f3_1\n"}
+,{"stream_name":"stdout","time":378.83151052,"data":"   - h2==4.4.1=pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":378.831512647,"data":"   - importlib-metadata==10.0.0=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831514817,"data":"   - jinja2==3.1.6=pyhcf101f3_1\n"}
+,{"stream_name":"stdout","time":378.831516935,"data":"   - libmambapy==2.9.0=py314h6226ee1_3\n"}
+,{"stream_name":"stdout","time":378.831519242,"data":"   - python-gil==3.14.10=h4df99d1_100\n"}
+,{"stream_name":"stdout","time":378.831521387,"data":"   - ruamel.yaml==0.19.1=pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":378.831523555,"data":"   - typing-extensions==4.16.0=h69aa097_0\n"}
+,{"stream_name":"stdout","time":378.831525721,"data":"   - typing-inspection==0.4.5=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831527878,"data":"   - _python_abi3_support==1.0=hd8ed1ab_3\n"}
+,{"stream_name":"stdout","time":378.831530027,"data":"   - annotated-types==0.8.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.83153246,"data":"   - conda-libmamba-solver==26.10.0=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831534691,"data":"   - httpcore2==2.16.0=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831536817,"data":"   - pydantic-core==2.50.4=py314h7e8cd81_0\n"}
+,{"stream_name":"stdout","time":378.831538988,"data":"   - python-build==1.6.1=pyhc364b38_0\n"}
+,{"stream_name":"stdout","time":378.831541138,"data":"   - urllib3==2.8.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831543262,"data":"   - charset-normalizer==3.5.2=h1114479_0\n"}
+,{"stream_name":"stdout","time":378.831545475,"data":"   - httpx2==2.16.0=pyh4fe4dc5_0\n"}
+,{"stream_name":"stdout","time":378.83154759,"data":"   - py-rattler==0.28.1=py311hc91d8b8_0\n"}
+,{"stream_name":"stdout","time":378.831549728,"data":"   - pydantic==2.14.3=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831551885,"data":"   - requests==2.34.2=pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":378.831554012,"data":"   - conda-package-handling==2.6.0=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831556217,"data":"   - unearth==0.19.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831558387,"data":"   - conda-index==0.13.0=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831560534,"data":"   - conda-pypi==0.13.0=pyh5ded981_1\n"}
+,{"stream_name":"stdout","time":378.831564519,"data":"   - conda-lockfiles==0.2.2=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831566778,"data":"   - conda-rattler-solver==26.10.2=pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":378.831568943,"data":"   - conda==26.9.4=py314h9e666f3_0\n"}
+,{"stream_name":"stdout","time":378.831571083,"data":"   - conda-self==0.3.0=pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":378.831573247,"data":"\n"}
+,{"stream_name":"stdout","time":378.831575317,"data":"\n"}
+,{"stream_name":"stdout","time":378.831577427,"data":"  Package                         Version  Build                 Channel         Size\n"}
+,{"stream_name":"stdout","time":378.831580293,"data":"───────────────────────────────────────────────────────────────────────────────────────\n"}
+,{"stream_name":"stdout","time":378.831584573,"data":"  Install:\n"}
+,{"stream_name":"stdout","time":378.831586695,"data":"───────────────────────────────────────────────────────────────────────────────────────\n"}
+,{"stream_name":"stdout","time":378.83158939,"data":"\n"}
+,{"stream_name":"stdout","time":378.831591496,"data":"  + _openmp_mutex                     4.5  20_gnu                conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831593778,"data":"  + _python_abi3_support              1.0  hd8ed1ab_3            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83159604,"data":"  + annotated-types                 0.8.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831598373,"data":"  + anyio                          4.16.0  pyh5ded981_1          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831600661,"data":"  + archspec                        0.2.6  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831602875,"data":"  + backports.zstd                  1.8.0  py314h723298c_1       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831605098,"data":"  + boltons                        26.2.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83160731,"data":"  + brotli-python                   1.2.1  py314hcd2bdb6_0       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831609976,"data":"  + bzip2                           1.0.8  hda65f42_10           conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831612239,"data":"  + c-ares                         1.34.9  hebe6cf0_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831614677,"data":"  + ca-certificates            2026.10.23  hbd8a1cb_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831616898,"data":"  + cached-property                 2.0.1  pyhcf101f3_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831619185,"data":"  + cached_property                 2.0.1  pyhcf101f3_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831621378,"data":"  + certifi                    2026.10.23  pyhd8ed1ab_3          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831623581,"data":"  + charset-normalizer              3.5.2  h1114479_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831625794,"data":"  + colorama                        0.4.6  pyhd8ed1ab_1          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831629876,"data":"  + conda                          26.9.4  py314h9e666f3_0       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831632182,"data":"  + conda-index                    0.13.0  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831634393,"data":"  + conda-libmamba-solver         26.10.0  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831636622,"data":"  + conda-lockfiles                 0.2.2  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831638847,"data":"  + conda-package-handling          2.6.0  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831641061,"data":"  + conda-package-streaming        0.13.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831643275,"data":"  + conda-pypi                     0.13.0  pyh5ded981_1          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831645491,"data":"  + conda-rattler-solver          26.10.2  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.8316477,"data":"  + conda-self                      0.3.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831649908,"data":"  + cpp-expected                    1.3.1  h171cf75_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83165211,"data":"  + cpython                       3.14.10  py314hd8ed1ab_100     conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831654337,"data":"  + distro                          1.9.0  pyhd8ed1ab_1          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831656547,"data":"  + fmt                            12.1.0  h76c4fd7_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831658756,"data":"  + frozendict                      2.5.0  pyhb5810a6_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83166095,"data":"  + h11                            0.16.0  pyhcf101f3_1          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83166315,"data":"  + h2                              4.4.1  pyhcf101f3_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831665565,"data":"  + hpack                           4.2.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831667808,"data":"  + httpcore2                      2.16.0  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831670029,"data":"  + httpx2                         2.16.0  pyh4fe4dc5_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831672243,"data":"  + hyperframe                      6.1.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831674453,"data":"  + icu                              78.3  py310h44b86e0_2       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83167666,"data":"  + idna                             3.20  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831678869,"data":"  + importlib-metadata             10.0.0  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831681078,"data":"  + jinja2                          3.1.6  pyhcf101f3_1          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831683287,"data":"  + keyutils                        1.6.3  h7cc23a3_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831685517,"data":"  + krb5                           1.22.2  hbc21106_2            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831687732,"data":"  + ld_impl_linux-64               2.46.1  default_hbd61a6d_103  conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831692102,"data":"  + libarchive                     3.8.11  gpl_h3152399_100      conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831694408,"data":"  + libcurl                        8.23.0  ha042cf0_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831696617,"data":"  + libedit                  3.1.20260512  pl5321h373387f_0      conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831698827,"data":"  + libev                            4.33  h280c20c_3            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831701041,"data":"  + libexpat                        2.9.0  hd2095e1_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831703247,"data":"  + libffi                          3.7.0  h81df57d_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831705461,"data":"  + libgcc                         16.2.0  ha9f2e26_7            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831707663,"data":"  + libgomp                        16.2.0  he0feb66_7            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831710005,"data":"  + libiconv                         1.18  h0cb94f2_3            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831712227,"data":"  + liblzma                         5.8.3  hb03c661_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831714442,"data":"  + libmamba                        2.9.0  py314h6ba947b_3       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831716662,"data":"  + libmamba-spdlog                 2.9.0  h340cb06_3            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.8317189,"data":"  + libmambapy                      2.9.0  py314h6226ee1_3       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831721251,"data":"  + libmpdec                        4.0.0  hb03c661_2            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831723467,"data":"  + libmsgpack-c                    6.1.0  h54a6638_7            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83172567,"data":"  + libnghttp2                     1.71.0  hc5e5977_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83172787,"data":"  + libpsl                         0.23.1  hd9e3e90_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831730068,"data":"  + libpython                     3.14.10  hd51c5da_100_cp314    conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83173227,"data":"  + libsolv                        0.7.41  h72ddc62_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83173447,"data":"  + libsqlite                      3.54.1  h13e7031_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831736664,"data":"  + libssh2                        1.11.1  h6154650_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831738867,"data":"  + libstdcxx                      16.2.0  h934c35e_7            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831741068,"data":"  + libuuid                        2.42.4  hcfc3c73_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831743268,"data":"  + libxml2                        2.15.4  h7df9aa5_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831745471,"data":"  + libxml2-16                     2.15.4  hf3af7cc_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831747703,"data":"  + libzlib                         1.3.2  h25fd6f3_3            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831751622,"data":"  + lz4-c                          1.10.0  hee9eb32_2            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831753893,"data":"  + lzo                              2.10  hebe6cf0_1003         conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831756099,"data":"  + mamba                           2.9.0  h323ee07_3            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831758295,"data":"  + markupsafe                      3.0.4  py314h93e9acf_4       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831760503,"data":"  + menuinst                        2.5.2  pyhba3e0a1_4          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831762711,"data":"  + msgpack-python                  1.2.4  py314h5383ef5_0       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831764917,"data":"  + ncurses                           6.6  hdb14827_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831767123,"data":"  + nlohmann_json-abi              3.12.0  h0f90c79_2            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831769337,"data":"  + openssl                         3.6.5  h781a0a9_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831771538,"data":"  + packaging                        26.3  pyhc364b38_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831773748,"data":"  + pip                            26.2.2  pyh145f28c_2          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831776917,"data":"  + platformdirs                   4.14.5  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831779286,"data":"  + pluggy                          1.7.0  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831781616,"data":"  + py-rattler                     0.28.1  py311hc91d8b8_0       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831783912,"data":"  + pybind11-abi                       11  hc364b38_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831786136,"data":"  + pycosat                         0.6.6  py314h89acca1_6       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831788343,"data":"  + pydantic                       2.14.3  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831790616,"data":"  + pydantic-core                  2.50.4  py314h7e8cd81_0       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831793012,"data":"  + pyproject_hooks                 1.3.3  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831795333,"data":"  + pysocks                         1.7.1  pyha55dd90_7          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831797613,"data":"  + python                        3.14.10  hcd007b5_100_cp314    conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831799815,"data":"  + python-build                    1.6.1  pyhc364b38_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831802013,"data":"  + python-gil                    3.14.10  h4df99d1_100          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83180432,"data":"  + python-installer                1.1.0  pyhe730653_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831806522,"data":"  + python_abi                       3.14  9_cp314               conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831808753,"data":"  + readline                          8.3  hd6e31c0_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831812771,"data":"  + reproc                   14.2.8.post0  hee9eb32_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83181505,"data":"  + reproc-cpp               14.2.8.post0  h1c70be6_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831817271,"data":"  + requests                       2.34.2  pyhcf101f3_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831819602,"data":"  + ruamel.yaml                    0.19.1  pyhcf101f3_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831822383,"data":"  + ruamel.yaml.clib               0.2.15  py314hfe1a184_5       conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831824605,"data":"  + setuptools                     84.2.1  pyhe730653_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831826806,"data":"  + simdjson                        5.0.6  h4dbf13b_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831829217,"data":"  + spdlog                         1.17.0  hb6aa676_2            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831831867,"data":"  + tk                             8.6.13  noxft_h1df4ec4_4      conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831834128,"data":"  + tomli                           2.5.0  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831836322,"data":"  + tomli-w                         1.2.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831838547,"data":"  + tqdm                           4.70.1  pyhfa0c392_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83184074,"data":"  + truststore                     0.10.5  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83184295,"data":"  + typing-extensions              4.16.0  h69aa097_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831845158,"data":"  + typing-inspection               0.4.5  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.83184736,"data":"  + typing_extensions              4.16.0  pyhcf101f3_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831849558,"data":"  + tzdata                          2026e  h5d301ff_0            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831851768,"data":"  + unearth                        0.19.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831853963,"data":"  + urllib3                         2.8.0  pyhd8ed1ab_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831856168,"data":"  + yaml-cpp                        0.8.0  h54a6638_1            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831858369,"data":"  + zipp                            4.1.2  pyh5ded981_0          conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831860582,"data":"  + zstd                            1.5.7  hb78ec9c_7            conda-forge         \n"}
+,{"stream_name":"stdout","time":378.831862815,"data":"\n"}
+,{"stream_name":"stdout","time":378.831864941,"data":"  Summary:\n"}
+,{"stream_name":"stdout","time":378.831867048,"data":"\n"}
+,{"stream_name":"stdout","time":378.831869125,"data":"  Install: 117 packages\n"}
+,{"stream_name":"stdout","time":378.831871234,"data":"\n"}
+,{"stream_name":"stdout","time":378.831873275,"data":"  Total download: 0 B\n"}
+,{"stream_name":"stdout","time":378.831875372,"data":"\n"}
+,{"stream_name":"stdout","time":378.831882035,"data":"───────────────────────────────────────────────────────────────────────────────────────\n"}
+,{"stream_name":"stdout","time":378.831887014,"data":"\n"}
+,{"stream_name":"stdout","time":378.831889133,"data":"\n"}
+,{"stream_name":"stdout","time":378.83189124,"data":"warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.\n"}
+,{"stream_name":"stdout","time":378.831893675,"data":"\n"}
+,{"stream_name":"stdout","time":378.831895715,"data":"Transaction starting\n"}
+,{"stream_name":"stdout","time":378.831898029,"data":"Linking ca-certificates-2026.10.23-hbd8a1cb_0\n"}
+,{"stream_name":"stdout","time":378.831900229,"data":"Linking libgomp-16.2.0-he0feb66_7\n"}
+,{"stream_name":"stdout","time":378.831902403,"data":"Linking libzlib-1.3.2-h25fd6f3_3\n"}
+,{"stream_name":"stdout","time":378.831904563,"data":"Linking nlohmann_json-abi-3.12.0-h0f90c79_2\n"}
+,{"stream_name":"stdout","time":378.831906725,"data":"Linking pybind11-abi-11-hc364b38_1\n"}
+,{"stream_name":"stdout","time":378.831908898,"data":"Linking python_abi-3.14-9_cp314\n"}
+,{"stream_name":"stdout","time":378.831911076,"data":"Linking tzdata-2026e-h5d301ff_0\n"}
+,{"stream_name":"stdout","time":379.030495506,"data":"Linking _openmp_mutex-4.5-20_gnu\n"}
+,{"stream_name":"stdout","time":379.03052149,"data":"Linking zstd-1.5.7-hb78ec9c_7\n"}
+,{"stream_name":"stdout","time":379.030529753,"data":"Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_103\n"}
+,{"stream_name":"stdout","time":379.030533408,"data":"Linking libgcc-16.2.0-ha9f2e26_7\n"}
+,{"stream_name":"stdout","time":379.030536747,"data":"Linking bzip2-1.0.8-hda65f42_10\n"}
+,{"stream_name":"stdout","time":379.030540212,"data":"Linking c-ares-1.34.9-hebe6cf0_0\n"}
+,{"stream_name":"stdout","time":379.030560431,"data":"Linking keyutils-1.6.3-h7cc23a3_1\n"}
+,{"stream_name":"stdout","time":379.030564521,"data":"Linking libev-4.33-h280c20c_3\n"}
+,{"stream_name":"stdout","time":379.03056847,"data":"Linking libexpat-2.9.0-hd2095e1_0\n"}
+,{"stream_name":"stdout","time":379.030572205,"data":"Linking libffi-3.7.0-h81df57d_1\n"}
+,{"stream_name":"stdout","time":379.03057611,"data":"Linking libiconv-1.18-h0cb94f2_3\n"}
+,{"stream_name":"stdout","time":379.030579865,"data":"Linking liblzma-5.8.3-hb03c661_1\n"}
+,{"stream_name":"stdout","time":379.030583475,"data":"Linking libmpdec-4.0.0-hb03c661_2\n"}
+,{"stream_name":"stdout","time":379.030586673,"data":"Linking libpython-3.14.10-hd51c5da_100_cp314\n"}
+,{"stream_name":"stdout","time":379.030589932,"data":"Linking libstdcxx-16.2.0-h934c35e_7\n"}
+,{"stream_name":"stdout","time":379.030593128,"data":"Linking libuuid-2.42.4-hcfc3c73_1\n"}
+,{"stream_name":"stdout","time":379.030596363,"data":"Linking lzo-2.10-hebe6cf0_1003\n"}
+,{"stream_name":"stdout","time":379.231874158,"data":"Linking ncurses-6.6-hdb14827_1\n"}
+,{"stream_name":"stdout","time":380.37726485,"data":"Linking openssl-3.6.5-h781a0a9_0\n"}
+,{"stream_name":"stdout","time":380.377297646,"data":"Linking reproc-14.2.8.post0-hee9eb32_0\n"}
+,{"stream_name":"stdout","time":380.377301032,"data":"Linking tk-8.6.13-noxft_h1df4ec4_4\n"}
+,{"stream_name":"stdout","time":380.377303414,"data":"Linking cpp-expected-1.3.1-h171cf75_1\n"}
+,{"stream_name":"stdout","time":380.377305704,"data":"Linking fmt-12.1.0-h76c4fd7_1\n"}
+,{"stream_name":"stdout","time":380.377308121,"data":"Linking icu-78.3-py310h44b86e0_2\n"}
+,{"stream_name":"stdout","time":380.377310365,"data":"Linking libedit-3.1.20260512-pl5321h373387f_0\n"}
+,{"stream_name":"stdout","time":380.377351412,"data":"Linking libmsgpack-c-6.1.0-h54a6638_7\n"}
+,{"stream_name":"stdout","time":380.377358667,"data":"Linking libnghttp2-1.71.0-hc5e5977_0\n"}
+,{"stream_name":"stdout","time":380.377362493,"data":"Linking libsolv-0.7.41-h72ddc62_0\n"}
+,{"stream_name":"stdout","time":380.377365673,"data":"Linking libssh2-1.11.1-h6154650_1\n"}
+,{"stream_name":"stdout","time":380.377368946,"data":"Linking lz4-c-1.10.0-hee9eb32_2\n"}
+,{"stream_name":"stdout","time":380.377372181,"data":"Linking readline-8.3-hd6e31c0_1\n"}
+,{"stream_name":"stdout","time":380.377375372,"data":"Linking reproc-cpp-14.2.8.post0-h1c70be6_0\n"}
+,{"stream_name":"stdout","time":380.377378674,"data":"Linking simdjson-5.0.6-h4dbf13b_0\n"}
+,{"stream_name":"stdout","time":380.377381921,"data":"Linking yaml-cpp-0.8.0-h54a6638_1\n"}
+,{"stream_name":"stdout","time":380.377385144,"data":"Linking krb5-1.22.2-hbc21106_2\n"}
+,{"stream_name":"stdout","time":380.377396572,"data":"Linking libpsl-0.23.1-hd9e3e90_1\n"}
+,{"stream_name":"stdout","time":380.377398869,"data":"Linking libsqlite-3.54.1-h13e7031_0\n"}
+,{"stream_name":"stdout","time":380.37740104,"data":"Linking libxml2-16-2.15.4-hf3af7cc_1\n"}
+,{"stream_name":"stdout","time":380.377403203,"data":"Linking spdlog-1.17.0-hb6aa676_2\n"}
+,{"stream_name":"stdout","time":380.377405359,"data":"Linking libcurl-8.23.0-ha042cf0_0\n"}
+,{"stream_name":"stdout","time":380.37740761,"data":"Linking libxml2-2.15.4-h7df9aa5_1\n"}
+,{"stream_name":"stdout","time":380.377409801,"data":"Linking python-3.14.10-hcd007b5_100_cp314\n"}
+,{"stream_name":"stdout","time":380.80316177,"data":"Linking libarchive-3.8.11-gpl_h3152399_100\n"}
+,{"stream_name":"stdout","time":380.803307456,"data":"Linking tomli-2.5.0-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":380.803313477,"data":"Linking tomli-w-1.2.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":380.803317386,"data":"Linking libmamba-2.9.0-py314h6ba947b_3\n"}
+,{"stream_name":"stdout","time":380.803436198,"data":"Linking menuinst-2.5.2-pyhba3e0a1_4\n"}
+,{"stream_name":"stdout","time":380.803478612,"data":"Linking archspec-0.2.6-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":380.803482491,"data":"Linking backports.zstd-1.8.0-py314h723298c_1\n"}
+,{"stream_name":"stdout","time":380.803486183,"data":"Linking boltons-26.2.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":380.803489723,"data":"Linking brotli-python-1.2.1-py314hcd2bdb6_0\n"}
+,{"stream_name":"stdout","time":380.803493272,"data":"Linking cached_property-2.0.1-pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":380.803497042,"data":"Linking certifi-2026.10.23-pyhd8ed1ab_3\n"}
+,{"stream_name":"stdout","time":380.803500564,"data":"Linking colorama-0.4.6-pyhd8ed1ab_1\n"}
+,{"stream_name":"stdout","time":380.803504254,"data":"Linking cpython-3.14.10-py314hd8ed1ab_100\n"}
+,{"stream_name":"stdout","time":380.80350818,"data":"Linking distro-1.9.0-pyhd8ed1ab_1\n"}
+,{"stream_name":"stdout","time":380.803511829,"data":"Linking frozendict-2.5.0-pyhb5810a6_0\n"}
+,{"stream_name":"stdout","time":380.803515537,"data":"Linking hpack-4.2.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":380.803519038,"data":"Linking hyperframe-6.1.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":380.803522559,"data":"Linking idna-3.20-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":380.803526212,"data":"Linking libmamba-spdlog-2.9.0-h340cb06_3\n"}
+,{"stream_name":"stdout","time":380.803529835,"data":"Linking mamba-2.9.0-h323ee07_3\n"}
+,{"stream_name":"stdout","time":380.80353352,"data":"Linking markupsafe-3.0.4-py314h93e9acf_4\n"}
+,{"stream_name":"stdout","time":380.803652644,"data":"Linking msgpack-python-1.2.4-py314h5383ef5_0\n"}
+,{"stream_name":"stdout","time":380.80366014,"data":"Linking packaging-26.3-pyhc364b38_0\n"}
+,{"stream_name":"stdout","time":380.803664099,"data":"Linking pip-26.2.2-pyh145f28c_2\n"}
+,{"stream_name":"stdout","time":380.803668061,"data":"Linking platformdirs-4.14.5-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":380.80367192,"data":"Linking pluggy-1.7.0-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":380.803675618,"data":"Linking pycosat-0.6.6-py314h89acca1_6\n"}
+,{"stream_name":"stdout","time":380.803679696,"data":"Linking pyproject_hooks-1.3.3-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":380.803683736,"data":"Linking pysocks-1.7.1-pyha55dd90_7\n"}
+,{"stream_name":"stdout","time":380.803687956,"data":"Linking python-installer-1.1.0-pyhe730653_0\n"}
+,{"stream_name":"stdout","time":380.803692233,"data":"Linking ruamel.yaml.clib-0.2.15-py314hfe1a184_5\n"}
+,{"stream_name":"stdout","time":380.803696172,"data":"Linking setuptools-84.2.1-pyhe730653_0\n"}
+,{"stream_name":"stdout","time":380.80370002,"data":"Linking tqdm-4.70.1-pyhfa0c392_0\n"}
+,{"stream_name":"stdout","time":381.012392507,"data":"Linking truststore-0.10.5-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012418107,"data":"Linking typing_extensions-4.16.0-pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":381.012423717,"data":"Linking zipp-4.1.2-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012428676,"data":"Linking anyio-4.16.0-pyh5ded981_1\n"}
+,{"stream_name":"stdout","time":381.012433075,"data":"Linking cached-property-2.0.1-pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":381.012437128,"data":"Linking conda-package-streaming-0.13.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":381.012441392,"data":"Linking h11-0.16.0-pyhcf101f3_1\n"}
+,{"stream_name":"stdout","time":381.012445651,"data":"Linking h2-4.4.1-pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":381.012449991,"data":"Linking importlib-metadata-10.0.0-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012454096,"data":"Linking jinja2-3.1.6-pyhcf101f3_1\n"}
+,{"stream_name":"stdout","time":381.012459319,"data":"Linking libmambapy-2.9.0-py314h6226ee1_3\n"}
+,{"stream_name":"stdout","time":381.012464023,"data":"Linking python-gil-3.14.10-h4df99d1_100\n"}
+,{"stream_name":"stdout","time":381.012469599,"data":"Linking ruamel.yaml-0.19.1-pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":381.012474186,"data":"Linking typing-extensions-4.16.0-h69aa097_0\n"}
+,{"stream_name":"stdout","time":381.01247871,"data":"Linking typing-inspection-0.4.5-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012483184,"data":"Linking _python_abi3_support-1.0-hd8ed1ab_3\n"}
+,{"stream_name":"stdout","time":381.012487639,"data":"Linking annotated-types-0.8.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":381.01249191,"data":"Linking conda-libmamba-solver-26.10.0-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012496459,"data":"Linking httpcore2-2.16.0-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012501307,"data":"Linking pydantic-core-2.50.4-py314h7e8cd81_0\n"}
+,{"stream_name":"stdout","time":381.012505884,"data":"Linking python-build-1.6.1-pyhc364b38_0\n"}
+,{"stream_name":"stdout","time":381.012510475,"data":"Linking urllib3-2.8.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":381.012514539,"data":"Linking charset-normalizer-3.5.2-h1114479_0\n"}
+,{"stream_name":"stdout","time":381.012519381,"data":"Linking httpx2-2.16.0-pyh4fe4dc5_0\n"}
+,{"stream_name":"stdout","time":381.012523996,"data":"Linking py-rattler-0.28.1-py311hc91d8b8_0\n"}
+,{"stream_name":"stdout","time":381.012537631,"data":"Linking pydantic-2.14.3-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012542388,"data":"Linking requests-2.34.2-pyhcf101f3_0\n"}
+,{"stream_name":"stdout","time":381.012546591,"data":"Linking conda-package-handling-2.6.0-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012551196,"data":"Linking unearth-0.19.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":381.012556029,"data":"Linking conda-index-0.13.0-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.012561045,"data":"Linking conda-pypi-0.13.0-pyh5ded981_1\n"}
+,{"stream_name":"stdout","time":381.21041089,"data":"Linking conda-lockfiles-0.2.2-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":381.210442,"data":"Linking conda-rattler-solver-26.10.2-pyh5ded981_0\n"}
+,{"stream_name":"stdout","time":381.210447637,"data":"Linking conda-26.9.4-py314h9e666f3_0\n"}
+,{"stream_name":"stdout","time":381.210452702,"data":"Linking conda-self-0.3.0-pyhd8ed1ab_0\n"}
+,{"stream_name":"stdout","time":382.863712302,"data":"\n"}
+,{"stream_name":"stdout","time":382.863742442,"data":"Transaction finished\n"}
+,{"stream_name":"stdout","time":382.863745776,"data":"\n"}
+,{"stream_name":"stdout","time":382.863748103,"data":"installation finished.\n"}
+,{"stream_name":"stdout","time":382.863750646,"data":"WARNING:\n"}
+,{"stream_name":"stdout","time":382.863752906,"data":"    You currently have a PYTHONPATH environment variable set. This may cause\n"}
+,{"stream_name":"stdout","time":382.863755746,"data":"    unexpected behavior when running the Python interpreter in Miniforge3.\n"}
+,{"stream_name":"stdout","time":382.863772845,"data":"    For best results, please verify that your PYTHONPATH only points to\n"}
+,{"stream_name":"stdout","time":382.863776922,"data":"    directories of packages that are compatible with the Python interpreter\n"}
+,{"stream_name":"stdout","time":382.863787571,"data":"    in Miniforge3: /tmp/miniforge\n"}
+,{"stream_name":"stdout","time":882.803579144,"data":"20926 |   for (__pyx_t_8 = 0; __pyx_t_8 \u003c __pyx_t_20; __pyx_t_8+=1) {\n"}
+,{"stream_name":"stdout","time":882.803641593,"data":"      |                       ~~~~~~~~~~^~~~~~~~~~~~\n"}
+,{"stream_name":"stdout","time":882.803647566,"data":"20952 |   for (__pyx_t_8 = 0; __pyx_t_8 \u003c __pyx_t_20; __pyx_t_8+=1) {\n"}
+,{"stream_name":"stdout","time":882.803652015,"data":"      |                       ~~~~~~~~~~^~~~~~~~~~~~\n"}
+,{"stream_name":"stdout","time":882.803656491,"data":"creating build/lib.linux-x86_64-cpython-310\n"}
+,{"stream_name":"stdout","time":882.803665078,"data":"g++ -pthread -B /tmp/miniforge/envs/econ/compiler_compat -Wno-unused-result -Wsign-compare -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem /tmp/miniforge/envs/econ/include -fPIC -O2 -isystem /tmp/miniforge/envs/econ/include -pthread -B /tmp/miniforge/envs/econ/compiler_compat -shared build/temp.linux-x86_64-cpython-310/triangle_hash.o -o build/lib.linux-x86_64-cpython-310/triangle_hash.cpython-310-x86_64-linux-gnu.so\n"}
+,{"stream_name":"stdout","time":882.803670963,"data":"copying build/lib.linux-x86_64-cpython-310/triangle_hash.cpython-310-x86_64-linux-gnu.so -\u003e \n"}
+,{"stream_name":"stdout","time":882.80367394,"data":"Compiling voxelize.pyx because it changed.\n"}
+,{"stream_name":"stdout","time":882.803676816,"data":"[1/1] Cythonizing voxelize.pyx\n"}
+,{"stream_name":"stdout","time":882.803679596,"data":"running build_ext\n"}
+,{"stream_name":"stdout","time":882.803682285,"data":"building 'voxelize' extension\n"}
+,{"stream_name":"stdout","time":882.803684964,"data":"creating build/temp.linux-x86_64-cpython-310\n"}
+,{"stream_name":"stdout","time":882.803687719,"data":"gcc -pthread -B /tmp/miniforge/envs/econ/compiler_compat -Wno-unused-result -Wsign-compare -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem /tmp/miniforge/envs/econ/include -fPIC -O2 -isystem /tmp/miniforge/envs/econ/include -fPIC -I/tmp/miniforge/envs/econ/include/python3.10 -c voxelize.c -o build/temp.linux-x86_64-cpython-310/voxelize.o\n"}
+,{"stream_name":"stdout","time":882.803698556,"data":"18732 | static int __pyx_f_8voxelize_test_triangle_aabb(__Pyx_memviewslice __pyx_v_boxcenter, __Pyx_memviewslice __pyx_v_boxhalfsize, __Pyx_memviewslice __pyx_v_triverts) {\n"}
+,{"stream_name":"stdout","time":882.803701684,"data":"      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stdout","time":882.803714626,"data":"creating build/lib.linux-x86_64-cpython-310\n"}
+,{"stream_name":"stdout","time":882.803724506,"data":"gcc -pthread -B /tmp/miniforge/envs/econ/compiler_compat -shared -Wl,--allow-shlib-undefined -Wl,-rpath,/tmp/miniforge/envs/econ/lib -Wl,-rpath-link,/tmp/miniforge/envs/econ/lib -L/tmp/miniforge/envs/econ/lib -Wl,--allow-shlib-undefined -Wl,-rpath,/tmp/miniforge/envs/econ/lib -Wl,-rpath-link,/tmp/miniforge/envs/econ/lib -L/tmp/miniforge/envs/econ/lib build/temp.linux-x86_64-cpython-310/voxelize.o -o build/lib.linux-x86_64-cpython-310/voxelize.cpython-310-x86_64-linux-gnu.so\n"}
+,{"stream_name":"stdout","time":882.803731791,"data":"copying build/lib.linux-x86_64-cpython-310/voxelize.cpython-310-x86_64-linux-gnu.so -\u003e \n"}
+,{"stream_name":"stdout","time":882.803735424,"data":"1.13.0 True 0.7.2\n"}
+,{"stream_name":"stdout","time":882.803738683,"data":"SETUP_DONE\n"}
+,{"stream_name":"stdout","time":882.803741806,"data":"environment ready in 8.6 min\n"}
+,{"stream_name":"stdout","time":931.205479838,"data":"ckpt\n"}
+,{"stream_name":"stdout","time":931.205515368,"data":"HPS\n"}
+,{"stream_name":"stdout","time":931.205519389,"data":"smpl_related\n"}
+,{"stream_name":"stdout","time":931.205522876,"data":"5.5G\t/tmp/ECON/data/\n"}
+,{"stream_name":"stdout","time":931.205540307,"data":"model files ready in 0.8 min\n"}
+,{"stream_name":"stdout","time":953.643208176,"data":"python 3.10.14 numpy 1.23.5 scipy 1.10.1 torch 1.13.0 trimesh 4.12.2 threads 2\n"}
+,{"stream_name":"stdout","time":953.643249129,"data":"faces equal: True (37727, 3) (37727, 3)\n"}
+,{"stream_name":"stdout","time":953.643254476,"data":"max |dY| (m): 0.0004415586590766907 vertex dist max/mean/p99 (m): 0.0005311142354074614 1.756652959836888e-07 1.1237990253381187e-06 vertices \u003e 5e-5 m: 1 of 18920\n"}
+,{"stream_name":"stdout","time":969.241467087,"data":"python 3.10.14 numpy 1.23.5 scipy 1.10.1 torch 1.13.0 trimesh 4.12.2 threads 1\n"}
+,{"stream_name":"stdout","time":969.241499338,"data":"faces equal: True (37727, 3) (37727, 3)\n"}
+,{"stream_name":"stdout","time":969.241504416,"data":"max |dY| (m): 1.2665987014770508e-05 vertex dist max/mean/p99 (m): 1.5732069859900746e-05 1.3639064138756417e-07 1.2016858007360556e-06 vertices \u003e 5e-5 m: 0 of 18920\n"}
+,{"stream_name":"stdout","time":988.873669349,"data":"============================= test session starts ==============================\n"}
+,{"stream_name":"stdout","time":988.873706092,"data":"platform linux -- Python 3.10.14, pytest-8.3.5, pluggy-1.5.0\n"}
+,{"stream_name":"stdout","time":988.873711504,"data":"rootdir: /tmp/repose\n"}
+,{"stream_name":"stdout","time":988.873721327,"data":"plugins: dash-4.2.0, anyio-3.7.1\n"}
+,{"stream_name":"stdout","time":988.873749031,"data":"collected 1 item\n"}
+,{"stream_name":"stdout","time":988.873753311,"data":"\n"}
+,{"stream_name":"stdout","time":988.873757607,"data":"tests/test_speed.py F                                                    [100%]\n"}
+,{"stream_name":"stdout","time":988.873761714,"data":"\n"}
+,{"stream_name":"stdout","time":988.873779372,"data":"=================================== FAILURES ===================================\n"}
+,{"stream_name":"stdout","time":988.87378298,"data":"_____________________ test_default_preset_output_unchanged _____________________\n"}
+,{"stream_name":"stdout","time":988.873786029,"data":"\n"}
+,{"stream_name":"stdout","time":988.873788993,"data":"    @needs_model\n"}
+,{"stream_name":"stdout","time":988.87379212,"data":"    def test_default_preset_output_unchanged():\n"}
+,{"stream_name":"stdout","time":988.873795287,"data":"        \"\"\"Re-posed fixture of the default preset against the output of the plain implementation (max error \u003c 1e-6 m).\"\"\"\n"}
+,{"stream_name":"stdout","time":988.873799257,"data":"        model = B.load_model(MODEL_DIR)\n"}
+,{"stream_name":"stdout","time":988.873802562,"data":"        src = B.forward(model, torch.zeros(10), a_pose(), transl=[0.1, 0.2, 0.3])\n"}
+,{"stream_name":"stdout","time":988.873805945,"data":"        tgt = B.forward(model, torch.zeros(10), target_pose(), transl=[0.0, 0.25, 0.3])\n"}
+,{"stream_name":"stdout","time":988.873809636,"data":"        X = src.verts.numpy().astype(np.float64)\n"}
+,{"stream_name":"stdout","time":988.873812812,"data":"        X = X + 0.01 * vertex_normals(X, src.faces)\n"}
+,{"stream_name":"stdout","time":988.873816047,"data":"        _SOURCE.clear()\n"}
+,{"stream_name":"stdout","time":988.873819416,"data":"        _CACHE.clear()\n"}
+,{"stream_name":"stdout","time":988.873822555,"data":"        Y, F2, _ = repose(X, src.faces, src, tgt, model.lbs_weights.numpy(), PRESETS[\"ours\"])\n"}
+,{"stream_name":"stdout","time":988.873826259,"data":"        ref = np.load(GOLDEN)\n"}
+,{"stream_name":"stdout","time":988.873829746,"data":"        # the BLAS thread count changes the last bits of the sparse solves (up to ~2e-5 m seen), so not bit-exact here\n"}
+,{"stream_name":"stdout","time":988.873833525,"data":"\u003e       assert np.array_equal(F2, ref[\"F\"]) and np.abs(Y - ref[\"Y\"]).max() \u003c 5e-5\n"}
+,{"stream_name":"stdout","time":988.873837222,"data":"E       AssertionError: assert (True and 0.0004415586590766907 \u003c 5e-05)\n"}
+,{"stream_name":"stdout","time":988.873843902,"data":"E        +  where True = \u003cfunction array_equal at 0x78b65d949870\u003e(array([[    3,     1,     0],\\n       [    7,     5,     4],\\n       [   12,    14,    13],\\n       ...,\\n       [18917, 18919, 18918],\\n       [18918, 18919, 18907],\\n       [ 3347,  3348,  3346]]), array([[    3,     1,     0],\\n       [    7,     5,     4],\\n       [   12,    14,    13],\\n       ...,\\n       [18917, 18919, 18918],\\n       [18918, 18919, 18907],\\n       [ 3347,  3348,  3346]], dtype=int32))\n"}
+,{"stream_name":"stdout","time":988.873851309,"data":"E        +    where \u003cfunction array_equal at 0x78b65d949870\u003e = np.array_equal\n"}
+,{"stream_name":"stdout","time":988.873857802,"data":"E        +  and   0.0004415586590766907 = \u003cbuilt-in method max of numpy.ndarray object at 0x78b5af68c870\u003e()\n"}
+,{"stream_name":"stdout","time":988.873861426,"data":"E        +    where \u003cbuilt-in method max of numpy.ndarray object at 0x78b5af68c870\u003e = array([[7.45058060e-09, 1.19209290e-07, 0.00000000e+00],\\n       [5.58793545e-08, 2.38418579e-07, 8.94069672e-08],\\n    ...08],\\n       [4.47034836e-08, 2.98023224e-08, 1.49011612e-08],\\n       [4.47034836e-08, 2.98023224e-08, 1.49011612e-08]]).max\n"}
+,{"stream_name":"stdout","time":988.873868107,"data":"E        +      where array([[7.45058060e-09, 1.19209290e-07, 0.00000000e+00],\\n       [5.58793545e-08, 2.38418579e-07, 8.94069672e-08],\\n    ...08],\\n       [4.47034836e-08, 2.98023224e-08, 1.49011612e-08],\\n       [4.47034836e-08, 2.98023224e-08, 1.49011612e-08]]) = \u003cufunc 'absolute'\u003e((array([[0.04415119, 0.527803  , 0.25737119],\\n       [0.04473989, 0.52623534, 0.25636196],\\n       [0.04442188, 0.526411...08, 0.22585455, 0.1372221 ],\\n       [0.12357263, 0.22224696, 0.14209561],\\n       [0.12602258, 0.21924908, 0.13812375]]) - array([[0.04415118, 0.5278031 , 0.2573712 ],\\n       [0.04473995, 0.5262356 , 0.25636187],\\n       [0.04442187, 0.526411... 0.13722211],\\n       [0.12357268, 0.22224693, 0.1420956 ],\\n       [0.12602262, 0.21924905, 0.13812374]], dtype=float32)))\n"}
+,{"stream_name":"stdout","time":988.873882309,"data":"E        +        where \u003cufunc 'absolute'\u003e = np.abs\n"}
+,{"stream_name":"stdout","time":988.873886301,"data":"\n"}
+,{"stream_name":"stdout","time":988.873889616,"data":"tests/test_speed.py:133: AssertionError\n"}
+,{"stream_name":"stdout","time":988.873893084,"data":"=========================== short test summary info ============================\n"}
+,{"stream_name":"stdout","time":988.873896372,"data":"FAILED tests/test_speed.py::test_default_preset_output_unchanged - AssertionE...\n"}
+,{"stream_name":"stdout","time":988.873899933,"data":"============================== 1 failed in 17.43s ==============================\n"}
+,{"stream_name":"stderr","time":991.993042221,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":991.99306916,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":992.261312123,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":992.261369706,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":993.251407262,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":993.33125055,"data":"[NbConvertApp] Writing 58009 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":995.83378064,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":996.656229674,"data":"[NbConvertApp] Writing 338700 bytes to __results__.html\n"}
+]

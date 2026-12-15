@@ -1,0 +1,14 @@
+{
+ "gpu": "Tesla T4\nTesla T4",
+ "cuda_visible_devices": "0",
+ "unit_tests": "1 failed, 178 passed, 9 warnings in 786.11s (0:13:06)",
+ "body": "mhmr",
+ "stage1_s": 431.5,
+ "body_refine_s": 70.01784992218018,
+ "econ_reconstruction_s": 151.94,
+ "econ_avatarizer_s": 117.38,
+ "peak_torch_gib": 11.337890625,
+ "peak_gpu_gib": 11.9580078125,
+ "animation_30_frames_s": 287.7,
+ "notebook_gpu_hours": 0.931
+}
