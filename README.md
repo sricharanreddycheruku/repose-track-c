@@ -341,8 +341,8 @@ Tested on Linux with one NVIDIA GeForce RTX 4060 Ti (16 GB) and on a Kaggle T4, 
 3. Build the environment (conda env `econ`, Python 3.10 by default, PyTorch 1.13, PyTorch3D 0.7.2, mediapipe 0.10.15).
    This default was built from scratch on 2026-12-14 (RTX 4060 Ti) and 2026-12-15 (Kaggle T4), see
    [results/kaggle/RUNS.md](results/kaggle/RUNS.md). The reported results were produced in the Python 3.8 environment
-   (`ECON_PY=3.8`, pins in `env/constraints.txt`), which needs mediapipe 0.10.11; PyPI no longer serves that version (and has no
-   Python 3.8 build of any mediapipe release), so the Python 3.8 environment can no longer be built from PyPI. The offline check and the tests do not need mediapipe.
+   (`ECON_PY=3.8`, pins in `env/constraints.txt`), which needs mediapipe 0.10.11; the PyPI index no longer lists that
+   version, so `env/setup_econ.sh` installs the original wheel by URL and checksum (built on Kaggle on 2026-12-15). The offline check and the tests do not need mediapipe.
    ```bash
    git clone https://github.com/sricharanreddycheruku/repose-track-c && cd repose-track-c
    ECON_DIR=~/3dcv/ECON bash env/setup_econ.sh
@@ -924,8 +924,8 @@ body fit. On 2026-12-15 the current notebook ran end to end on one Kaggle T4 in 
 the released avatarizer vs ours: 30.0 vs 3.9 % on Kaggle, 26.7 vs 2.7 % on the 4060 Ti) because ECON's reconstruction of the image differs;
 these are not the report's numbers. The older run in `results/kaggle/` (before 2026-11-28, 1.38 h of a "T4 x2" session) used older code
 and predates the Round 14 default. [results/kaggle/RUNS.md](results/kaggle/RUNS.md) records each run, and the notebook writes the measured
-times to `compute.json`. The reported results were computed in the Python 3.8 environment, which can no longer be built; under the
-notebook's Python 3.10, 178 unit tests pass and one golden-output test can fail (above).
+times to `compute.json`. The reported results were computed in the Python 3.8 environment (`ECON_PY=3.8`); on Kaggle 178 unit
+tests pass and one golden-output test fails under both Python 3.10 and 3.8 (above).
 The notebook copies this repository from an attached Kaggle dataset when one is present
 (any input folder containing `repose/__init__.py`) and otherwise clones
 https://github.com/sricharanreddycheruku/repose-track-c.

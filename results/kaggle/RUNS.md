@@ -6,7 +6,7 @@ Facts only; filled in from the run records. Times are wall-clock. "Peak GPU" is 
 Summary: with the Python 3.10 environment (`env/setup_econ.sh`, default since 5c3a436) the notebook ran end to end
 on 2026-12-14/15 on one Kaggle T4 (0.93 GPU-h, ECON peak 11.3 GiB PyTorch / 12.0 GiB device; one golden-output unit
 test fails there: one point of 18,920 can differ by 0.44 mm depending on the CPU and thread count, see below) and on an RTX 4060 Ti 16 GB (0.55 h, 179/179 tests). The Python 3.8 environment of the
-reported results can no longer be built (mediapipe 0.10.11 is gone from PyPI). Run 1 (1.4 GPU-h) is an older
+reported results still builds, with the mediapipe 0.10.11 wheel installed by URL because the PyPI index no longer lists it (Run 4). Run 1 (1.4 GPU-h) is an older
 notebook and code on a T4 x2 session.
 
 ## Code of these runs and of this repository
@@ -103,6 +103,14 @@ only for ECON (`scripts/run_econ_batch.sh`); the other stages have no per-stage 
 Python 3.10 environment, so these are not the report's numbers.
 
 Kernel versions 1 and 2 used 0.51 h + 0.94 h of Kaggle GPU quota.
+
+## Run 4: Kaggle, 2026-12-15, Python 3.8 environment: ERROR at the unit tests
+
+- Where: Kaggle, private kernel `<user>/repose-track-c` version 6, one "GPU T4 x2" session.
+- Code: commit 47496ef of this repository plus the wheel URL for mediapipe 0.10.11 in `env/setup_econ.sh` and the
+  SMPL mean parameters copied from ECON's data in the notebook. That notebook still stopped on a failing test.
+- The Python 3.8 environment built in 9.4 min, model files 0.9 min, Multi-HMR 0.7 min. Unit tests: 178 passed, 1 failed in
+  761 s, the same `test_default_preset_output_unchanged`. Stage 1 and later did not run. Log: `py38_1215/repose-track-c_v6.log`.
 
 ## The failing unit test (diagnostic kernel `<user>/repose-test-diag`, 2026-12-15, 0.28 h)
 
