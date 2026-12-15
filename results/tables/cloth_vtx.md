@@ -9,8 +9,8 @@
 | 4D-DRESS, 52 takes | ECON avatarizer (released) | 26.59 | 0.019 | -26.57 [-29.74, -23.87] | 3.5e-10 | 100.0 |
 | 4D-DRESS, 52 takes | ECON avatarizer, body joints | 8.91 | 0.019 | -8.89 [-11.68, -6.48] | 3.5e-10 | 100.0 |
 | 4D-DRESS, 52 takes | body joints + clear step | 0.38 | 0.019 | -0.36 [-0.46, -0.28] | 3.5e-10 | 100.0 |
-| 4D-DRESS, 28 unseen people | ECON avatarizer (released) | 23.03 | 0.007 | -23.02 [-25.25, -20.76] | 6.0e-20 | 100.0 |
-| 4D-DRESS, 28 unseen people | ECON avatarizer, body joints | 4.04 | 0.007 | -4.04 [-4.88, -3.27] | 6.0e-20 | 100.0 |
-| 4D-DRESS, 28 unseen people | body joints + clear step | 0.37 | 0.007 | -0.37 [-0.42, -0.31] | 6.0e-20 | 100.0 |
+| 4D-DRESS, 28 further people | ECON avatarizer (released) | 23.03 | 0.007 | -23.02 [-25.25, -20.76] | 6.0e-20 | 100.0 |
+| 4D-DRESS, 28 further people | ECON avatarizer, body joints | 4.04 | 0.007 | -4.04 [-4.88, -3.27] | 6.0e-20 | 100.0 |
+| 4D-DRESS, 28 further people | body joints + clear step | 0.37 | 0.007 | -0.37 [-0.42, -0.31] | 6.0e-20 | 100.0 |
 
 Cloth-vertex penetration: share of cloth vertices (not skinned to head, neck or hands) more than 2 mm inside the target body, no exclusions; per-source means, diff = ours - baseline, two-level bootstrap, Wilcoxon.

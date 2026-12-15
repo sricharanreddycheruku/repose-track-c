@@ -1,5 +1,5 @@
 """Per-person change of ours against ECON's body-joint avatarizer, alone and with our source-penetration step, on
-the 28 unseen 4D-DRESS people (round 18 rule B): Chamfer change against cloth-penetration change.
+the 28 further 4D-DRESS people (round 18 rule B): Chamfer change against cloth-penetration change.
 
     python scripts/plot_unseen_pareto.py --rule results/r18_rule_b.json --out results/figures/unseen_pareto.png
 """

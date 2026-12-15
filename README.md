@@ -208,9 +208,9 @@ Cloth-vertex penetration, the target's measure, against the same baselines (Roun
 | 4D-DRESS, 52 takes | ECON avatarizer (released) | 26.59 | 0.019 | -26.57 [-29.74, -23.87] | 3.5e-10 | 100.0 |
 | 4D-DRESS, 52 takes | ECON avatarizer, body joints | 8.91 | 0.019 | -8.89 [-11.68, -6.48] | 3.5e-10 | 100.0 |
 | 4D-DRESS, 52 takes | body joints + clear step | 0.38 | 0.019 | -0.36 [-0.46, -0.28] | 3.5e-10 | 100.0 |
-| 4D-DRESS, 28 unseen people | ECON avatarizer (released) | 23.03 | 0.007 | -23.02 [-25.25, -20.76] | 6.0e-20 | 100.0 |
-| 4D-DRESS, 28 unseen people | ECON avatarizer, body joints | 4.04 | 0.007 | -4.04 [-4.88, -3.27] | 6.0e-20 | 100.0 |
-| 4D-DRESS, 28 unseen people | body joints + clear step | 0.37 | 0.007 | -0.37 [-0.42, -0.31] | 6.0e-20 | 100.0 |
+| 4D-DRESS, 28 further people | ECON avatarizer (released) | 23.03 | 0.007 | -23.02 [-25.25, -20.76] | 6.0e-20 | 100.0 |
+| 4D-DRESS, 28 further people | ECON avatarizer, body joints | 4.04 | 0.007 | -4.04 [-4.88, -3.27] | 6.0e-20 | 100.0 |
+| 4D-DRESS, 28 further people | body joints + clear step | 0.37 | 0.007 | -0.37 [-0.42, -0.31] | 6.0e-20 | 100.0 |
 
 Cloth-vertex penetration is the share of vertices with their strongest weight outside the head, neck and hands that are more than 2 mm inside the target body. It uses neither the face mask, the outward probe, nor the source-depth test. The table uses per-source means, diff = ours - baseline, a two-level bootstrap and Wilcoxon tests.
 
@@ -235,11 +235,11 @@ Ours clears the fitted target body, so a low rate against that body is partly by
 | 4D-DRESS | ECON avatarizer, body joints | 52 | 10.01 | 9.85 | 7.27 | -5.32 [-7.06, -3.63] | 3.5e-10 | -5.68 [-7.77, -3.77] | 3.5e-10 |
 | 4D-DRESS | body joints + clear step | 52 | 5.11 | 4.59 | 3.60 | -0.42 [-0.75, -0.18] | 2.8e-05 | -0.42 [-0.77, -0.19] | 4.2e-05 |
 | 4D-DRESS | Ground-truth clothed mesh (reference) | 52 | 3.81 | - | 7.00 | +0.88 [-1.65, +3.35] | 5.6e-02 | - | - |
-| 4D-DRESS, unseen people | Ours | 111 | 4.43 | 3.64 | 3.76 | - | - | - | - |
-| 4D-DRESS, unseen people | ECON avatarizer (released) | 111 | 16.35 | 15.65 | 15.93 | -11.93 [-13.40, -10.53] | 6.0e-20 | -12.02 [-13.58, -10.51] | 6.0e-20 |
-| 4D-DRESS, unseen people | ECON avatarizer, body joints | 111 | 7.05 | 6.30 | 4.44 | -2.63 [-3.00, -2.26] | 6.2e-20 | -2.66 [-3.02, -2.29] | 6.2e-20 |
-| 4D-DRESS, unseen people | body joints + clear step | 111 | 4.79 | 4.09 | 3.14 | -0.37 [-0.56, -0.19] | 2.0e-07 | -0.45 [-0.64, -0.27] | 2.7e-09 |
-| 4D-DRESS, unseen people | Ground-truth clothed mesh (reference) | 111 | 5.65 | - | 8.08 | -1.23 [-3.72, +0.33] | 1.8e-01 | - | - |
+| 4D-DRESS, 28 further people | Ours | 111 | 4.43 | 3.64 | 3.76 | - | - | - | - |
+| 4D-DRESS, 28 further people | ECON avatarizer (released) | 111 | 16.35 | 15.65 | 15.93 | -11.93 [-13.40, -10.53] | 6.0e-20 | -12.02 [-13.58, -10.51] | 6.0e-20 |
+| 4D-DRESS, 28 further people | ECON avatarizer, body joints | 111 | 7.05 | 6.30 | 4.44 | -2.63 [-3.00, -2.26] | 6.2e-20 | -2.66 [-3.02, -2.29] | 6.2e-20 |
+| 4D-DRESS, 28 further people | body joints + clear step | 111 | 4.79 | 4.09 | 3.14 | -0.37 [-0.56, -0.19] | 2.0e-07 | -0.45 [-0.64, -0.27] | 2.7e-09 |
+| 4D-DRESS, 28 further people | Ground-truth clothed mesh (reference) | 111 | 5.65 | - | 8.08 | -1.23 [-3.72, +0.33] | 1.8e-01 | - | - |
 
 Penetration into the ground-truth body of each target frame: share of surface area (cloth area for the cloth column, vertices for the vertex column) more than 2 mm inside it. Units: CAPE sequences, 4D-DRESS takes; the reference row is the ground-truth clothed mesh against its own body (no cloth column: no skin weights). Diff = ours - method per unit; CI: people resampled, then units within them (10000 draws); p: two-sided Wilcoxon over units.
 
@@ -519,7 +519,7 @@ python <repo>/scripts/eval_4ddress.py eval --data <4D-DRESS> --econ <work_dir>/e
 `ablation.py` also reads the same method list on CAPE (`eval_cape.py eval`, into `results/r17_cape`) and `ours` plus the ten `loo_*` methods in the wild
 (`eval_wild.py --frames 4`, into `results/r17_wild4`).
 
-28 people unseen before this run (111 takes, 432 pairs, saved in `results/r18_b_4ddc_pairs.json`):
+28 further people, not used before this run (111 takes, 432 pairs, saved in `results/r18_b_4ddc_pairs.json`):
 ```bash
 python scripts/prep_4ddress_bench.py --zips <dir with Clothing_Recon_{inner,outer}.zip> --out <conf> --exclude 00122 00123 00134 00190
 MHMR_DIR=<multi-hmr checkout> bash scripts/stage1.sh ~/3dcv/ECON <conf>/images <conf>/ref <conf>/ref/compute.jsonl

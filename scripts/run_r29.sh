@@ -1,6 +1,6 @@
 #!/bin/bash
 # GT-body penetration runs on a box: every line "<set> <name>" of the item file runs once into
-# <out>/<set>/<name>.json with --gt_pen. Sets: cape, 4dd, 4dd_ext, 4dd_ext2, 4ddc (unseen people).
+# <out>/<set>/<name>.json with --gt_pen. Sets: cape, 4dd, 4dd_ext, 4dd_ext2, 4ddc (the 28 further people).
 # Finished json are skipped, so a restart resumes; a second pass retries failures.
 #   bash scripts/run_r29.sh <out dir> <workers> <item file> "<methods>"      (run from the repo copy on the box)
 umask 077; export TMPDIR=$HOME/3dcv/tmp PYTHONNOUSERSITE=1

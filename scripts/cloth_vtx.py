@@ -19,7 +19,7 @@ from ablation import fmt, load, md, paired, table, tex  # noqa: E402
 
 KEY = "penetration_cloth_vtx"
 SETS = [("In the wild, 16 frames", ["wild"]), ("CAPE", ["cape"]),
-        ("4D-DRESS, 52 takes", ["4dd", "4dd_ext", "4dd_ext2"]), ("4D-DRESS, 28 unseen people", ["4ddc"])]
+        ("4D-DRESS, 52 takes", ["4dd", "4dd_ext", "4dd_ext2"]), ("4D-DRESS, 28 further people", ["4ddc"])]
 BASE = [("econ_avatar", "ECON avatarizer (released)"), ("econ_avatar_bodyJ", "ECON avatarizer, body joints"),
         ("econ_avatar_bodyJ_clear", "body joints + clear step")]
 

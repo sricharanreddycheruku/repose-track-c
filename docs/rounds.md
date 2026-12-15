@@ -178,5 +178,5 @@ parameters per body part fitted on those 14 DEV people (so it is not training-fr
 The target is defined over cloth vertices, so every evaluation script now also writes `penetration_cloth_vtx`: the share of
 vertices skinned (argmax weight) to neither the head, the neck nor the hands that lie more than 2 mm inside the target body,
 with no sample excluded (`repose/metrics.py: cloth_vertices`). Ours and the three ECON baselines were re-run on the same
-reconstructions for the wild set, CAPE, the 52 4D-DRESS takes and the 28 unseen people (`results/r30/`);
+reconstructions for the wild set, CAPE, the 52 4D-DRESS takes and the 28 further people (`results/r30/`);
 `scripts/cloth_vtx.py` writes `results/tables/cloth_vtx.md`. No setting was changed and no candidate was selected.

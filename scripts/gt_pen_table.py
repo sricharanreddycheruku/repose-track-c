@@ -14,7 +14,7 @@ import numpy as np
 
 from ablation import load, md, paired, table, tex
 
-SETS = [("CAPE", ["cape"]), ("CAPE, 6 new people", ["cape_ext"]), ("4D-DRESS", ["4dd", "4dd_ext", "4dd_ext2"]), ("4D-DRESS, unseen people", ["4ddc"])]
+SETS = [("CAPE", ["cape"]), ("CAPE, 6 new people", ["cape_ext"]), ("4D-DRESS", ["4dd", "4dd_ext", "4dd_ext2"]), ("4D-DRESS, 28 further people", ["4ddc"])]
 METHODS = [("ours", "Ours"), ("econ_avatar", "ECON avatarizer (released)"), ("econ_avatar_bodyJ", "ECON avatarizer, body joints"),
            ("econ_avatar_bodyJ_clear", "body joints + clear step"), ("gt_clothed", "Ground-truth clothed mesh (reference)")]
 KEYS = ["gt_penetration", "gt_penetration_cloth", "gt_penetration_vtx"]
