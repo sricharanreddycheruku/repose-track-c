@@ -18,8 +18,8 @@ SMPLX_DIR=<folder with smplx/> python -m pytest -q tests           # 179 tests (
 | Step | GPU | Peak memory | Time |
 |---|---|---|---|
 | ECON, Stage 1 | RTX 4060 Ti 16 GB | 11.3 GiB PyTorch, 12.4 GiB on the device | 53 s per image, plus 29 s body refinement |
-| whole Track C notebook | Kaggle T4 | 11.3 GiB | 1.4 GPU-hours |
-| Track C re-posing | CPU; cloth stage on the GPU | 0.05 GiB (measured with the earlier 15-iteration cloth stage) | 4.7 s per frame |
+| whole Track C notebook, one image | one Kaggle T4 (session "GPU T4 x2"; the notebook uses one) | ECON 11.3 GiB PyTorch, 12.0 GiB on the device | 0.93 GPU-hours (2026-12-15: Stage 1 0.12 h, animation 0.08 h, evaluation 0.22 h, the rest setup and tests; [results/kaggle/RUNS.md](results/kaggle/RUNS.md)) |
+| Track C re-posing | CPU; cloth stage on the GPU | 0.04 GiB (earlier 15-iteration cloth stage; the probe script is not in the repository, so this is not reproducible from it) | 4.7 s per frame |
 
 ### Data and licences
 
@@ -264,7 +264,7 @@ The clear step alone takes the body-joint variant from 1.572 to 1.481 cm on 4D-D
 baseline ours is lower on 4D-DRESS Chamfer by 0.016 cm (Holm p 0.006, but the interval touches zero), worse on CAPE Chamfer and P2S (better on
 CAPE normal), and lower in cloth and vertex penetration on every set and in stretch on CAPE and 4D-DRESS; wild stretch and volume
 change do not differ significantly.
-Confirmatory 4D-DRESS set (28 subjects never used, `scripts/prep_4ddress_bench.py`, rule fixed before the run, run once): ours against the
+Confirmatory 4D-DRESS set (28 subjects never used to develop or select the re-posing default before this run; another part of the project, on the coat as its own layer, had used coat images of at least seven of them; `scripts/prep_4ddress_bench.py`, rule fixed before the run, run once; later candidates, Rounds 19+, used 14 of them for development, none was adopted, so the default evaluated here is unchanged): ours against the
 body-joint variant 1.600 against 1.682 cm Chamfer, diff -0.082 cm [-0.178, -0.037], p 1.3e-6, lower for 26 of 28 subjects (111 takes, none
 dropped; `scripts/rule_b.py`, `results/r18_rule_b.json`). Against the variant with the clear step it is a tie (1.600 against 1.637 cm, p 0.14)
 with far less cloth inside the body (0.30 against 1.57%, lower for all 28).
@@ -302,12 +302,14 @@ Tested on Linux with one NVIDIA GeForce RTX 4060 Ti (16 GB), PyTorch built for C
    cd ~/3dcv/ECON && git checkout d8f4e8b7171e30868acd94a1d1f6fcc1238e3e32
    bash fetch_data.sh          # asks for the ICON/SMPL-X/PIXIE credentials
    ```
-3. Build the environment (conda env `econ`, Python 3.8, PyTorch 1.13, PyTorch3D 0.7.2):
+3. Build the environment (conda env `econ`, Python 3.10, PyTorch 1.13, PyTorch3D 0.7.2). The reported results were produced
+   with Python 3.8, which can no longer be built because PyPI no longer serves mediapipe 0.10.11 (`ECON_PY=3.8` selects it):
    ```bash
    cd <repo>
    ECON_DIR=~/3dcv/ECON bash env/setup_econ.sh
    conda activate econ
-   SMPLX_DIR=~/3dcv/ECON/data/smpl_related/models python -m pytest -q tests      # 179 tests, CPU only
+   SMPLX_DIR=~/3dcv/ECON/data/smpl_related/models python -m pytest -q tests      # 179 tests, CPU only; one golden-output test
+   # (tests/test_speed.py::test_default_preset_output_unchanged, tolerance 5e-5 m) can fail: one point of 18,920 can differ by 0.44 mm depending on the CPU and thread count
    ```
 4. Set up Multi-HMR in the `econ` environment. These commands replace the Multi-HMR checkout and DINOv2 cache entry. DINOv2 follows its main branch, and the `sed` command makes its annotations work on Python 3.8.
    ```bash
@@ -547,7 +549,7 @@ Stage 1 cost per image on an RTX 4060 Ti 16 GB: Multi-HMR 0.9 s, body refinement
 `--fast_raster 0`, which every result here used; see below), ECON
 reconstruction from that body 53 ± 2 s (it skips its own body optimisation; 98 s with PIXIE),
 11.3 GiB peak PyTorch memory, 12.4 GiB on the device (`results/tables/compute.md`). The Multi-HMR time was observed during the runs and has no per-run file in `results/`. Stage 2 runs on
-the CPU, 4.7 s per frame for the default (`ours`): one worker, 4 threads, RTX 4060 Ti for the cloth stage, all 544 wild frames, same metrics as `results/wild` up to box noise (mean M1 1.017 vs 1.018 %; `results/wild_time/`). The per-avatar setup is cached across the frames of a motion; on the same 12 frames of one box this took the default from 24.9 s to 5.0 s per frame (4.9 times faster, paired, `results/speed_paired/`). Before the cache: about 41 s per frame on loaded boxes (46 s mean in the main wild run), the 20-iteration variant about 32 s, the re-posing without refinement under 1 s. The 30-iteration cloth stage alone took 7 to 12 s per frame in the Round 13 runs (`results/stage2_vram.json` holds the older 15-iteration GPU measurement: about 1 s, 0.05 GiB peak).
+the CPU, 4.7 s per frame for the default (`ours`): one worker, 4 threads, RTX 4060 Ti for the cloth stage, all 544 wild frames, same metrics as `results/wild` up to box noise (mean M1 1.017 vs 1.018 %; `results/wild_time/`). The per-avatar setup is cached across the frames of a motion; on the same 12 frames of one box this took the default from 24.9 s to 5.0 s per frame (4.9 times faster, paired, `results/speed_paired/`). Before the cache: about 41 s per frame on loaded boxes (46 s mean in the main wild run), the 20-iteration variant about 32 s, the re-posing without refinement under 1 s. The 30-iteration cloth stage alone took 7 to 12 s per frame in the Round 13 runs (`results/stage2_vram.json` holds the older 15-iteration GPU measurement: about 1 s, 0.04 GiB peak; its probe script is not shipped).
 
 A faster body refinement was tried and rejected (`results/refine_speed/`, 10 CAPE sources):
 50 steps with the normal loss every 10th step takes 40 s instead of 134 s and lowers body PA-PVE
@@ -874,11 +876,17 @@ against our body is not comparable and is not reported.
 
 ### Kaggle notebook
 
-`notebooks/repose_kaggle.ipynb` runs the whole pipeline on one image on a free Kaggle T4, with the
+`notebooks/repose_kaggle.ipynb` runs the whole pipeline on one image in a free Kaggle session (option "GPU T4 x2"; the notebook uses one of the two GPUs), with the
 same Stage 1 as the report (`BODY = "mhmr"`: Multi-HMR checkpoint download, body refinement,
 `scripts/stage1.sh`) and our method in Stage 2 (the animation uses the motion preset `ours_ab3_f5`; the ablation table includes the default `ours`); `BODY = "pixie"` switches to ECON's own
-body fit. The verified run in `results/kaggle/` used the Multi-HMR path (1.4 GPU-hours, ECON 151 s per image,
-11.3 GiB peak PyTorch memory, body refinement 225 s); that run (26 Nov) predates the Round 14 default, and the notebook writes the measured times to `compute.json`.
+body fit. On 2026-12-15 the current notebook ran end to end on one Kaggle T4 in 0.93 h (Multi-HMR path; Stage 1 432 s with ECON
+152 s per image, ECON peak 11.3 GiB PyTorch / 12.0 GiB on the device; record in `results/kaggle/t4_1215/`); the same notebook took
+0.55 h on an RTX 4060 Ti 16 GB (`results/kaggle/gpu24_1214/`). Its one-image demo table differs between the two machines (penetration of
+the released avatarizer vs ours: 30.0 vs 3.9 % on Kaggle, 26.7 vs 2.7 % on the 4060 Ti) because ECON's reconstruction of the image differs;
+these are not the report's numbers. The older run in `results/kaggle/` (before 2026-11-28, 1.38 h of a "T4 x2" session) used older code
+and predates the Round 14 default. [results/kaggle/RUNS.md](results/kaggle/RUNS.md) records each run, and the notebook writes the measured
+times to `compute.json`. The reported results were computed in the Python 3.8 environment, which can no longer be built; under the
+notebook's Python 3.10, 178 unit tests pass and one golden-output test can fail (above).
 The notebook copies this repository from an attached Kaggle dataset when one is present
 (any input folder containing `repose/__init__.py`) and otherwise clones
 https://github.com/sricharanreddycheruku/repose-track-c.
