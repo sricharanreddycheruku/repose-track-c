@@ -6,7 +6,7 @@ Facts only; filled in from the run records. Times are wall-clock. "Peak GPU" is 
 Summary: with the Python 3.10 environment (`env/setup_econ.sh`, default since 5c3a436) the notebook ran end to end
 on 2026-12-14/15 on one Kaggle T4 (0.93 GPU-h, ECON peak 11.3 GiB PyTorch / 12.0 GiB device; one golden-output unit
 test fails there: one point of 18,920 can differ by 0.44 mm depending on the CPU and thread count, see below) and on an RTX 4060 Ti 16 GB (0.55 h, 179/179 tests). The Python 3.8 environment of the
-reported results still builds, with the mediapipe 0.10.11 wheel installed by URL because the PyPI index no longer lists it (Run 4). Run 1 (1.4 GPU-h) is an older
+reported results still builds, with the mediapipe 0.10.11 wheel installed by URL because the PyPI index no longer lists it (Run 4). The notebook of this repository ran end to end again on 2026-12-15 (Run 5, 0.78 h). Run 1 (1.4 GPU-h) is an older
 notebook and code on a T4 x2 session.
 
 ## Code of these runs and of this repository
@@ -111,6 +111,26 @@ Kernel versions 1 and 2 used 0.51 h + 0.94 h of Kaggle GPU quota.
   SMPL mean parameters copied from ECON's data in the notebook. That notebook still stopped on a failing test.
 - The Python 3.8 environment built in 9.4 min, model files 0.9 min, Multi-HMR 0.7 min. Unit tests: 178 passed, 1 failed in
   761 s, the same `test_default_preset_output_unchanged`. Stage 1 and later did not run. Log: `py38_1215/repose-track-c_v6.log`.
+
+## Run 5: Kaggle, 2026-12-15, same kernel, version 7 (the notebook of this repository): COMPLETE
+
+- Code: commit c6d59e0 of this repository, one "GPU T4 x2" session, one T4 used, Python 3.10 environment (the default).
+  Commits after it change only text (report, README, these notes, one notebook heading).
+- All sections 1-9 ran. Record: `final_1215/` (`compute.json`, `tables/`, `animation.png`, log).
+
+| Stage | Time | Peak GPU memory |
+|---|---|---|
+| 2. Environment | 8.5 min | - |
+| 3. Model files, Multi-HMR | 1.0 min + 0.7 min | - |
+| 4. Unit tests (CPU) | 733 s; 178 passed, 1 failed (`test_default_preset_output_unchanged`, as in Run 3b) | - |
+| 5. Stage 1 | 428 s (refinement 73 s, ECON 147 s, avatarizer 122 s) | ECON: 11.3 GiB PyTorch, 10.7 GiB sampled on the device |
+| 6. 30-frame animation | 265 s | not measured |
+| 7. Evaluation, 1 image | about 730 s | not measured |
+| **Notebook total** | **0.777 h** (session 47 min) | |
+
+Demo table (one image, 16 frames, `final_1215/tables/wild.md`): area penetration 30.3% (released ECON avatarizer) vs 2.7% (ours);
+Run 3b gave 30.0 vs 3.9%. Stage 1 is not bit-identical between sessions, and one image is not the report's number. The device
+memory is sampled, so it can read lower than the PyTorch peak.
 
 ## The failing unit test (diagnostic kernel `<user>/repose-test-diag`, 2026-12-15, 0.28 h)
 
