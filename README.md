@@ -245,6 +245,7 @@ The 29-sequence CAPE result above covers 4 people. The unchanged default was als
 | All 10 | Chamfer (cm) | 1.472 | body joints + clear step | 1.454 | +0.018 [+0.007, +0.029] | 2.7e-09 |
 | All 10 | Cloth pen. (%) | 0.26 | body joints | 3.91 | -3.65 [-4.09, -3.22] | 5.3e-14 |
 
+Table: `python scripts/cape10_table.py --results results/r29 --out results/tables` (`results/tables/cape10_chamfer.md`, also run by `scripts/reproduce_tables.sh`).
 By person: `python scripts/by_person.py --cape --results results/r29 --dirs cape cape_ext --n 75 --prefix cape10_by_person`
 (`results/tables/cape10_by_person.md`). Ours is better for 9 of 10 people; the mean gain is small.
 

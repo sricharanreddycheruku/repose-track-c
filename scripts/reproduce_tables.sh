@@ -21,4 +21,5 @@ python3 scripts/rule_b.py --runs $R/r18_b_4ddc --pairs $R/r18_b_4ddc_pairs.json 
 python3 scripts/make_twobytwo.py --results $R --out $R/tables
 python3 scripts/plot_unseen_pareto.py --rule $R/r18_rule_b.json --out $R/figures/unseen_pareto.png
 python3 scripts/gt_pen_table.py --results $R/r29 --out $R/tables
+python3 scripts/cape10_table.py --results $R/r29 --out $R/tables
 python3 scripts/cloth_vtx.py --results $R/r30 --out $R/tables --json $R/cloth_vtx.json
