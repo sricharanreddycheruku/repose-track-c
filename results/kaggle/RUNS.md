@@ -54,7 +54,7 @@ commit>` over everything sections 1-9 call (`repose/`, `scripts/stage1.sh`, `scr
 | 4. Unit tests (CPU, 24 cores) | 245 s; **179 passed** | 0.7 GiB device |
 | 5. Stage 1 | 237 s (refinement 29 s, ECON 67 s, avatarizer 66 s) | ECON: 11.3 GiB PyTorch, 12.4 GiB device (`run_econ_batch.sh`) |
 | 6. 30-frame animation, `ours_ab3_f5` | 97 s | 0.1 GiB device sampled |
-| 7. Evaluation, 6 methods x 16 frames | 236 s | 0.1 GiB device sampled |
+| 7. Evaluation, 7 methods x 16 frames (6 in the table) | 236 s | 0.1 GiB device sampled |
 | 8. Render | 5 s | 0.9 GiB device sampled |
 | **Notebook total** | **0.545 h** (33 min) | |
 
@@ -93,7 +93,7 @@ versions 1 and 2).
 | 4. Unit tests (CPU) | 786 s; 178 passed, 1 failed (`test_default_preset_output_unchanged`) | - |
 | 5. Stage 1: Multi-HMR + body refinement + ECON + avatarizer | 432 s (refinement 70 s, ECON 152 s, avatarizer 117 s) | ECON: 11.3 GiB PyTorch, 12.0 GiB device (nvidia-smi) |
 | 6. 30-frame animation, `ours_ab3_f5` | 288 s | not measured |
-| 7. Evaluation, 6 methods x 16 frames, 1 image | 784 s | not measured |
+| 7. Evaluation, 7 methods x 16 frames (6 in the table), 1 image | 784 s | not measured |
 | 8-9. Render, compute record | about 11 s | - |
 | **Notebook total** (cell 1 to cell 21) | **0.931 h** (session 56 min) | |
 
