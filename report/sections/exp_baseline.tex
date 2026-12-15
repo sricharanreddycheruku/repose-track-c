@@ -11,7 +11,7 @@ cloth inside (PIXIE 3.1\%) and re-posed Chamfer falls from 1.73 to 1.39\,cm (\te
 
 \paragraph{Compute.} \Cref{tab:compute} lists time and peak memory; every step fits in 16\,GB. Multi-HMR takes 0.9\,s per image and body refinement 29\,s (136\,s with the exact rasteriser all scored runs used).
 ECON's avatarizer spends 66\,s once per image on its canonical mesh, then 0.17\,s per frame; ours takes 4.7\,s per frame (one worker, setup cached).
-The notebook (\texttt{notebooks/repose\_kaggle.ipynb}) runs Stage 1 and Stage 2 end to end on one image; on Kaggle it took 0.93\,h on one T4 (\texttt{results/kaggle/RUNS.md}). Our results were computed in Python 3.8, which can no longer be built (PyPI no longer serves mediapipe 0.10.11); the notebook uses Python 3.10, where 178 unit tests pass and one golden-output test fails: one point of 18,920 can differ by 0.44\,mm depending on the CPU and thread count.
+The notebook (\texttt{notebooks/repose\_kaggle.ipynb}) runs Stage 1 and Stage 2 end to end on one image; on Kaggle it took 0.93\,h on one T4 (\texttt{results/kaggle/RUNS.md}). Our results were computed in Python 3.8, the notebook uses Python 3.10; on Kaggle 178 unit tests pass in both and one golden-output test fails: one point of 18,920 can differ by 0.44\,mm depending on the CPU and thread count.
 
 \begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2pt}
 \begin{tabular}{@{}llll@{}}
