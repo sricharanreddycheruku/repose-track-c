@@ -99,7 +99,7 @@ as low as re-posed ECON, and which component drives the gain. `PRESETS["ours"]` 
   ten rows. Intervals: two-level bootstrap (people, then takes within a person), 10000 draws.
 - Share of the gain of a component = (Chamfer(loo) - Chamfer(ours)) / (Chamfer(bodyJ) - Chamfer(ours)).
 - Secondary, no Holm claim: CAPE Chamfer and cloth penetration on all sets. Per person: ours against bodyJ, bootstrap over takes.
-Scripts: `scripts/by_person.py`, `scripts/ablation.py`; tables `results/tables/4ddress_by_person`, `ablation_loo`,
+Scripts: `scripts/by_person.py`, `scripts/ablation.py`; tables `results/tables/4ddress_by_person.md`, `ablation_loo`,
 `ablation_chain`, `cloth_pen_vs_econ`.
 
 ## Round 18 (rules fixed 6 Dec 2026, before any r18 test-set run)

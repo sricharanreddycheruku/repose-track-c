@@ -137,7 +137,7 @@ the Chamfer gain is smallest for 00190 (+0.05 cm), and the large vertex-penetrat
 ### Ablation and penetration against ECON
 
 Round 17 (`docs/rounds.md`, tests fixed before the runs; nothing adopted): `scripts/ablation.py` writes
-`results/tables/ablation_loo` (+ `ablation_loo_pen.tex`), `ablation_chain` and `cloth_pen_vs_econ` (.md/.tex) and `ablation.json`. Each `loo_*` preset in
+`results/tables/ablation_loo.md` (+ `ablation_loo_pen.tex`), `ablation_chain` and `cloth_pen_vs_econ` (.md/.tex) and `ablation.json`. Each `loo_*` preset in
 `repose/pipeline.py` removes one component from `ours`.
 
 Leave one out:
@@ -364,7 +364,7 @@ Tested on Linux with one NVIDIA GeForce RTX 4060 Ti (16 GB) and on a Kaggle T4, 
    pip install -q roma==1.4.5
    mkdir -p "$MHMR_DIR/models/multiHMR" "$MHMR_DIR/models/smplx" "$hub"
    wget -q 'https://download.europe.naverlabs.com/ComputerVision/MultiHMR/multiHMR_896_L.pt' -O "$MHMR_DIR/models/multiHMR/multiHMR_896_L.pt"
-   wget -q 'https://openmmlab-share.oss-cn-hangzhou.aliyuncs.com/mmhuman3d/models/smpl_mean_params.npz?versionId=CAEQHhiBgICN6M3V6xciIDU1MzUzNjZjZGNiOTQ3OWJiZTJmNThiZmY4NmMxMTM4' -O "$MHMR_DIR/models/smpl_mean_params.npz"
+   cp ~/3dcv/ECON/data/HPS/pymafx_data/smpl_mean_params.npz "$MHMR_DIR/models/"
    cp ~/3dcv/ECON/data/smpl_related/models/smplx/SMPLX_NEUTRAL.npz "$MHMR_DIR/models/smplx/"
    wget -q 'https://github.com/facebookresearch/dinov2/archive/refs/heads/main.zip' -O "$tmp_dir/dinov2.zip"
    unzip -q "$tmp_dir/dinov2.zip" -d "$tmp_dir"
@@ -584,7 +584,7 @@ re-posing method gains (`full` 1.73 to 1.39 cm, lower on 72% of the pairs, the t
 joints 1.75 to 1.38 cm; released avatarizer 3.18 to 2.14 cm). This refined fit is the Stage 1 of
 every result below; the same evaluations with the PIXIE fit are in `results/pixie_fit/`.
 
-Stage 1 cost per image on an RTX 4060 Ti 16 GB: Multi-HMR 0.9 s, body refinement 29 s (136 s with
+Stage 1 cost per image on an RTX 4060 Ti 16 GB: Multi-HMR 0.9 s, body refinement 29 s (135 s with
 `--fast_raster 0`, which every result here used; see below), ECON
 reconstruction from that body 53 ± 2 s (it skips its own body optimisation; 98 s with PIXIE),
 11.3 GiB peak PyTorch memory, 12.4 GiB on the device (`results/tables/compute.md`). The Multi-HMR time was observed during the runs and has no per-run file in `results/`. Stage 2 runs on
@@ -728,7 +728,7 @@ barely matter (`results/tables/phys_ablation_*`). These rows use an earlier clot
 
 12 reconstructions through CAPE motion sequences (1617 frames), `results/tables/motion.md`. The temporal and
 anchoring variants below were run with 20 refinement iterations (`ours_i20`, frozen rows in `results/i20/`) and are compared with
-matching 20-iteration rows (`scripts/stats.py`); only the `ours` warm-start row uses the default (no temporal term), all other rows keep 20 refinement iterations (the motion preset included):
+matching 20-iteration rows (`scripts/stats.py`); only the `ours` warm-start row uses the default (no temporal term), the other rows of ours keep 20 refinement iterations (the motion preset included), and the ECON + step row uses 40:
 
 | Method | Vtx pen. (%) | New pen. (%) | Stretch (%) | Jitter (cm/step²) |
 |---|---|---|---|---|
@@ -746,8 +746,8 @@ matching 20-iteration rows (`scripts/stats.py`); only the `ours` warm-start row 
 | `ours_ab3_f5_n10` (`ours_ab3_f5` with k_t = k_near (3 + 7 a), a the anchoring weight) | 0.55 | 0.96 | 7.80 | 0.026 |
 | `ours_ab3_f5_n30` (`ours_ab3_f5` with k_t = k_near (3 + 27 a)) | 0.56 | 1.14 | 8.28 | 0.024 |
 
-The body-joint baseline jitters least only because it leaves 8% of the cloth inside the body: with our source-penetration
-step added it jitters 0.042 cm, and the motion preset beats it on jitter (-0.012 [-0.026, -0.005] cm, p = 0.009),
+The body-joint baseline jitters least (0.024 cm/step²) but leaves 8% of the vertices inside the body: with our source-penetration
+step added it jitters 0.042 cm/step², and the motion preset beats it on jitter (-0.012 [-0.026, -0.005] cm, p = 0.009),
 stretch (p = 0.005) and vertex penetration (0.53 vs 0.96%, p = 5e-4), with new penetration tied (`stats_extra.md`).
 
 `ours_s3` lowers the jitter of the warm start to 0.038 cm (-0.057 [-0.077, -0.045] cm, p = 5e-4).
