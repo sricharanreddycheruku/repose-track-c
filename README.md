@@ -311,7 +311,7 @@ frame: its cloth carried in the body-anchored frame near the body, blended with 
 
 ## Setup
 
-Tested on Linux with one NVIDIA GeForce RTX 4060 Ti (16 GB), PyTorch built for CUDA 11.6, conda.
+Tested on Linux with one NVIDIA GeForce RTX 4060 Ti (16 GB) and on a Kaggle T4, PyTorch built for CUDA 11.6, conda.
 
 1. Register for the licensed models and data (free for research):
    SMPL-X (smpl-x.is.tue.mpg.de), ICON/ECON (icon.is.tue.mpg.de), PIXIE (pixie.is.tue.mpg.de),
@@ -322,16 +322,19 @@ Tested on Linux with one NVIDIA GeForce RTX 4060 Ti (16 GB), PyTorch built for C
    cd ~/3dcv/ECON && git checkout d8f4e8b7171e30868acd94a1d1f6fcc1238e3e32
    bash fetch_data.sh          # asks for the ICON/SMPL-X/PIXIE credentials
    ```
-3. Build the environment (conda env `econ`, Python 3.10, PyTorch 1.13, PyTorch3D 0.7.2). The reported results were produced
-   with Python 3.8, which can no longer be built because PyPI no longer serves mediapipe 0.10.11 (`ECON_PY=3.8` selects it):
+3. Build the environment (conda env `econ`, Python 3.10 by default, PyTorch 1.13, PyTorch3D 0.7.2, mediapipe 0.10.15).
+   This default was built from scratch on 2026-12-14 (RTX 4060 Ti) and 2026-12-15 (Kaggle T4), see
+   [results/kaggle/RUNS.md](results/kaggle/RUNS.md). The reported results were produced in the Python 3.8 environment
+   (`ECON_PY=3.8`, pins in `env/constraints.txt`), which needs mediapipe 0.10.11; PyPI no longer serves that version (and has no
+   Python 3.8 build of any mediapipe release), so the Python 3.8 environment can no longer be built from PyPI. The offline check and the tests do not need mediapipe.
    ```bash
-   cd <repo>
+   git clone https://github.com/sricharanreddycheruku/repose-track-c && cd repose-track-c
    ECON_DIR=~/3dcv/ECON bash env/setup_econ.sh
    conda activate econ
    SMPLX_DIR=~/3dcv/ECON/data/smpl_related/models python -m pytest -q tests      # 179 tests, CPU only; one golden-output test
    # (tests/test_speed.py::test_default_preset_output_unchanged, tolerance 5e-5 m) can fail: one point of 18,920 can differ by 0.44 mm depending on the CPU and thread count
    ```
-4. Set up Multi-HMR in the `econ` environment. These commands replace the Multi-HMR checkout and DINOv2 cache entry. DINOv2 follows its main branch, and the `sed` command makes its annotations work on Python 3.8.
+4. Set up Multi-HMR in the `econ` environment. These commands replace the Multi-HMR checkout and DINOv2 cache entry. DINOv2 follows its main branch, and the `sed` command makes its annotations work on Python 3.8 (harmless on 3.10).
    ```bash
    conda activate econ
    MHMR_DIR=~/3dcv/multi-hmr
