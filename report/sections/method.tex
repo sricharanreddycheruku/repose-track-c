@@ -96,7 +96,7 @@ where $\mathcal{P}$ is the set of vertices that keep their source depth: all ver
 Cloth ECON placed under the body (hair under the scalp) may not go deeper; ours clears it
 except on $\mathcal{H}$ (face and hair). Where the target body intersects itself, moving the cloth
 alone may not clear it, so vertex $i$ is released to $\mathbf{y}^0_i$ once
-$\|\mathbf{y}_i-\mathbf{y}^0_i\|>\kappa+\max(0,\phi_i-s_t(\mathbf{y}^0_i))$ (at most 40 iterations). Each iteration is a strictly convex quadratic ($\mu>0$) that never enlarges the requested displacement in the $\mathbf{D}$-weighted norm, the released set and the union of violators and released vertices only grow, and an early stop certifies $s_t\ge\phi_i-10^{-5}$\,m for every kept vertex (Proposition~\ref{prop:refine}).
+$\|\mathbf{y}_i-\mathbf{y}^0_i\|>\kappa+\max(0,\phi_i-s_t(\mathbf{y}^0_i))$ (at most 40 iterations). Each iteration is a strictly convex quadratic ($\mu>0$) that never enlarges the requested displacement in a weighted norm, the released set and the union of violators and released vertices only grow, and an early stop certifies $s_t\ge\phi_i-10^{-5}$\,m for every kept vertex (Proposition~\ref{prop:refine}).
 
 \subsection{Cloth stage}
 \label{sec:phys}

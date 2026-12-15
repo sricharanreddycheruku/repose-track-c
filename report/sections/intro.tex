@@ -13,7 +13,7 @@ surface, so it penetrates the skin at bent joints.
 (ARCH~\cite{huang2020arch}, ARCH++~\cite{he2021archpp}, SCANimate~\cite{saito2021scanimate}, SNARF~\cite{chen2021snarf}) or from priors that replace the reconstruction:
 Gaussians~\cite{qiu2025lhm,jin2026forwardrobe,qiu2025anigs,pang2025disco4d}, generated views or videos~\cite{huang2025adahuman,sim2025persona}, motion-dependent cloth~\cite{kwon2026dynaavatar} or predicted weights without body-cloth interaction~\cite{wang2025fresa};
 garment models~\cite{ma2022skirt,zhang2023closet} are fitted to scans, and TERZI~\cite{bilgic2026terzi} generates garments with a trained, penetration-penalised generator.
-Our stage needs no training, keeps ECON's surface (apart from light smoothing and the fitted SMPL-X hands) and enforces body clearance explicitly. LHM~\cite{qiu2025lhm}, the only learned method with public single-image code, is our learned baseline.
+Our stage needs no training, keeps ECON's surface (apart from light smoothing and the fitted SMPL-X hands) and enforces body clearance explicitly. LHM~\cite{qiu2025lhm}, a learned single-image avatar model with public code, is our learned baseline.
 
 \textbf{Contributions.} (1) A modular \textbf{source-penetration step}. ECON places part of the clothing inside its own
 fitted body; our refinement pushes it out (except on the head), which gives most of our Chamfer gain (57\% in a leave-one-out study). Added to

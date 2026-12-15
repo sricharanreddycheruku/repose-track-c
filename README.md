@@ -77,7 +77,7 @@ Code: https://github.com/sricharanreddycheruku/repose-track-c
 
 ## Headline results
 
-`ours`, the default (full method, source penetration removed except on the face, ECON's hands replaced by the fitted body hands, 3 smoothing iterations on the input body with the head kept, cloth stage with edge-midpoint contacts and 30 iterations; long sequences instead use the motion preset `ours_ab3_f5`, described under Long motions)
+`ours`, the default (full method, source penetration removed except on the face, ECON's hands replaced by the fitted body hands, 3 smoothing iterations on the input mesh with the head kept, cloth stage with edge-midpoint contacts and 30 iterations; long sequences instead use the motion preset `ours_ab3_f5`, described under Long motions)
 against the stronger baseline, ECON's avatarizer driven by body joints. Diff. is ours minus the
 baseline, with a per-source (sequence or take) cluster bootstrap 95% CI and Wilcoxon p value; 4D-DRESS rests on 52 takes of 4 people and the motion set on 12 sources (smallest possible p 4.9e-4)
 (`results/tables/stats.md`; decomposition and ablation tests in `results/tables/stats_extra.md`).
